@@ -1,49 +1,49 @@
-# App Store review report — 2026-11-30
-Keyword groups today: money & budgeting, small business & freelance | countries: gb, us
+# App Store review report — 2026-12-02
+Keyword groups today: health & fitness, pets | countries: gb, us
 Fetch errors: none
 
-## money & budgeting
+## health & fitness
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Rocket Money - Bills & Budgets](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4) (us) | 411521 | 4.47194 | Free | 0 | 0 |
-| [Microsoft Excel](https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4) (us) | 1497096 | 4.74681 | Free | 0 | 0 |
-| [Microsoft Excel](https://apps.apple.com/gb/app/microsoft-excel/id586683407?uo=4) (gb) | 286764 | 4.65684 | Free | 0 | 0 |
-| [Expensify - Travel & Expense](https://apps.apple.com/us/app/expensify-travel-expense/id471713959?uo=4) (us) | 158676 | 4.63087 | Free | 47 | 11 |
-| [Plum: Smart Saving & Investing](https://apps.apple.com/gb/app/plum-smart-saving-investing/id1456139507?uo=4) (gb) | 70981 | 4.67518 | Free | 0 | 0 |
-| [EveryDollar: Budget Management](https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4) (us) | 84285 | 4.73177 | Free | 0 | 0 |
-| [MoneySavingExpert](https://apps.apple.com/gb/app/moneysavingexpert/id1590502794?uo=4) (gb) | 156345 | 4.85433 | Free | 0 | 0 |
-| [Monarch: Budget & Track Money](https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4) (us) | 120591 | 4.88954 | Free | 0 | 0 |
+| [MyFitnessPal: Calorie Counter](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=4) (us) | 2399231 | 4.71405 | Free | 26 | 10 |
+| [MyFitnessPal: Calorie Counter](https://apps.apple.com/gb/app/myfitnesspal-calorie-counter/id341232718?uo=4) (gb) | 477514 | 4.70404 | Free | 36 | 8 |
+| [Reminders](https://apps.apple.com/us/app/reminders/id1108187841?uo=4) (us) | 1078135 | 4.82772 | Free | 8 | 2 |
+| [BetterSleep: Relax and Sleep](https://apps.apple.com/us/app/bettersleep-relax-and-sleep/id314498713?uo=4) (us) | 390953 | 4.74132 | Free | 36 | 24 |
+| [Planet Fitness](https://apps.apple.com/us/app/planet-fitness/id399857015?uo=4) (us) | 816476 | 4.87159 | Free | 43 | 16 |
+| [Workout for Women: Home & Gym](https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4) (us) | 532628 | 4.84596 | Free | 19 | 7 |
+| [Finch: Self-Care Pet](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748?uo=4) (us) | 781521 | 4.94725 | Free | 2 | 0 |
+| [Tasty: Recipes, Cooking Videos](https://apps.apple.com/us/app/tasty-recipes-cooking-videos/id1217456898?uo=4) (us) | 433034 | 4.90794 | Free | 11 | 3 |
 
-Repeated complaint phrases: none yet
+Repeated complaint phrases: used to love (4); their suggested recipes (3); waste of time (3); sad to see (3)
 
-- Expensify - Travel & Expense, 1 star: "Expensify – Duplicate Charges, Terrible Support, and Frustrating Cancellation - Rating: 1 out of 5 stars  My experience with Expensify was extremely frustrating. While the receipt-tracking features were decent, the billing practices, customer support, and cancellation process were terrible.  I origi"
-- Expensify - Travel & Expense, 1 star: "Use Ramp Instead! - I have had nothing but trouble getting in contact with customer support over the three years I’ve been with them. Software isn’t all that intuitive. I’m in the process of canceling and I feel like I’m getting scammed. Don’t sign up for the annual plan!"
-- Expensify - Travel & Expense, 1 star: "Probably one of the worst piece of software have seen in a while - Just fire the product manager, the UX and UI designer and start from scratch. I can recall something as confusing, buggy and generally poorly designed as this “thing”"
-- Expensify - Travel & Expense, 2 star: "Do not recommend - After using ramp in the past Expensify is the minor league.  They have zero customer service when issues come up.  The website and app is not user friendly.  They have constant bugs and updates.  Run away if you can."
-- Expensify - Travel & Expense, 2 star: "App crashes - I really wanted this to work because I need something like this. However, it’s very frustrating that when I try to “submit” a report, the app crashes. I have tried to delete it and reinstall it, and it keeps doing the same.  Great concept poor execution, unfortunately"
-- Expensify - Travel & Expense, 1 star: "Receipts won’t load - My receipt images won’t even load what is the point of the app if i can’t view my receipts?! Really unintuitive in many other ways, it used to be such a good app please fix your app!!"
+- Planet Fitness, 1 star: "Locked Out Bug - I am one of many people who can’t access the app. And no, their latest update didn’t fix the issue. I am paying money every month for a membership and can’t even scan in? Fix it."
+- Workout for Women: Home & Gym, 2 star: "Used to love this app - I used to love this app when it was free. Now they want you to pay a subscription. I thought there was a free version but it’s not"
+- BetterSleep: Relax and Sleep, 1 star: "Pay Wall - I actually used to love this app. I was even considering subscribing to get all its features. Then one day my super basic mix that I used on the free version stopped being free. I thought well that’s odd. Then I come to discover 90% of what was free is now behind a pay wall. Wow. Insane g"
+- BetterSleep: Relax and Sleep, 1 star: "Disappointed - This is so disappointing. I’ve been using this app for years. I had a favorite sound for sleeping and now all those sounds I use are blocked behind a subscription paywall. Sad to see this app go down. I would’ve been open to a one-time fee but the sub model is so annoying. We have too"
+- MyFitnessPal: Calorie Counter, 1 star: "Greedy greedy greedy - Continuing to add previously free features behind a paywall. Gross. Deleting"
+- MyFitnessPal: Calorie Counter, 1 star: "horrible, cheap new owners, paywalling your Health. - used to love this app, not anymore.  myfitnesspal was my go to for years. barcode scanning was the whole reason i used it, scan your food and log it in two seconds. now that's locked behind a paywall. so is basically every feature that made the a"
 
-## small business & freelance
+## pets
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Fetch: Earn Rewards Every Day](https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649?uo=4) (us) | 7916533 | 4.85088 | Free | 0 | 0 |
-| [Ibotta: Save & Earn Cash Back](https://apps.apple.com/us/app/ibotta-save-earn-cash-back/id559887125?uo=4) (us) | 1982701 | 4.79913 | Free | 0 | 0 |
-| [Receipt Hog: Shopping Rewards](https://apps.apple.com/us/app/receipt-hog-shopping-rewards/id525373618?uo=4) (us) | 278336 | 4.74981 | Free | 0 | 0 |
-| [Scanner App: Genius Scan](https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876?uo=4) (us) | 1381287 | 4.89898 | Free | 0 | 0 |
-| [TopCashback: Cashback Deals](https://apps.apple.com/gb/app/topcashback-cashback-deals/id408175694?uo=4) (gb) | 157970 | 4.79427 | Free | 0 | 0 |
-| [Adobe Scan: PDF & Doc Scanner](https://apps.apple.com/gb/app/adobe-scan-pdf-doc-scanner/id1199564834?uo=4) (gb) | 197418 | 4.83106 | Free | 0 | 0 |
-| [Pogo: Earn Cash & Rewards](https://apps.apple.com/us/app/pogo-earn-cash-rewards/id1509325230?uo=4) (us) | 147889 | 4.84737 | Free | 0 | 0 |
-| [Invoice Simple: Invoice Maker](https://apps.apple.com/us/app/invoice-simple-invoice-maker/id694831622?uo=4) (us) | 122857 | 4.86778 | Free | 38 | 12 |
+| [Care.com Caregiver: Find Jobs](https://apps.apple.com/us/app/care-com-caregiver-find-jobs/id1367528046?uo=4) (us) | 167170 | 4.62695 | Free | 19 | 7 |
+| [Chewy - Pet Care & Pharmacy](https://apps.apple.com/us/app/chewy-pet-care-pharmacy/id1149449468?uo=4) (us) | 1298284 | 4.91012 | Free | 4 | 1 |
+| [Instawork: Work when you want](https://apps.apple.com/us/app/instawork-work-when-you-want/id1123819773?uo=4) (us) | 104839 | 4.71481 | Free | 16 | 5 |
+| [PetDesk](https://apps.apple.com/us/app/petdesk/id631377773?uo=4) (us) | 514763 | 4.85918 | Free | 14 | 3 |
+| [Rover – Pet Sitters](https://apps.apple.com/us/app/rover-pet-sitters/id547320928?uo=4) (us) | 525348 | 4.88553 | Free | 16 | 6 |
+| [Habit Tracker](https://apps.apple.com/us/app/habit-tracker/id1438388363?uo=4) (us) | 149392 | 4.79047 | Free | 21 | 6 |
+| [Wag! - Dog Walkers & Sitters](https://apps.apple.com/us/app/wag-dog-walkers-sitters/id940734609?uo=4) (us) | 68300 | 4.76553 | Free | 30 | 6 |
+| [myPurina – Pet Rewards & Care](https://apps.apple.com/us/app/mypurina-pet-rewards-care/id1658539065?uo=4) (us) | 90215 | 4.85675 | Free | 13 | 4 |
 
-Repeated complaint phrases: raising the price (3); invoices per month (3)
+Repeated complaint phrases: bug after bug (3)
 
-- Invoice Simple: Invoice Maker, 1 star: "These guys are crooks! Stay away, they will not honor your paid unlimited plan mid term. - I’ve been a paying customer since 2016, the price kept going up annually. In Jan 2026 I paid for the unlimited annual plan of $98 a year. In Aug 2026 (7 months later)   Without any warning, I noticed my app st"
-- Invoice Simple: Invoice Maker, 1 star: "Not working! - Very disappointed with this app. I’m paying a monthly subscription fee, but the app isn’t working properly and I can’t use the service I’m paying for. If you’re going to charge customers a subscription fee, the app should actually work. I hope the company fixes this issue and provides"
-- Invoice Simple: Invoice Maker, 3 star: "Bugs - App is awesome and fat, but it’s getting to be too expensive to deal with the same bugs   1. Doesn’t log you out 2. Doesn’t sync well to web 3. Fail delivery on text and email 4. Constant loading symbol on screen  Getting old."
-- Invoice Simple: Invoice Maker, 1 star: "I need to cancel subscription - I try to many times to cancel the subscription I don’t know how I can"
-- Invoice Simple: Invoice Maker, 3 star: "Some bugs… - This app is great and simple, easy to use, but it seems there is an issue with it syncing up to the website. I tried to change the paid date of invoice because it was paid much earlier but it wouldn’t allow me, saying it was “invalid”. It wouldn’t even allow me to add notes to the payme"
-- Invoice Simple: Invoice Maker, 1 star: "Keep raising the price - I’ve been using invoice maker over five years and they keep raising the price it is now over a dollar per estimate not worth it to me. I’m done."
+- Habit Tracker, 1 star: "Nobody eats and drinks their way to a new life - A cron job does not make your goals happen. You cannot yoga and stretch your way into your goals. This is a glorified calendar. Your mood is not a set of emojis to choose from"
+- Habit Tracker, 1 star: "Useless app - Accidentally paid for the app. Support didn’t answer. Checked the app - the worst, nothing interesting and useful at all. Too bright and colourful for the eyes. Russian language is bad translated. I paid money for clunky translation. Super nice, supporters. It’s too expensive for the a"
+- Habit Tracker, 1 star: "total scam - oh my goshhh i just wanted a app to help with my unhealthy habits and was shown to be a completely free app but there was no way for me to use it without buying the premium i did not want to buy. it was shown online as free but i was just shoved in the face with "buy premium buy premium"
+- myPurina – Pet Rewards & Care, 1 star: "Updates, missing points, missing toys/ products - NO RESPONSE’S - I can’t even keep up with the updates taking up all the space on my phone on my tablet that isn’t the newest device. I never received ANYTHING but 2 free gems - my points disappear- wasn’t told - spent points on products and toys that"
+- Chewy - Pet Care & Pharmacy, 1 star: "Payment Issues Once Again, Pet Did Not Receive RX and is Now Sick - I will be taking my pet to the vet, once again, because Chewy’s payment system did not update my information when I entered in. MULTIPLE TIMES. Though I stay ahead of schedule with my pet’s prescription food. For now the third of fo"
+- Rover – Pet Sitters, 1 star: "Needs improving for Sitters!! - Customers aren’t aware of your 20% fees imposed on sitters and tips aren’t guided for customers properly! Sitters are left missing money. Secondly - reviews should be like Uber with star ratings for customers too!! It would be helpful to rate customers AFTER their fee"

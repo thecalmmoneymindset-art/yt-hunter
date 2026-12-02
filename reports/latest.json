@@ -1,500 +1,687 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "rows": [
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "photography & video",
+   "video": "DaVinci Resolve Full Course (3+ Hours)",
+   "url": "https://youtu.be/MheQ2Ww7EMQ",
    "signals": [
     "would_pay"
    ],
-   "score": 8.38,
-   "likes": 5,
-   "text": "First game is so good. I will happily buy that game."
+   "score": 16.87,
+   "likes": 101,
+   "text": "The only person on this platform who I'd happily pay to take lessons from, but he refuses to put up a paid course and keeps giving away lessons worth more than some of the college degrees out there FOR FREE. God bless!!!"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "personal finance & admin",
+   "video": "This Free App Turns the Fitbit Air Into a Whoop #FitbitAir #Whoop #Bevel #FitnessTracker #TechFinds",
+   "url": "https://youtu.be/Ox8OpDutwNQ",
    "signals": [
     "would_pay"
    ],
-   "score": 6.3,
-   "likes": 2,
-   "text": "As an Indiana fan I would buy in an instant"
+   "score": 15.61,
+   "likes": 66,
+   "text": "I would have the Bevel app if it was available on Android. Think the biggest mistake they're making is ignoring the Android market completely. I'd pay their premium price, but I'm not buying an iPhone just to have Bevel."
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "personal finance & admin",
+   "video": "I Wore Both for 2 Weeks - Noise REP vs Fitbit Air",
+   "url": "https://youtu.be/eAfufDq6Sas",
    "signals": [
     "would_pay"
    ],
-   "score": 6.3,
-   "likes": 2,
-   "text": "I would pay zero dollars for that fishing game."
+   "score": 14.42,
+   "likes": 44,
+   "text": "9999 for a noise product is very expensive. 4999 is the max i will pay"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Build a Trading Algo with AI | No Coding Required",
-   "url": "https://youtu.be/V9Ra8klDzrM",
+   "cat": "photography & video",
+   "video": "Claude Edited My Entire CapCut Video (I Didn\u2019t Touch the Timeline)",
+   "url": "https://youtu.be/5N1moUCsVhI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 9.85,
+   "likes": 261,
+   "text": "This doesn't work with the free version of Claude as the video claims. Claude needs access to your local folders and can best do this through addons like cowork; which are available only on the paid versions of Claude."
+  },
+  {
+   "cat": "creators & sellers",
+   "video": "How I Prep & Ship Walmart Clearance to Amazon FBA @TryBoxem",
+   "url": "https://youtu.be/s4eMfjhYx7Y",
+   "signals": [
+    "result_report"
+   ],
+   "score": 9.79,
+   "likes": 251,
+   "text": "This is nefarious! Thank you for the heads up on your scam! I will never anything like this from Amazon. (What's more amazing is that she thinks she is a genius for making a YouTube post about scamming people, and they're going to love it.)"
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
     "manual_pain"
    ],
-   "score": 5.97,
-   "likes": 3,
-   "text": "I wanted to do this since a long time, thanks Karthik and Akshay for the wonderful video. I could follow it step by step and got the same output shown in your video. Codex was asking for internet access time and again. Due to this issue I had to manually execute some steps. Things worked out well."
+   "score": 7.99,
+   "likes": 8,
+   "text": "I had a CRIQA for a month and I ended up returning it, I use an Applewatch ultra 2 for my trainings and really wanted to start using garmin or being inside the garmin ecosystem with the CIRQA, hwever for training , even though it is true it gives you a lot of data , it is not able to pick one single training automatically. I run, swim, do hyrox and strength training, and I had to start every singl"
   },
   {
-   "cat": "senior & elderly care",
-   "video": "Clearing Out a Garage Full of Memories & Tools and dealing with dementia",
-   "url": "https://youtu.be/e6zWE9uIku4",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 6.98,
+   "likes": 5,
+   "text": "I created a workflow in n8n using  Claude. The purpose was to read my script, break it into different sections, generate an image for each section, and then turn each image into a short video. All the outputs, including the images and videos, were saved to a folder on my G drive.  I used Gemini to generate the videos and ChatGPT to create the images. It took me about a day and a half to set everyt"
+  },
+  {
+   "cat": "photography & video",
+   "video": "I Tried Fully Automating My Video Editing With AI (RAW RESULTS)",
+   "url": "https://youtu.be/C0jOKDJtK9s",
+   "signals": [
+    "result_report"
+   ],
+   "score": 6.96,
+   "likes": 37,
+   "text": "The \u201ctedious work\u201d that AI outsources is what builds fundamentals for future skill sets. This is not worth the environmental impact."
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "Noise REP top 5 features \ud83d\ude0d | #noiserep #fitnessband #topfeatures #noise",
+   "url": "https://youtu.be/i6eeDOVMank",
+   "signals": [
+    "result_report"
+   ],
+   "score": 5.75,
+   "likes": 16,
+   "text": "Its a scam by Noise. The band is out of stock and the free straps is out of stock too. What their production team ate before going live should be a case study."
+  },
+  {
+   "cat": "photography & video",
+   "video": "How I Make Realistic AI Short Films Using Seedance 2.5 - Full Guide",
+   "url": "https://youtu.be/wFbgrPmVXb0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 5.56,
+   "likes": 14,
+   "text": "Killer tips, particularly using refs for skin and hair. Your prompt to turn a character ref image into a video reference didn't work for me. Kept making just a headshot video. This is what worked for me: [Main Idea & Layout Lock] A 10-second 16:9 split-screen studio character turnaround and facial reference. Strictly maintain the fixed two-panel side-by-side diptych layout and central white vertic"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "Why I Don't Use Crosslisting Apps",
+   "url": "https://youtu.be/Dj0tfop8LD8",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 5.25,
+   "likes": 2,
+   "text": "I manually crossl list as well. The apps are costly and they are not really allowed to be used by ebay ect. Its an easy way to lose your accounts."
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "Vinted BANNED ! For Cross Listing ",
+   "url": "https://youtu.be/8KJo3Koh6RI",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 5.25,
+   "likes": 2,
+   "text": "Just to be clear, you're absolutely allowed to cross-list items between other platforms and Vinted. It's the use of unauthorised automated cross-listing tools that's against Vinted's rules, not cross-listing itself. I manually cross-list from eBay to Vinted and have got the process down to about 20 seconds per item. As for removing sold items from the other platform, it's really not much hassle on"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "All-in-One Reselling Software: I Built It Myself, and So Can You!",
+   "url": "https://youtu.be/I7cKZOhZJIA",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 5.25,
+   "likes": 2,
+   "text": "You are a saint for posting this. We had the same issue with flipwise charging higher fees as we posted more and having to manually put in each item cost when we buy by the pallet.. so we just do and average cost per item. Thank you for this video. \ud83d\udd25"
+  },
+  {
+   "cat": "photography & video",
+   "video": "How To Make Insane Motion Graphics With Opus 5.5 (Claude Motion)",
+   "url": "https://youtu.be/AsvN_feasyY",
+   "signals": [
+    "result_report"
+   ],
+   "score": 5.1,
+   "likes": 10,
+   "text": "The moment you mention the scam company that is higgsfield  you lose all credibility. I stopped watching."
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 5.08,
+   "likes": 1,
+   "text": "I really REALLY want to love my Fitbit air as I think the premium AI coach is awesome but I have had mine for 4 months now and it does everything great, except my HRV which I get a flat 300ms most nights and so it thinks my range is 270-310 and when it does drop down to an equally unlikely 150 It tanks my readiness score.  I have tried resets clearing data, repairing it and have just got it back f"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "All-in-One Reselling Software: I Built It Myself, and So Can You!",
+   "url": "https://youtu.be/I7cKZOhZJIA",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 5.08,
+   "likes": 1,
+   "text": "Add me to the wait-list as well. I have started to build some software and working on a full ecosystem....but if you have one reasonably priced, I would buy a license  Alternatively you could get chatgpt or whatever you used to build out a how to guide etc and sell that....easy money. I would pay for it."
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "Vinted Beat ALL My Reselling Platforms This Week! What Sold on Vinted, Poshmark, and eBay",
+   "url": "https://youtu.be/-Nwp6opVRNo",
    "signals": [
     "manual_pain"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "Omg dude!  I\u2019m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I\u2019ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I\u2019ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It\u2019s so hard cause even I dont 100% want to get rid of thi"
+   "text": "I just cannot figure out Vinted so thank you for your thoughts. I need Vendoo to allow listing there, doing it manually is killing me lol"
   },
   {
-   "cat": "weddings & events",
-   "video": "GoHighLevel ALL NEW Event Management Feature - FULL TUTORIAL",
-   "url": "https://youtu.be/usfSrtSVWGc",
+   "cat": "photography & video",
+   "video": "How to Make Studio-Quality AI Animation (Full Guide)",
+   "url": "https://youtu.be/_X7KQVwsn9U",
    "signals": [
     "ask_for_tool"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": ". Is there a way to take deposits through this event management and track remaining balances?"
+   "text": "The Ai voice dialogue is good, but is there a way to insert voice actor dialogue into the performance and sync up with animation?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How We're Saving Tons Of Silicone For Our Small Molds",
-   "url": "https://youtu.be/GJqCg3Anc_I",
+   "cat": "photography & video",
+   "video": "How to Make Viral Animated Shorts Using Claude (Full Workflow)",
+   "url": "https://youtu.be/OtbLL6OBNE4",
    "signals": [
-    "result_report"
+    "manual_pain"
    ],
-   "score": 3.91,
-   "likes": 4,
-   "text": "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned \ud83d\udc4d"
+   "score": 4.23,
+   "likes": 1,
+   "text": "Lol the fact that with this style 3d render by claude code in cloud would take hours ..and if you want to save your time you need to render locally on machine and for that you need good Gpu....bdw....the repo is insane brother thanks for that \u2764\ufe0f"
   },
   {
-   "cat": "senior & elderly care",
-   "video": "Sister - SNL",
-   "url": "https://youtu.be/-X9dxL17t1k",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "Tella only allows one camera. What would you recommend for a three camera set up? Is there a software you would use?"
+  },
+  {
+   "cat": "photography & video",
+   "video": "How to Make Insane Motion Graphics With Opus 5.5",
+   "url": "https://youtu.be/747ZnEtsRbg",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "is there a way to get the files to be editable in f.e. premiere pro or after effects to make the final changes in there?"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "Should I Sell on Vinted?  Open Reseller Discussion about this Growing Platform",
+   "url": "https://youtu.be/y6yhzqP4iUo",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "I have a 2 fold strategy with Vinted. I source for my whatnot shows and manually list lower value items or my own pieces over there. I also use Nifty and wish they were integrated. I have a separate bin for just vinted inventory."
+  },
+  {
+   "cat": "creators & sellers",
+   "video": "The SIMPLEST Way To Make Money Online With Claude AI In 2026",
+   "url": "https://youtu.be/JrFZ_ky7AzE",
    "signals": [
     "result_report"
    ],
    "score": 3.58,
    "likes": 3,
-   "text": "I really related to this. My mom had dementia for about 5 years and passed a few years ago.  I'm single, worked full time, and had a house. I arranged Mom's meds, Dr visits, finances, and in home care, and was the point of contact for emergencies and everything.  I visited mom several times a week. One sister who was married, lived closer to mom, had $, and didn't work, told me I should quit my jo"
+   "text": "I like this. Its not a get rich quick scam."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "photography & video",
+   "video": "Claude Edited My Entire CapCut Video (I Didn\u2019t Touch the Timeline)",
+   "url": "https://youtu.be/5N1moUCsVhI",
    "signals": [
     "result_report"
    ],
    "score": 3.15,
    "likes": 2,
-   "text": "It's a scam. I don't know how anyone can defend this and say it's 'Not bad' ...   It's a complete scam, unless you're spending THOUSANDS you won't get anything decent.  On top of that, having a fee to open packs and ship cards is a scam as well.   Avoid these sites."
+   "text": "Claude is proud of you, kid\u2014you pulled off a scam by claiming it could run on the free version, when in reality, it requires payment."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?",
-   "url": "https://youtu.be/G-YB9PJCx1w",
+   "cat": "personal finance & admin",
+   "video": "FREE Google Fitbit Air vs Expensive WHOOP \u2014 7 Days Review \u2705",
+   "url": "https://youtu.be/zMXQXe03dSI",
    "signals": [
     "would_pay"
    ],
    "score": 3.0,
    "likes": 0,
-   "text": "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about."
+   "text": "Bro i want to buy it but I don't have money i am fitness king of boy and i play cricket also i want it but money problem I order that 5 time, but not have i cancel it so if you help me please I lik that to much, first when i watch that i think i will buy it."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
+   "cat": "personal finance & admin",
+   "video": "I Wore Both for 2 Weeks - Noise REP vs Fitbit Air",
+   "url": "https://youtu.be/eAfufDq6Sas",
    "signals": [
-    "would_pay"
+    "result_report"
    ],
-   "score": 3.0,
+   "score": 2.54,
+   "likes": 1,
+   "text": "Dear sir, Don,t purchase this product, sleep data and recovery data not generation after 4 days use, waste of money"
+  },
+  {
+   "cat": "creators & sellers",
+   "video": "ChatGPT Just Changed Everything for Etsy POD Sellers (HUGE Update)",
+   "url": "https://youtu.be/Y9nbNH3QFBU",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "I've watched so many of these YouTube videos where I am told that AI is going to do some marvelous thing and it always ends up being a waste of time. But not this one! WOW! I was shocked at the results I got. I learned so much and even got validation on things I wasn't sure I was doing right. Thank you soooo much for telling us about this new way of researching our listings. I know it gets said wa"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "How Much I Made as a Reseller on Black Friday?",
+   "url": "https://youtu.be/HdnyRbWJMvc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "As a new reseller I made $15 on black Fri. My biggest day was Sunday. $143"
+  },
+  {
+   "cat": "photography & video",
+   "video": "How to Create AI Motion Graphics in Minutes (FREE Master Prompt)",
+   "url": "https://youtu.be/n50KkoucMpU",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "How your Google flow worked so well. My Google flow does not work so well, he add all the text of the prompt in a frame And all Colour codes in background \ud83d\ude2d now how I can make"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "All-in-One Reselling Software: I Built It Myself, and So Can You!",
+   "url": "https://youtu.be/I7cKZOhZJIA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Omg, you just gave me the confidence to build this software! I have thought about this all this year, but I never felt brave.enough to do it. I have used list perfectly for years but its very expensive! Because I have 2 eBay stores now, their extension doesn't work well for that type situation and I sometimes double sell items and that just shouldn't happen when I'm paying $99 per month for their "
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "Storing 1200 items in 45 sq ft! Reseller Organization!",
+   "url": "https://youtu.be/DhpaNjAuONo",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Great! A good inventory storage system is key! Trying to find a misplaced item is hectic and a waste of time. Thanks for sharing."
+  },
+  {
+   "cat": "investing & crypto",
+   "video": "Introducing ZAR 2.0 | Powerful Portfolio Tracking & Management",
+   "url": "https://youtu.be/xpeIhv0vOjU",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
    "likes": 0,
-   "text": "From \"I gotta buy them before none are left\" To \"I gotta buy them because I get the cards I want so easily\".  They finally understood us... now take my money \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02"
+   "text": "I track my stocks on excel only - how do I upload it on Zar via one file only instead of adding each stock individually?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "creators & sellers",
+   "video": "Easiest Way to Start A.I. Print on Demand in 2026",
+   "url": "https://youtu.be/-dOMKhDYo3c",
    "signals": [
-    "would_pay"
+    "manual_pain"
    ],
-   "score": 3.0,
+   "score": 2.5,
    "likes": 0,
-   "text": "I think it pretty fair!! I mean I would pay more for shipping if it something of value due to all the horror stories I\u2019ve seen about shipping companies"
+   "text": "23:42 can I use my own psd mockup in listing view? this basic free mockup I used  for years always worked but I manually place the graphics in there it takes time. was hoping I can just load up design files and do multiple mockup images together."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "This Is Exactly How I'd Restart My Pok\u00e9mon Collection In 2027!",
-   "url": "https://youtu.be/-xWOsjNVz_g",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "Unless your coordinating buy outs just stick to buying good pokemon with good art if you want to invest . The real gains are people manipulating and taking cards like LC from 400-1000$ to 18k-45k. The throwing darts at the board until one sticks doesnt work well for investment"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "Easy. Anything Logan Paul does is a scam"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "SCAM SITE / OPEN FEE/ SELL FEE/ WITHDRAW FEE/ % ARE SHIT/ DON'T GAMBLE KIDS! IT WILL DESTROY YOUR LIFE! ESPECIALLY DON'T GAMBLE AND DON'T BELIEVE IF IT'S PROMOTED BY PEOPLE WHO SIT AT HOME AND LIVE THEIR LIFE HOW THEY WANT WHILE ALWAYS RECORDING! THEY USING YOU!"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "People don\u2019t learn anything associated with Paul family is a scam"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "The Best Pokemon Card Scanner App (I Tested 5 Free Ones).",
-   "url": "https://youtu.be/6KzSvc_LBh8",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "What app do you suggest to use to track your collection? For example, has a wide range of cards including other languages and variants, allows you to put what I\u2019ve paid plus conditions but can compare to market based on condition. As well as allows to have it organized in a binder style way or even just in folders to have it separate from others."
+   "text": "Does anyone know if this could work with voiceovers? For example if I had hours of art creation footage with no sound and made a voiceover about it, could it match up the two? Speeding up, slowing down and cutting the footage as required around the voiceover? Or is that way too complex for this? I feel like I already know the answer but thought I'd check because it would save soooooo much time! Ch"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Does anyone know if there\u2019s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.."
+   "text": "Is there a way to connect Claude or Codex to Premiere Pro so that I can still add some personal touches to the video?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The Ultimate Beginner\u2019s Guide to Hermes Agent",
-   "url": "https://youtu.be/XNcKUSL1CTE",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
    "signals": [
     "manual_pain"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "I've been thinking about getting a 3000 myself. Fully offline, zero hallucinations, no subscriptions, and an unlimited context window. Only downside is that I have to generate all the tokens manually. \ud83d\ude02"
+   "text": "It wont edit my final cut property videos where I might have say 10 different versions of a clip but i choose the very best cuts manually?  how can i know this level of picky?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
+   "cat": "photography & video",
+   "video": "How to Create AI Motion Graphics in Minutes (FREE Master Prompt)",
+   "url": "https://youtu.be/n50KkoucMpU",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the website for prompt link?"
+  },
+  {
+   "cat": "creators & sellers",
+   "video": "Stop Wasting Time & Paper! \ud83d\uded1 Print 4 Labels on 1 Page (Meesho, Flipkart, Amazon)",
+   "url": "https://youtu.be/lyRFji4QSxE",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Hi,  What is the Website URL  ???"
+  },
+  {
+   "cat": "resellers & second-hand",
+   "video": "How I Store Thousands of eBay Items Without Losing Anything",
+   "url": "https://youtu.be/DM9v4dEaxqM",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Is there a way to increase the volume of items when you\u2019re new without purchasing a store ?"
+  },
+  {
+   "cat": "photography & video",
+   "video": "How To Make Insane Motion Graphics With Opus 5.5 (Claude Motion)",
+   "url": "https://youtu.be/AsvN_feasyY",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Does anyone know why \"motion\" doesn't appear in my artifacts?"
+  },
+  {
+   "cat": "photography & video",
+   "video": "Claude Edited My Entire CapCut Video (I Didn\u2019t Touch the Timeline)",
+   "url": "https://youtu.be/5N1moUCsVhI",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "This is crazy! I\u2019ve been doing all this one at a time. Is there a way to hook eleven labs up to Claude?"
+  },
+  {
+   "cat": "photography & video",
+   "video": "Master Al Video Editing in 20 Minutes | Claude Al Editing Masterclass in Hindi",
+   "url": "https://youtu.be/hffQ4UleKUU",
    "signals": [
     "manual_pain"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Here in Europe it\u2019s still a nightmare to buy 30th,  everytime some store gets a delivery of 3 boosters some scalpers grab it and list it on marketplaces for 100% markup."
+   "text": "Thank you! I have been stalling my channel for the last 2 years. You are a life saver. Editing takes forever. I use Claude every day as a developer but never thought you could do that with claude."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
-   "url": "https://youtu.be/N0E5dsKmtQo",
+   "cat": "personal finance & admin",
+   "video": "I Found a Way to Use WHOOP Without Paying $300/Year! \ud83d\ude31",
+   "url": "https://youtu.be/Bmdiqqz2am0",
    "signals": [
     "manual_pain"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "I\u2019m commenting only three minutes into your video.  Awesome video your production is crazy. Good just amazingly good. All that crazy transforming awesomeness. My God man that\u2019s gonna take hours probably maybe I don\u2019t even know you might be laughing right now and said I just said that AI do this I don\u2019t know. I also don\u2019t know why you bother subscribing I know it\u2019s to help the creator and I\u2019m all f"
+   "text": "Does it auto detect workouts and sleep or should I select it manually everytime?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The Battle for Pok\u00e9mon Cards: Scalper vs. Collector!",
-   "url": "https://youtu.be/n_aa-dKIE6o",
+   "cat": "personal finance & admin",
+   "video": "I Found a Way to Use WHOOP Without Paying $300/Year! \ud83d\ude31",
+   "url": "https://youtu.be/Bmdiqqz2am0",
    "signals": [
-    "wish_build"
+    "ask_for_tool"
    ],
-   "score": 2.0,
+   "score": 2.5,
    "likes": 0,
-   "text": "I wish someone would put their hands on me like this \ud83d\ude41"
+   "text": "Bro, what is this app called nobody"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The Battle for Pok\u00e9mon Cards: Scalper vs. Collector!",
-   "url": "https://youtu.be/n_aa-dKIE6o",
+   "cat": "photography & video",
+   "video": "I Tested The Viral Github Repo That Reverse Engineers Anything",
+   "url": "https://youtu.be/dAzs_rU6080",
    "signals": [
-    "wish_build"
+    "ask_for_tool"
    ],
-   "score": 2.0,
+   "score": 2.5,
    "likes": 0,
-   "text": "Man, I wish this would happen to me"
+   "text": "Yo, loving the Brave experience on Mac. It feels so clean.  Got a video idea tho: can you figure out a way to make Spotify work with Siri on macOS? Like, saying \u201cHey Siri, play [song] on Spotify\u201d or asking it to skip or pause, instead of Siri saying Spotify doesn\u2019t support it. \ud83d\udc80  Also, would be sick if it worked with Spotify web apps added to the Dock from Brave, Safari, or any Chromium browser, j"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "photography & video",
+   "video": "Claude + Blender Is The Best Way To Make AI Videos (Full Course)",
+   "url": "https://youtu.be/OO6J2w_FBnE",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Why is the punchhole still in tacked when he took it off the hanger, scam post, thats not the packed pulled off the rack"
+   "text": "Is there any way to use Google Flow instead of Higgsfield?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Even tho you can see thru the packaging it\u2019s not worth it there almost all ruined in shipping at least for me"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "resellers & second-hand",
+   "video": "Vinted Beat ALL My Reselling Platforms This Week! What Sold on Vinted, Poshmark, and eBay",
+   "url": "https://youtu.be/-Nwp6opVRNo",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "This product is Ass IMO\u2026 mega boxes were such a waste of money"
+   "text": "Im confused u sold jeans $30 u only got 26. Change why??? Please dont tell me u r paying to bump your items cause irs a waste of money"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "personal finance & admin",
+   "video": "Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026",
+   "url": "https://youtu.be/WdZjoMi6W7Y",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "wooohoooo more ai scam game demos on steam \u2026. basically 90% of steam is full of this ai trashgames nowadays \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\udd95"
+   "text": "I\u2019m a beginner, but I haven\u2019t a clue what\u2019s happening! It\u2019s all meaningless. A total waste of time."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How to AFFORDABLY Buy Pok\u00e9mon Cards in LATE 2026",
-   "url": "https://youtu.be/wUFOKRtnSl0",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "People need to calm down because of fomo for 30th Celebration. I am a collector since childhood and anniversary Sets Like generations or Celebration will BE printed to the ground and for longer than a year. The cards will for a Long Time stay cheap (Look at Celebration 25th). And maybe at the start the prices are high but will drop when they realize Nobody is buying the cards.   Also dont sell you"
+   "text": "Since you asked, I think they are a waste of money if you have even the most basic sports watch and probably even if you don't. Good overview though!"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards",
-   "url": "https://youtu.be/kJnlZ1p8Lds",
+   "cat": "photography & video",
+   "video": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+   "url": "https://youtu.be/HzXD4GVqXwM",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "bro dont resubmit at $80, $80 barely worth it $160(or more) DEFINITELY not worth it"
+   "text": "doesn't work for me, on the stage of setup"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "Alignment Is a Tool, Not a Trap",
-   "url": "https://youtu.be/IGdB2xunPNg",
+   "cat": "resellers & second-hand",
+   "video": "I Changed How I Run My Reselling Business | Inventory, Photos & Storage",
+   "url": "https://youtu.be/6luGmnHJ-zo",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Alignment is based on your personal morality and since human have an incredibly wide view of morality it is no wonder that for 50+ years we have been fighting about alignment. It is an attempt to take the human experience and boil it down to two letters that define your existence. People are very complex, so it doesn't work. Too many people think you act a certain way because your alignment is \"x\""
+   "text": "You don\u2019t have usps pick up your packages at your front door? I don\u2019t do international\u2026. Not worth the headache"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How To Make Cat In The Hat In Melon Sandbox!\ud83d\ude40\ud83c\udfa9 #shorts #melonsanbox #melonpg #catinthehat",
-   "url": "https://youtu.be/dKCgXvzvYTA",
+   "cat": "photography & video",
+   "video": "How to Create AI Motion Graphics in Minutes (FREE Master Prompt)",
+   "url": "https://youtu.be/n50KkoucMpU",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "I tried that but it didn't work"
+   "text": "Nope! Does not work. I tested it and it doesn't pull any views."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Can You MAKE Money Opening Sports Cards in 2026?",
-   "url": "https://youtu.be/DQMKdKZtkhA",
+   "cat": "creators & sellers",
+   "video": "How I Prep & Ship Walmart Clearance to Amazon FBA @TryBoxem",
+   "url": "https://youtu.be/s4eMfjhYx7Y",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Flagship is such a waste of money"
+   "text": "Nothing wrong with her making her income ! I work for Amazon and people forget that Amazon originally sold books \ud83d\udcda! And it\u2019s not a crime or a scam ! Read what you are buying on all websites do your research! A lot of websites sell new ,used, refurbished and help other businesses sell their products! Stop hating and make your own money!\u270c\ufe0f Saludos de AZ! \ud83e\udef6"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "This Is Exactly How I'd Restart My Pok\u00e9mon Collection In 2027!",
-   "url": "https://youtu.be/-xWOsjNVz_g",
+   "cat": "creators & sellers",
+   "video": "How I Prep & Ship Walmart Clearance to Amazon FBA @TryBoxem",
+   "url": "https://youtu.be/s4eMfjhYx7Y",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Quit after the 30th anniversary shitshow .. Just not worth it anymore \ud83d\ude02"
+   "text": "Well, well, well. Quite the little scam she has going on. Another reason to be mindful when ordering from Amazon."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Putting fins to my giant 3D Printed Colorful Shark",
-   "url": "https://youtu.be/Ma0dC9gQQ54",
+   "cat": "photography & video",
+   "video": "Claude Edited My Entire CapCut Video (I Didn\u2019t Touch the Timeline)",
+   "url": "https://youtu.be/5N1moUCsVhI",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Whatever has been made of all this is the best, it is a waste of time, a waste of money, everything is useless, there is no benefit in making all these things."
+   "text": "Yeah I dont know if this works at all  but it doesnt work on PC"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "These Are the Best AI Tools in 2026",
-   "url": "https://youtu.be/aPSbZbOzB4s",
+   "cat": "personal finance & admin",
+   "video": "Budget Loan App 2026 || Budget Loan Real Or Fake || Budget Loan Review ",
+   "url": "https://youtu.be/dVHqE2JGoI4",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "These companies puts out some awesome models, and keeping chasing the best one IMHO is a waste of time. If you keep switching between models they never learn well, and benchmark numbers tells you nothing because they are not based on YOUR tasks.  I choosed to keep gpt as my main assistant and then I eventually use the other models for their strength as needed."
+   "text": "Mera id hi nahi ban raha he inlog ke sath mene hi scam kardiya he 2 bar 1200 1200 nikal ke alag alag app se loan leker Unown number block call per daldo Or whatapp only contact per kardo setting me app option he use on kardo mobile secure 1 week tak aese hi rehne do wo khud call sms karna ban karenge Or aap ne jiska number diya he reference me uska mobile me bhi aesa hi kardo scamer ke sath scam f"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How to Start Collecting Pok\u00e9mon Cards in LATE 2026",
-   "url": "https://youtu.be/inuZcgpOHEs",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
-    "result_report"
+    "link_ask"
    ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "I lost and jist found my super older shining charizard worth like 11k and now it is so scratched on the bsck but like perfect on the front and now I'm so sad that it's scratched on the back since it was such a good card I also found 2 other Charisard cards that weren't as expensive the illustration was by Hironobo Yoshida"
+   "score": 0.63,
+   "likes": 2,
+   "text": "I like that Fitbit air band! Where can I get one from?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "photography & video",
+   "video": "How to Make Insane Motion Graphics With Opus 5.5",
+   "url": "https://youtu.be/747ZnEtsRbg",
    "signals": [
-    "result_report"
+    "link_ask"
    ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "I mean tbh it\u2019s no more or less a scam than a scratch ticket at the end of the day it\u2019s both gambling and people should go on understanding that"
+   "score": 0.51,
+   "likes": 1,
+   "text": "Great film, I have one question Where can I find that python prompt 6:50 ? I don't see that on X"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "resellers & second-hand",
+   "video": "I Completely Rebuilt My Reselling Inventory System",
+   "url": "https://youtu.be/PBrwsNiDn_U",
    "signals": [
-    "result_report"
+    "link_ask"
    ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Like your video \u2764 but f rip it scam stuff"
+   "score": 0.51,
+   "likes": 1,
+   "text": "Hello. Where can I find this bags?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Only a Sucker would have anything to do with a SCAM artist."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Haha I\u2019d bet money before watching the vid it\u2019s either a scam or looks good on the surface but is actually a terrible deal when you break it down. Gunna watch the vid now to see if I\u2019m right or right \ud83d\ude02"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Wow\u2026 Logan Paul\u2019s rip site seems like a scam. So much fees."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Ferrari 365 GTB4 COMPETIZIONE with AMARU GTC | Diecarz App",
-   "url": "https://youtu.be/mXMTqiZVmtU",
+   "cat": "resellers & second-hand",
+   "video": "Work with me VLOG | I'm Changing EVERYTHING | New Inventory System",
+   "url": "https://youtu.be/lXXVIC8RNgs",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I buy this in mrp"
+   "text": "Can you share the link to purchase the same hanging racks? I would love to have those in my personal closet."
   },
   {
-   "cat": "weddings & events",
-   "video": "Plan November with me on my Samsung tablet \u2615| Penly app | digital planning",
-   "url": "https://youtu.be/QRIw0wbOIoU",
+   "cat": "creators & sellers",
+   "video": "Newly Crafted: What\u2019s New At Etsy? | Etsy Up 2026",
+   "url": "https://youtu.be/QymLKY9dAPg",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I find that cute apple pen?"
+   "text": "Where can I find AI stats assistant??"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "photography & video",
+   "video": "How To Make Insane Motion Graphics With Opus 5.5 (Claude Motion)",
+   "url": "https://youtu.be/AsvN_feasyY",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I get into project zero to try out everyone\u2019s games"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
-   "url": "https://youtu.be/N0E5dsKmtQo",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Hey bro\u2026 Skadis stl file, where can i get it?"
+   "text": "where can i get the flim skill md?  is it the paper flim skill?"
   }
  ]
 }
