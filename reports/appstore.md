@@ -1,49 +1,41 @@
-# App Store review report — 2026-12-02
-Keyword groups today: health & fitness, pets | countries: gb, us
+# App Store review report — 2026-12-03
+Keyword groups today: study & work, hobbies & collecting | countries: gb, us
 Fetch errors: none
 
-## health & fitness
+## study & work
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=4) (us) | 2399231 | 4.71405 | Free | 26 | 10 |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/gb/app/myfitnesspal-calorie-counter/id341232718?uo=4) (gb) | 477514 | 4.70404 | Free | 36 | 8 |
-| [Reminders](https://apps.apple.com/us/app/reminders/id1108187841?uo=4) (us) | 1078135 | 4.82772 | Free | 8 | 2 |
-| [BetterSleep: Relax and Sleep](https://apps.apple.com/us/app/bettersleep-relax-and-sleep/id314498713?uo=4) (us) | 390953 | 4.74132 | Free | 36 | 24 |
-| [Planet Fitness](https://apps.apple.com/us/app/planet-fitness/id399857015?uo=4) (us) | 816476 | 4.87159 | Free | 43 | 16 |
-| [Workout for Women: Home & Gym](https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4) (us) | 532628 | 4.84596 | Free | 19 | 7 |
-| [Finch: Self-Care Pet](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748?uo=4) (us) | 781521 | 4.94725 | Free | 2 | 0 |
-| [Tasty: Recipes, Cooking Videos](https://apps.apple.com/us/app/tasty-recipes-cooking-videos/id1217456898?uo=4) (us) | 433034 | 4.90794 | Free | 11 | 3 |
+| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1074796 | 4.70948 | Free | 0 | 0 |
+| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210108 | 4.56907 | Free | 0 | 0 |
+| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 472919 | 4.71783 | Free | 0 | 0 |
+| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 794612 | 4.76607 | Free | 0 | 0 |
+| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200038 | 4.64757 | Free | 0 | 0 |
+| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 466029 | 4.76277 | Free | 0 | 0 |
+| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 677797 | 4.83832 | Free | 19 | 4 |
+| [ZipRecruiter Job Search](https://apps.apple.com/us/app/ziprecruiter-job-search/id541933937?uo=4) (us) | 598231 | 4.86521 | Free | 0 | 0 |
 
-Repeated complaint phrases: used to love (4); their suggested recipes (3); waste of time (3); sad to see (3)
+Repeated complaint phrases: none yet
 
-- Planet Fitness, 1 star: "Locked Out Bug - I am one of many people who can’t access the app. And no, their latest update didn’t fix the issue. I am paying money every month for a membership and can’t even scan in? Fix it."
-- Workout for Women: Home & Gym, 2 star: "Used to love this app - I used to love this app when it was free. Now they want you to pay a subscription. I thought there was a free version but it’s not"
-- BetterSleep: Relax and Sleep, 1 star: "Pay Wall - I actually used to love this app. I was even considering subscribing to get all its features. Then one day my super basic mix that I used on the free version stopped being free. I thought well that’s odd. Then I come to discover 90% of what was free is now behind a pay wall. Wow. Insane g"
-- BetterSleep: Relax and Sleep, 1 star: "Disappointed - This is so disappointing. I’ve been using this app for years. I had a favorite sound for sleeping and now all those sounds I use are blocked behind a subscription paywall. Sad to see this app go down. I would’ve been open to a one-time fee but the sub model is so annoying. We have too"
-- MyFitnessPal: Calorie Counter, 1 star: "Greedy greedy greedy - Continuing to add previously free features behind a paywall. Gross. Deleting"
-- MyFitnessPal: Calorie Counter, 1 star: "horrible, cheap new owners, paywalling your Health. - used to love this app, not anymore.  myfitnesspal was my go to for years. barcode scanning was the whole reason i used it, scan your food and log it in two seconds. now that's locked behind a paywall. so is basically every feature that made the a"
+- Notes, 1 star: "Literally cannot use the app due to update. - The update information will not go away and the only button to close it is blocked by the keyboard"
+- Notes, 2 star: "Notes has become a mess - Nothing works correctly anymore. It’s so buggy. Text jumps around all over the place. Navigating audio transcripts is a nightmare. The search UI is horrible. Just straight up lazy slop from Apple."
+- Notes, 1 star: "Newest Update Bug - With the Iphone IOS Upgrade, notes has been affected. I can no longer color code text inside a table."
+- Notes, 2 star: "Wish we could turn notes into PDFs again… - I’m not sure what happened, but we used to be able to turn our notes into multi-paged PDF files when we selected the Print option. Now, it’s just the whole note (no matter how long) scrunched onto one page. The quality is really bad, too, when I zoom in to"
 
-## pets
+## hobbies & collecting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Care.com Caregiver: Find Jobs](https://apps.apple.com/us/app/care-com-caregiver-find-jobs/id1367528046?uo=4) (us) | 167170 | 4.62695 | Free | 19 | 7 |
-| [Chewy - Pet Care & Pharmacy](https://apps.apple.com/us/app/chewy-pet-care-pharmacy/id1149449468?uo=4) (us) | 1298284 | 4.91012 | Free | 4 | 1 |
-| [Instawork: Work when you want](https://apps.apple.com/us/app/instawork-work-when-you-want/id1123819773?uo=4) (us) | 104839 | 4.71481 | Free | 16 | 5 |
-| [PetDesk](https://apps.apple.com/us/app/petdesk/id631377773?uo=4) (us) | 514763 | 4.85918 | Free | 14 | 3 |
-| [Rover – Pet Sitters](https://apps.apple.com/us/app/rover-pet-sitters/id547320928?uo=4) (us) | 525348 | 4.88553 | Free | 16 | 6 |
-| [Habit Tracker](https://apps.apple.com/us/app/habit-tracker/id1438388363?uo=4) (us) | 149392 | 4.79047 | Free | 21 | 6 |
-| [Wag! - Dog Walkers & Sitters](https://apps.apple.com/us/app/wag-dog-walkers-sitters/id940734609?uo=4) (us) | 68300 | 4.76553 | Free | 30 | 6 |
-| [myPurina – Pet Rewards & Care](https://apps.apple.com/us/app/mypurina-pet-rewards-care/id1658539065?uo=4) (us) | 90215 | 4.85675 | Free | 13 | 4 |
+| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119742 | 4.58564 | Free | 0 | 0 |
+| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 617301 | 4.82809 | Free | 0 | 0 |
+| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 347190 | 4.7858 | Free | 0 | 0 |
+| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78009 | 4.66378 | Free | 0 | 0 |
+| [MONOPOLY Solitaire: Card Games](https://apps.apple.com/us/app/monopoly-solitaire-card-games/id1536804215?uo=4) (us) | 75668 | 4.69958 | Free | 0 | 0 |
+| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 114853 | 4.75382 | Free | 0 | 0 |
+| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 152040 | 4.81177 | Free | 0 | 0 |
+| [AnyList: Grocery Shopping List](https://apps.apple.com/us/app/anylist-grocery-shopping-list/id522167641?uo=4) (us) | 81894 | 4.86306 | Free | 0 | 0 |
 
-Repeated complaint phrases: bug after bug (3)
+Repeated complaint phrases: none yet
 
-- Habit Tracker, 1 star: "Nobody eats and drinks their way to a new life - A cron job does not make your goals happen. You cannot yoga and stretch your way into your goals. This is a glorified calendar. Your mood is not a set of emojis to choose from"
-- Habit Tracker, 1 star: "Useless app - Accidentally paid for the app. Support didn’t answer. Checked the app - the worst, nothing interesting and useful at all. Too bright and colourful for the eyes. Russian language is bad translated. I paid money for clunky translation. Super nice, supporters. It’s too expensive for the a"
-- Habit Tracker, 1 star: "total scam - oh my goshhh i just wanted a app to help with my unhealthy habits and was shown to be a completely free app but there was no way for me to use it without buying the premium i did not want to buy. it was shown online as free but i was just shoved in the face with "buy premium buy premium"
-- myPurina – Pet Rewards & Care, 1 star: "Updates, missing points, missing toys/ products - NO RESPONSE’S - I can’t even keep up with the updates taking up all the space on my phone on my tablet that isn’t the newest device. I never received ANYTHING but 2 free gems - my points disappear- wasn’t told - spent points on products and toys that"
-- Chewy - Pet Care & Pharmacy, 1 star: "Payment Issues Once Again, Pet Did Not Receive RX and is Now Sick - I will be taking my pet to the vet, once again, because Chewy’s payment system did not update my information when I entered in. MULTIPLE TIMES. Though I stay ahead of schedule with my pet’s prescription food. For now the third of fo"
-- Rover – Pet Sitters, 1 star: "Needs improving for Sitters!! - Customers aren’t aware of your 20% fees imposed on sitters and tips aren’t guided for customers properly! Sitters are left missing money. Secondly - reviews should be like Uber with star ratings for customers too!! It would be helpful to rate customers AFTER their fee"
