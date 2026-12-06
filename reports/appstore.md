@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-05
-Keyword groups today: cars & transport, events & community | countries: gb, us
+# App Store review report — 2026-12-06
+Keyword groups today: money & budgeting, small business & freelance | countries: gb, us
 Fetch errors: none
 
-## cars & transport
+## money & budgeting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Zutobi: Permit & Driving Prep](https://apps.apple.com/us/app/zutobi-permit-driving-prep/id1394069110?uo=4) (us) | 239537 | 4.72703 | Free | 36 | 15 |
-| [ParkNYC Powered by Flowbird](https://apps.apple.com/us/app/parknyc-powered-by-flowbird/id1135073877?uo=4) (us) | 263804 | 4.76663 | Free | 29 | 5 |
-| [Driving Theory Test 4 in 1 Kit](https://apps.apple.com/gb/app/driving-theory-test-4-in-1-kit/id829581836?uo=4) (gb) | 403034 | 4.82001 | £5.99 | 1 | 0 |
-| [YourParkingSpace - Parking App](https://apps.apple.com/gb/app/yourparkingspace-parking-app/id1107618222?uo=4) (gb) | 63045 | 4.6654 | Free | 40 | 11 |
-| [Driving Theory Test Kit | RAC](https://apps.apple.com/gb/app/driving-theory-test-kit-rac/id1442848883?uo=4) (gb) | 101977 | 4.72775 | Free | 8 | 5 |
-| [ParkWhiz - #1 Parking App](https://apps.apple.com/us/app/parkwhiz-1-parking-app/id595743376?uo=4) (us) | 187771 | 4.8066 | Free | 47 | 10 |
-| [CARFAX Car Care](https://apps.apple.com/us/app/carfax-car-care/id552472249?uo=4) (us) | 129477 | 4.84112 | Free | 20 | 3 |
-| [Driving Theory Test Kit 4 in 1](https://apps.apple.com/gb/app/driving-theory-test-kit-4-in-1/id1078352542?uo=4) (gb) | 41557 | 4.79982 | Free | 1 | 0 |
+| [Rocket Money - Bills & Budgets](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4) (us) | 413540 | 4.4713 | Free | 37 | 20 |
+| [Microsoft Excel](https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4) (us) | 1500742 | 4.74672 | Free | 24 | 5 |
+| [Microsoft Excel](https://apps.apple.com/gb/app/microsoft-excel/id586683407?uo=4) (gb) | 287329 | 4.65672 | Free | 41 | 16 |
+| [Expensify - Travel & Expense](https://apps.apple.com/us/app/expensify-travel-expense/id471713959?uo=4) (us) | 158840 | 4.63098 | Free | 47 | 11 |
+| [Plum: Smart Saving & Investing](https://apps.apple.com/gb/app/plum-smart-saving-investing/id1456139507?uo=4) (gb) | 70990 | 4.67495 | Free | 46 | 17 |
+| [EveryDollar: Budget Management](https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4) (us) | 84296 | 4.73165 | Free | 29 | 13 |
+| [MoneySavingExpert](https://apps.apple.com/gb/app/moneysavingexpert/id1590502794?uo=4) (gb) | 157489 | 4.85368 | Free | 15 | 2 |
+| [Monarch: Budget & Track Money](https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4) (us) | 121640 | 4.88957 | Free | 25 | 8 |
 
-Repeated complaint phrases: refund for unused (3); cancel my subscription (3); let you cancel (3); flash and quit (3)
+Repeated complaint phrases: cancelled my subscription (3); interest earning pockets (3); used to love (3)
 
-- Zutobi: Permit & Driving Prep, 1 star: "Paywall - Ad stated the game was free. While they found a loophole. Offering a free trial, it is not free. You cannot do any lessons- anything. As soon as you open the app- boom paywall. Not worth the time. Just go get the good ol book. It’s probably more accurate than this anyways."
-- ParkWhiz - #1 Parking App, 1 star: "Reservation not honored. - I had a reservation for this morning at the iPark garage on 15 E 83rd St NYC. When I arrived, the attendant refused to even look at my confirmed & prepaid reservation. He said the garage was full and ParkWhiz has no knowledge of the parking availability when it booked my r"
-- ParkWhiz - #1 Parking App, 1 star: "Do not use in Chicago! - This app ended up being useless in Chicago. We were unable to locate an actual lot that matched the address, descriptions and pictures of the first place we booked. The picture shows street parking that is all reserved parking; the description made no sense regarding locatio"
-- YourParkingSpace - Parking App, 1 star: "Useless - Wont login with Google or Apple, parking locations not being identified. Constant red banner saying “unauthorised” but no explanation to fix the issue."
-- ParkNYC Powered by Flowbird, 2 star: "Payment Method.. - Hate that you have to reload your account, instead of paying as you go like it used to be, despite having a card on file!"
-- ParkNYC Powered by Flowbird, 2 star: "Why so bad - Fails at many basics; you can’t paste login code. So you have to sit there and type it from your email. It alerts you long before expiration but not right before so it’s easy to miss. If you do miss the time cutoff you have to start over finding your parking code etc. Just all very unhe"
+- Rocket Money - Bills & Budgets, 1 star: "Contradictory app - Soooo, the app is designed to help people save money and cancel subscriptions that they forgot they were paying for….so basically, after I downloaded the app and put all of my information in there. I’d be paying for an app to help “un-pay” subscriptions…. I quickly uninstalled th"
+- Plum: Smart Saving & Investing, 1 star: "Was a good app - This used to be a great app but they have recently changed it- it’s now very confusing to set up pockets to save money and seems to have become more expensive to use. I’ve been using it for several years but I am now looking to move to a different savings app."
+- Plum: Smart Saving & Investing, 1 star: "Must pay for interest on savings - Had a savings pot closed with talk of great things coming to then find out the great things are requiring to pay for the top tier subscription to get interest on savings. Absolute joke. Emptied my accounts and using a far superior service now in trading 212"
+- Plum: Smart Saving & Investing, 1 star: "Leaving after nearly 6 years - I’ve been with Plum for nearly 6 years and I’ve regularly recommended it to others. This week they’re removing the ability to have separate interest-bearing pots and a technical issue during this switch nearly caused chaos with my existing funds and investments. Comms "
+- Plum: Smart Saving & Investing, 3 star: "Disappointed - I’ve always loved and believed in Plum. I even invested in the company when I first got the chance. However, I’ve been seeing a bit of a decline recently - it used to be possible to create pockets that earned interest, now that’s gone, unless you pay X amount of money for the most exp"
+- Microsoft Excel, 1 star: "Another MS rip off - I bought Word over 10 yrs ago which included Excel. Now it seem I have to buy the upgraded (which means a bunch of stuff I don’t need or want.) I had years of data which I am locked out of. Thanks but no thanks, I’d never buy another MS product again."
 
-## events & community
+## small business & freelance
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Sam's Club Shopping & Delivery](https://apps.apple.com/us/app/sams-club-shopping-delivery/id382497397?uo=4) (us) | 5683204 | 4.89102 | Free | 20 | 3 |
-| [BJs Wholesale Club](https://apps.apple.com/us/app/bjs-wholesale-club/id1287596508?uo=4) (us) | 1133723 | 4.84138 | Free | 14 | 3 |
-| [Eventbrite](https://apps.apple.com/us/app/eventbrite/id487922291?uo=4) (us) | 1854541 | 4.89614 | Free | 19 | 10 |
-| [Eventbrite](https://apps.apple.com/gb/app/eventbrite/id487922291?uo=4) (gb) | 359646 | 4.82273 | Free | 27 | 7 |
-| [Co-op Membership: Shop & Save](https://apps.apple.com/gb/app/co-op-membership-shop-save/id1473611046?uo=4) (gb) | 120097 | 4.77041 | Free | 16 | 2 |
-| [The Knot: Wedding Planner App](https://apps.apple.com/us/app/the-knot-wedding-planner-app/id457941553?uo=4) (us) | 224969 | 4.85451 | Free | 30 | 3 |
-| [AAA Auto Club](https://apps.apple.com/us/app/aaa-auto-club/id1094393125?uo=4) (us) | 95470 | 4.82831 | Free | 8 | 1 |
-| [Zola - Wedding Planner](https://apps.apple.com/us/app/zola-wedding-planner/id852691916?uo=4) (us) | 99648 | 4.9127 | Free | 30 | 7 |
+| [Fetch: Earn Rewards Every Day](https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649?uo=4) (us) | 7935226 | 4.85078 | Free | 11 | 1 |
+| [Ibotta: Save & Earn Cash Back](https://apps.apple.com/us/app/ibotta-save-earn-cash-back/id559887125?uo=4) (us) | 1983840 | 4.79919 | Free | 15 | 3 |
+| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200442 | 4.64792 | Free | 31 | 6 |
+| [Receipt Hog: Shopping Rewards](https://apps.apple.com/us/app/receipt-hog-shopping-rewards/id525373618?uo=4) (us) | 279271 | 4.7499 | Free | 14 | 3 |
+| [Scanner App: Genius Scan](https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876?uo=4) (us) | 1383043 | 4.89891 | Free | 2 | 2 |
+| [TopCashback: Cashback Deals](https://apps.apple.com/gb/app/topcashback-cashback-deals/id408175694?uo=4) (gb) | 158165 | 4.79426 | Free | 25 | 6 |
+| [Adobe Scan: PDF & Doc Scanner](https://apps.apple.com/gb/app/adobe-scan-pdf-doc-scanner/id1199564834?uo=4) (gb) | 197667 | 4.83092 | Free | 7 | 3 |
+| [Pogo: Earn Cash & Rewards](https://apps.apple.com/us/app/pogo-earn-cash-rewards/id1509325230?uo=4) (us) | 148198 | 4.84724 | Free | 27 | 10 |
 
-Repeated complaint phrases: way to save (3)
+Repeated complaint phrases: again and again (3)
 
-- Sam's Club Shopping & Delivery, 2 star: "Payment issues - Not sure what’s going on with the App, but I had to input payment info multiple times. Kept giving me a cannot save card now error."
-- Sam's Club Shopping & Delivery, 3 star: "Check out - Using the app is easy. It freezes at times. I wanted to do a pick up at 11, the app told me I had to check out by 8:14 to keep my reservation. When I tried to check out at 8:05 it said it expired and I had to pick another time that I didn’t like."
-- Sam's Club Shopping & Delivery, 3 star: "Not bad app - Wish they had more upscale offerings like Costco"
-- Eventbrite, 1 star: "Doesnt work well - Bad enough I need to download their app just to get the tickets, but it crashes and can’t find my tickets. I then need to search for them but only through the email. No clear way to download them to my wallet but it says there is. Im not sure whose rating this highly but I suspect"
-- Eventbrite, 1 star: "Scam - Don’t buy tickets through here. An event scammed me and never refunded me my money and the customer service here doesn’t do anything about it. They have options to open up a claim but no one ever gets back to you!"
-- Eventbrite, 1 star: "What the heck?! - This used to be such a nice, easy app to use. They made updates that have made signing up for monthly events 10 times harder! Why?? Why do I now get 3 emails about the 1 event? Why, do I have to add my name when it’s already showing? Why, can’t I sign up for the weekly events like "
+- Ibotta: Save & Earn Cash Back, 1 star: "Scam - They’ll deactivate your account without cause and keep your earnings so that they won’t have to pay out."
+- Pogo: Earn Cash & Rewards, 1 star: "Not worth the app - I tried to redeem my rewards. Ordinary for you to redeem them you have to submit your driver’s license."
+- Pogo: Earn Cash & Rewards, 1 star: "Not great anymore - I’ve been using this app for a few years and used to love it. They would give you points when you would visit places but now they don’t. They only give you videos to watch or long surveys that are not worth much. It takes so much longer to earn points now. I don’t know if I’ll co"
+- Fetch: Earn Rewards Every Day, 3 star: "Please make this optional - I only use Fetch to scan my receipts and play games. Getting interrupted after scanning with pop-ups, video ads, and unsolicited bonus point prompts is frustrating and slows down the app. Please add an option to opt out of extra point promos and post-scan ads so users can"
+- Ibotta: Save & Earn Cash Back, 1 star: "Unhappy - I used to love ibotta , but within the last three weeks I’ve submitted receipts and did not get cashback. I submitted two receipts yesterday from Walmart. It said I was getting $47.50 back on fifty cents  back on the other. It was pending and then it said that I had zero coming back. I lit"
+- Ibotta: Save & Earn Cash Back, 1 star: "Scam App - So many hoops to jump through, disappearing deals and of course the awful Hershey promo. Waste of time."
