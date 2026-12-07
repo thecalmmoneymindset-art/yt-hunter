@@ -1,76 +1,60 @@
-# YouTube demand report — 2026-12-06
-Videos scanned: 67 | signal comments (all types): 47 | window: last 120 days
-Categories scanned today: cooking & meal planning, health & fitness, senior & elderly care, parenting & family, weddings & events, pets, hobbies & collecting
+# YouTube demand report — 2026-12-07
+Videos scanned: 51 | signal comments (all types): 34 | window: last 120 days
+Categories scanned today: gaming & tabletop, sports & clubs, outdoors & camping, cycling & running, cars & motoring, education & study, students & campus
 API errors: none
 
 ## Recurring phrases in signal comments (candidate problems)
-- ve been trying (2)
-- waste of time (2)
-- taste the same (2)
-- gotta buy them (2)
-- waste of money (2)
+- please please please (7)
+- what's the name (2)
+- app is astra (2)
 
 ## Signals per category (top 6 each; a category with 0 means nothing found, not nothing exists)
-### cooking & meal planning — 1 signal comments across 1 videos
-- [would_pay] score 3.0, 0 likes — "Years ago my dad told me Aldi’s mayo taste the same as Hellman’s. Yeah, it did not taste the same.  There are a few things I will buy only one brand. Hellman’s, Jiff or Skippy PB,Puffs tissues and Northern TP." — _11 Ways to Keep Your Grocery Bill Low (Without Eating Cheap Food)_ (https://youtu.be/Q0tVUZBoF8I)
-### health & fitness — 0 signal comments across 0 videos
-### senior & elderly care — 1 signal comments across 1 videos
-- [manual_pain] score 4.23, 1 likes — "Omg dude!  I’m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I’ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I’ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It’s so hard cause even I dont 100% want to get rid of thi" — _Clearing Out a Garage Full of Memories & Tools and dealing with dementia_ (https://youtu.be/e6zWE9uIku4)
-### parenting & family — 0 signal comments across 0 videos
-### weddings & events — 1 signal comments across 1 videos
-- [ask_for_tool] score 4.23, 1 likes — ". Is there a way to take deposits through this event management and track remaining balances?" — _GoHighLevel ALL NEW Event Management Feature - FULL TUTORIAL_ (https://youtu.be/usfSrtSVWGc)
-### pets — 0 signal comments across 0 videos
-### hobbies & collecting — 8 signal comments across 7 videos
-- [would_pay] score 6.3, 2 likes — "As an Indiana fan I would buy in an instant" — _I Can’t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!_ (https://youtu.be/mMLruVS-bjg)
-- [would_pay] score 3.0, 0 likes — "I think it pretty fair!! I mean I would pay more for shipping if it something of value due to all the horror stories I’ve seen about shipping companies" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
-- [would_pay] score 3.0, 0 likes — "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about." — _Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?_ (https://youtu.be/G-YB9PJCx1w)
-- [would_pay] score 3.0, 0 likes — "From "I gotta buy them before none are left" To "I gotta buy them because I get the cards I want so easily".  They finally understood us... now take my money 😂😂😂😂😂" — _Pokemon Scalpers Are Pissed._ (https://youtu.be/c4qDqHsqTXc)
-- [manual_pain] score 2.5, 0 likes — "I've been thinking about getting a 3000 myself. Fully offline, zero hallucinations, no subscriptions, and an unlimited context window. Only downside is that I have to generate all the tokens manually. 😂" — _The Ultimate Beginner’s Guide to Hermes Agent_ (https://youtu.be/XNcKUSL1CTE)
-- [ask_for_tool] score 2.5, 0 likes — "One issue. My locally hosted llm is listening at localhost /pport and I am connecting it with a python WebView for chat. Is there a way I can grant it autonomy to create edit execute files locally on windows environment ??" — _They Shrunk a 54GB AI Model to 8GB... It Got BETTER?! #localai  #qwen #ai_ (https://youtu.be/qskvVBnDQeY)
+### gaming & tabletop — 3 signal comments across 1 videos
+- [would_pay] score 8.38, 5 likes — "First game is so good. I will happily buy that game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- [would_pay] score 6.3, 2 likes — "I would pay zero dollars for that fishing game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- [ask_for_tool] score 2.5, 0 likes — "Does anyone know if there’s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+### sports & clubs — 0 signal comments across 0 videos
+### outdoors & camping — 0 signal comments across 0 videos
+### cycling & running — 0 signal comments across 0 videos
+### cars & motoring — 0 signal comments across 0 videos
+### education & study — 24 signal comments across 2 videos
+- [ask_for_tool] score 17.35, 379 likes — "For anyone wondering what's the app name it's Astra Ai" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 8.71, 11 likes — "What is the name of this app?" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 7.36, 6 likes — "Tell me name of this app please didi" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 5.97, 3 likes — "What is the name of this app  I really need  Not only me everyone needs it" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 5.97, 3 likes — "Name of the app / website" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 4.23, 1 likes — "What's the name of this app" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+### students & campus — 0 signal comments across 0 videos
 ### trending — 0 signal comments across 0 videos
 
 ## Same ask on 2+ different videos (strongest evidence of a real recurring need)
 - none yet
 
 ## Money-method verdicts (what viewers say happened when they tried it; anecdotes, not proof)
-- 13 likes — "FIX LATAM AND OCEANÍA PRIZES FOR THE FINALS PLEASE! The reliability of the tournaments depends on THE PRIZES. don’t gatekeep the participation prizes under the top. It’s unfair and people wont travel to our country since without that it’s not worth it." — _《OFFICIAL》 New TCG App "DIGIMON ALYSION" Promotion Video_ (https://youtu.be/hVOArd4R8PA)
-- 4 likes — "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned 👍" — _How We're Saving Tons Of Silicone For Our Small Molds_ (https://youtu.be/GJqCg3Anc_I)
-- 3 likes — "casinos have been doing this for a LOOOOONG time...go after them first if you are going to go after ppl for trying to scam others out of their money" — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
-- 3 likes — "I always thought physical trading cards was a waste of time, but at least you had something. Buying digital ones is just subhumanly dumb." — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
-- 3 likes — "What a scam. I can't believe ppl are actually into this. I get that it's a fun hobby ( I'm a millennial - I used to collect XMEN cards back in the day) but I think THIS is becoming predatory.😅 " — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
-- 2 likes — "I just buy cards that I think look cool and NO slabs. Those things are scam cubes." — _Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards_ (https://youtu.be/axjkh8Pjcn8)
-- 2 likes — "It's a scam. I don't know how anyone can defend this and say it's 'Not bad' ...   It's a complete scam, unless you're spending THOUSANDS you won't get anything decent.  On top of that, having a fee to open packs and ship cards is a scam as well.   Avoid these sites." — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
-- 2 likes — "Its a scam. You pay to open. Have to pay to get paid pay to have an account and pay to get your card shipped to you." — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
-- 1 likes — "Unless your coordinating buy outs just stick to buying good pokemon with good art if you want to invest . The real gains are people manipulating and taking cards like LC from 400-1000$ to 18k-45k. The throwing darts at the board until one sticks doesnt work well for investment" — _This Is Exactly How I'd Restart My Pokémon Collection In 2027!_ (https://youtu.be/-xWOsjNVz_g)
-- 1 likes — "SCAM SITE / OPEN FEE/ SELL FEE/ WITHDRAW FEE/ % ARE SHIT/ DON'T GAMBLE KIDS! IT WILL DESTROY YOUR LIFE! ESPECIALLY DON'T GAMBLE AND DON'T BELIEVE IF IT'S PROMOTED BY PEOPLE WHO SIT AT HOME AND LIVE THEIR LIFE HOW THEY WANT WHILE ALWAYS RECORDING! THEY USING YOU!" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
-- 1 likes — "Easy. Anything Logan Paul does is a scam" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
-- 1 likes — "People don’t learn anything associated with Paul family is a scam" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
+- 0 likes — "wooohoooo more ai scam game demos on steam …. basically 90% of steam is full of this ai trashgames nowadays 🤣🤣🤣🖕" — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- 0 likes — "Its a scam bc it wants money nonstop" — _Literally after three failed exams, I found this app🥹🥹#astraai #studentlife #examprep_ (https://youtu.be/mtpY1DC6IM4)
+- 0 likes — "Alignment is based on your personal morality and since human have an incredibly wide view of morality it is no wonder that for 50+ years we have been fighting about alignment. It is an attempt to take the human experience and boil it down to two letters that define your existence. People are very complex, so it doesn't work. Too many people think you act a certain way because your alignment is "x"" — _Alignment Is a Tool, Not a Trap_ (https://youtu.be/IGdB2xunPNg)
+- 0 likes — "That's why buying a new car or truck is just not worth it you can't even work on a vehicle you bought. Lease is sounding like a lot better option like with my Toyota 3yr free old change." — _Track DIY Maintenance And Oil Changes With This App | How To Set Up & Features Explained_ (https://youtu.be/5CnUjbSiV_Y)
+- 0 likes — "Paramr class totally waste of time exam mein Parmar ka padhaya 0 % aata hai" — _HOW TO FINISH YOUR LECTURES FASTER? _ (https://youtu.be/4Kp2GylsQ8A)
 
 ## Videos with most signal comments
-- 11 signals — We Tested Logan Paul's New Digital Pokémon Mystery Packs... (TOAK Pulls, 235268 views) https://youtu.be/s67te-4YOtA
-  - description: Today, we are taking a deep dive into Logan Paul's digital mystery pack website and it's worse than we thought... --------------------------------------------------------------------------------------------------------- 👉Get Hat Tricks HERE: https://toakpulls.com/products/hat-trick-mystery-pack 👉Become A Member HERE: https://www.youtube.com/@TOAKPulls/membership --------------------------------------------------------------------------------------------------------- Check Out Our Socials!  ►TikT
-- 7 signals — Trading Card Collecting Takes A DYSTOPIAN Turn (The Young Turks, 120256 views) https://youtu.be/RXTUQYkmKsI
-  - description: Digital trading card platforms are turning trading card collecting into a disturbing form of gambling. Ana Kasparian discusses on The Young Turks. Do you agree with TYT's take? Tell us what you think in the comments below.   SUBSCRIBE today: ☞ https://go.tyt.com/ytsubscribe  🔥 Tired of corporate media? Get honest news and bold commentary with TYT. 📲 Click Subscribe → https://go.tyt.com/subscribe 🔔 Hit the bell icon so you never miss an episode! 🫶 Love this video? Leave a Super Thanks (💖) and hel
-- 4 signals — I Can’t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack! (American Arbitrage Cards, 365990 views) https://youtu.be/mMLruVS-bjg
-- 3 signals — Pokemon Scalpers Are Pissed. (Just NickO, 9043647 views) https://youtu.be/c4qDqHsqTXc
-- 2 signals — This Is Exactly How I'd Restart My Pokémon Collection In 2027! (Phillips Collectibles, 187763 views) https://youtu.be/-xWOsjNVz_g
-  - description: How I'd Restart My Pokémon Collection in 2027! (Buy What Everyone's Ignoring)  Collectr is the sponsor of today's video. Collectr is a next-generation collectible portfolio manager. It allows you to track and value all your raw, graded and sealed cards in your hand.  You can download Collectr and try the app today: 🔗 IOS: https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248 🔗 Google Play:  https://play.google.com/store/apps/details?id=com.collectrinc.collectr&hl=en_AU 🔗Website: 
-- 2 signals — 11 Ways to Keep Your Grocery Bill Low (Without Eating Cheap Food) (Frozen Pennies, 30157 views) https://youtu.be/Q0tVUZBoF8I
-  - description: You can be frugal and still be unapologetically picky about the food you eat. With grocery prices putting pressure on household budgets, it's easy to assume that spending less means settling for lower-quality food. But I believe we can be much smarter about how we spend our grocery dollars.  In this video, I'm sharing 11 ways to slash your grocery bill without buying cheaper food. We're challenging some conventional frugal living advice, rethinking our grocery shopping habits, and taking a close
-- 2 signals — Google Flow छोड़ो! 😱 ये FREE AI Tool Unlimited Long Video बनाता है | image to video ai free 🔥 (Creator Search 2.0, 326405 views) https://youtu.be/Xsb3eYflajg
-  - description: Google Flow छोड़ो! 😱 ये FREE AI Tool Unlimited Long Video बनाता है | image to video ai free 🔥  ‪@ManojDey‬ ‪@Arvindzone‬ ‪@CreatorSearch20‬ ‪@SpreadingGyanOfficial‬ ‪@Invisiblegyan_official‬ ‪@ArvindzoneExtra‬ ‪@YtAmanTech‬ ‪@YtRitik  Aaj ke is video mein maine ek aise FREE AI Tool ke baare mein bataya hai jisse aap image ko video mein convert kar sakte hain aur long AI videos create kar sakte hain. Agar aap image to video AI free tool, AI video generation ya Google Flow ke alternative ki तलाश m
-- 1 signals — Can You MAKE Money Opening Sports Cards in 2026? (Wayne Collection, 150832 views) https://youtu.be/DQMKdKZtkhA
-  - description: Whatnot = Free $15 on me on your first purchase on Whatnot (can be used anywhere on the app) https://whatnot.com/invite/waynecollection  https://shopwaynecollection.com  Whatnot - Sell on Whatnot and get $150 cash match for your first 7 days: https://www.whatnot.com/invite/seller/waynecollection  WayneFam = YouTube Channel Membership – Join, it’s only a $1 https://www.youtube.com/channel/UC3cnBYHOE82T2wxguAsPe9w/join  PSA $25 off for New PSA Customers!  Use Code Wayne25 at Shipping & Billing Scr
-- 1 signals — How to Start Collecting Pokémon Cards in LATE 2026 (Collector's Corner TCG, 188280 views) https://youtu.be/inuZcgpOHEs
-  - description: 🥇 Check out my FAVORITE way to build, sort, and track my TCG collection with the Collectr app today! Use the link https://link-to.app/amMGkitMif to let them know I sent you!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  👇 My favorite things (affiliate links also support the channel!):  ✅ CHANNEL PARTNERS (what I use):   ● My Sleeves: https://strictlysealed.com/?ref=Corner5       ◆ Code CORNER5 for 5% off   ● My Cases: https://dragonscalesupplies.com       ◆ Code CORNER
-- 1 signals — I Made Viral NEW AI Animation Videos Using Claude (FREE Skill) (Higgsfield AI, 268805 views) https://youtu.be/GrFez9F0TF4
-  - description: 👉 All Prompts + Claude Skills: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx 🧩 Try Higgsfield MCP: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-DwyYVA  How to make animated faceless YouTube Shorts from scratch with Claude Code and Higgsfield MCP. The full workflow in three visual styles: 2D stickmen in a 3D world, 8-bit animation, and full 3D.  Want to make your own? Grab the free library of 50 ideas with ready-to-use scripts, plus the prompts and Claude skills from this vi
-- 1 signals — Clearing Out a Garage Full of Memories & Tools and dealing with dementia (The Millennial Inheritance with Nick Fox, 25284 views) https://youtu.be/e6zWE9uIku4
-  - description: Suggested Description: Going through a loved one’s workshop or garage isn't just physical work—it’s an emotional journey, especially while navigating dementia. Sending so much love and support to Lois.  What was the hardest room or category of items for you to sort through during an estate clear-out?  #EstatePlanning #GarageCleanout #DementiaCare #CaregiverSupport #MillennialInheritance #Shorts
-- 1 signals — Run 400B+ AI Models on a 4GB Laptop (AirLLM) (Cloud Codes, 397644 views) https://youtu.be/tqpar1iyxiU
-  - description: Frontier open-weight models like DeepSeek-R1, Kimi-K3, and Llama 405B normally demand around 1,400 GB of memory to run. Building an enterprise server rig with that much VRAM costs more than most people make in a year—which is why these massive models have always been locked behind pay-per-token cloud APIs and monthly subscription tiers.  AirLLM completely changes the game.   Instead of forcing the entire neural network into your GPU's VRAM all at once, AirLLM streams and executes the model layer
-- 1 signals — PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards (Kyky Rips, 190885 views) https://youtu.be/kJnlZ1p8Lds
-- 1 signals — How to AFFORDABLY Buy Pokémon Cards in LATE 2026 (Collector's Corner TCG, 150295 views) https://youtu.be/wUFOKRtnSl0
-  - description: 🥇 Buy AFFORDABLE cards straight from Japan with Buyee! Join with my link https://buyee-link.co/collectorscornertcg to get 10% off your first purchase!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  Pokémon Center Drops YT Channel: https://www.youtube.com/@Itwasneveraphasecards  Pokémon Center Drops Discord: https://discordbotlist.com/servers/rattlepokemon/join#goog_rewarded  👇 My favorite things (affiliate links also support the channel!):  ✅ CHANNEL PARTNERS (what I us
-- 1 signals — The Ultimate Beginner’s Guide to Hermes Agent (Metics Media, 675178 views) https://youtu.be/XNcKUSL1CTE
-  - description: Get your own AI agent running 24/7, then climb six levels. Message it on Telegram, connect Google Drive, train it, automate a weekly chore, and give it a team. This Hermes Agent tutorial is for complete beginners. ✅ Hermes VPS (Exclusive Discount): https://meticsmedia.com/hermes-EPQ ✅ Nous Portal (First Month $15 Off*): https://meticsmedia.com/nous-EPQ  *NOUS PORTAL UPDATE: The deal changed after we filmed. Instead of $22 in credits for $5, you now get the Plus subscription for $5 (normally $20)
+- 28 signals — Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams (Vandana Asnani, 9502453 views) https://youtu.be/m877QS66emc
+- 5 signals — This Game Was Built Only With AI in 11 Weeks (Stefan 3D AI, 363894 views) https://youtu.be/6a5VLKPlJRo
+  - description: My subscribers started making their own games with AI, and some of them are crazy good.   🔹 Try TripoAI and get 500 free credits: https://studio.tripo3d.ai/home?via=stefan&invite_code=GY5YYQ  I reached out to most of the developers and asked how they built their games and what it cost them. There's a cozy fishing game Claude built through Blender MCP, a pixel-art diorama RPG where every single asset is code, a 1920s fishing and smuggling game one developer has been making with Claude for 11 week
+- 1 signals — How to use one of the most underrated revision tools you already own 📚🧠✍🏼 (Freya Loren, 103815 views) https://youtu.be/ImiKbRenTFo
+  - description: How to use one of the most underrated revision tools you already own 📚🧠✍🏼  Turn your notes into exam questions and mini mark schemes so you’re not just learning information, you’re learning how to turn it into marks!  Study smarter, not harder 💗  #StudySmarterNotHarder #StudyTips #RevisionTips #StudyTok #ExamTips   Top is gifted by @Lagence   and jewellery by @Swarovski
+- 1 signals — Literally after three failed exams, I found this app🥹🥹#astraai #studentlife #examprep (Study tips with komal, 90895 views) https://youtu.be/mtpY1DC6IM4
+- 1 signals — Alignment Is a Tool, Not a Trap (The Bard’s College, 3632 views) https://youtu.be/IGdB2xunPNg
+  - description: Alignment is a polarizing topic in the D&D community: Some people love it and use it for every character, and others have a real distaste for it. But why? In this video, I want to talk about how alignment can be a tool for good in your games, and why it sometimes gets co-opted for evil instead.  Thanks for watching, and if you enjoyed the video, leaving a like is always appreciated! If you want to see more, you should subscribe to the Bard's College! I make videos all about D&D, DMing and everyt
+- 1 signals — Track DIY Maintenance And Oil Changes With This App | How To Set Up & Features Explained (BrandWraps, 2588 views) https://youtu.be/5CnUjbSiV_Y
+  - description: Not affiliated with CARFAX, I just really like this app!  Looking for an easy way to track oil changes and DIY vehicle maintenance? In this video, I review the free CARFAX Car Care app and explain how it helps you organize your vehicle’s service history, monitor upcoming maintenance, and keep records of work you perform yourself.  I’ll walk through the app’s main features, including:  - Tracking oil changes and routine maintenance - Adding DIY service records and receipts - Viewing your vehicle’
+- 1 signals — HOW TO FINISH YOUR LECTURES FASTER?  (SAFAR_PARMAR, 184361 views) https://youtu.be/4Kp2GylsQ8A
+  - description: Does a 1-hour lecture take you 2–3 hours to complete? Do you constantly pause videos, make notes, rewind explanations and still feel like you're falling behind your study schedule?  If you're preparing for SSC, UPSC, Banking or other competitive exams, this can be frustrating — especially when you have multiple lectures and subjects to cover every day.  In this video, we discuss why a 1-hour lecture takes you 3 hours, how to study more efficiently, and how to manage multiple lectures without con
+- 0 signals — MATHEMATICAL TOOLS for Physics in 90 mins | Full Chapter Mind Map Revision | Class 11 JEE Physics (Vora Classes, 8833 views) https://youtu.be/vcd7FbpI7EE
+- 0 signals — How to Use Google Gemini Step by Step (It Can Do Your Work Now) (Teacher's Tech, 143023 views) https://youtu.be/ntVTAaHL5KM
+- 0 signals — Class 7 Science Complete Revision for Half Yearly | NCERT Chapters 1 to 7 Complete Revision (StudySmart with Aishwarya Didi, 26142 views) https://youtu.be/VWyO1_LaPYY
+- 0 signals — This FREE Website Makes Your Exam Paper in 1 Minute 🤯 | Any Class, Any Chapter #shorts (Shubham Setia, 509946 views) https://youtu.be/3LV-JY3-QXI
+- 0 signals — Ferramentas digitais para mestres de RPG de mesa! (Tenda Arcana RPG, 4152 views) https://youtu.be/aqfbxhgvGSI
+- 0 signals — Best Tablet for Students under 30000 - With Stylus & Fast Charging - Best Tablets to Buy in Sale (That Tech Guy , 174136 views) https://youtu.be/blksq8_kmFE
+- 0 signals — 50 minute Indoor Cycling Workout Cadaqués Spain with Telemetry Display 4K Video (Indoor Cycling Videos, 8197 views) https://youtu.be/NvYFPwZs3dM
+- 0 signals — RGS TOOLS SECRET CHEAT CODE in Indian Bike Driving 3d | NEW UPDATE 🔥Part- 5 (IGS GAMER, 1217290 views) https://youtu.be/AhjLAtJLqvU
