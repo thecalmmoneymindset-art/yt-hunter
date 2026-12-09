@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-08
-Keyword groups today: health & fitness, pets | countries: gb, us
+# App Store review report — 2026-12-09
+Keyword groups today: study & work, hobbies & collecting | countries: gb, us
 Fetch errors: none
 
-## health & fitness
+## study & work
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=4) (us) | 2401856 | 4.71411 | Free | 32 | 15 |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/gb/app/myfitnesspal-calorie-counter/id341232718?uo=4) (gb) | 477864 | 4.70409 | Free | 33 | 8 |
-| [Reminders](https://apps.apple.com/us/app/reminders/id1108187841?uo=4) (us) | 1084789 | 4.82753 | Free | 17 | 3 |
-| [BetterSleep: Relax and Sleep](https://apps.apple.com/us/app/bettersleep-relax-and-sleep/id314498713?uo=4) (us) | 390986 | 4.74122 | Free | 35 | 22 |
-| [ShutEye®: Sleep Tracker, Sound](https://apps.apple.com/us/app/shuteye-sleep-tracker-sound/id1490078804?uo=4) (us) | 350704 | 4.76389 | Free | 43 | 24 |
-| [Workout for Women: Home & Gym](https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4) (us) | 532724 | 4.84591 | Free | 19 | 9 |
-| [Finch: Self-Care Pet](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748?uo=4) (us) | 783554 | 4.94721 | Free | 5 | 1 |
-| [Tasty: Recipes, Cooking Videos](https://apps.apple.com/us/app/tasty-recipes-cooking-videos/id1217456898?uo=4) (us) | 433027 | 4.90794 | Free | 11 | 3 |
+| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1075764 | 4.70925 | Free | 26 | 10 |
+| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210312 | 4.56898 | Free | 36 | 9 |
+| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 474241 | 4.71774 | Free | 30 | 19 |
+| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 795369 | 4.7661 | Free | 29 | 12 |
+| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200501 | 4.64794 | Free | 31 | 6 |
+| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 467738 | 4.76316 | Free | 21 | 8 |
+| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 680901 | 4.838 | Free | 20 | 5 |
+| [Structured: Daily Planner Todo](https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946?uo=4) (us) | 169864 | 4.79286 | Free | 19 | 7 |
 
-Repeated complaint phrases: used to use (3); used to love (3)
+Repeated complaint phrases: fix the search (3)
 
-- Workout for Women: Home & Gym, 2 star: "Used to love this app - I used to love this app when it was free. Now they want you to pay a subscription. I thought there was a free version but it’s not"
-- BetterSleep: Relax and Sleep, 1 star: "They don’t care about your loyalty - Because BetterSleep refuses to listen to their customers and maintains a predatory paywall, here’s three better apps that have much larger truly free functionality:  -Medito: Free sleep stories and sounds, my new favorite. -Insight Timer: Thousands of free medita"
-- BetterSleep: Relax and Sleep, 1 star: "Pay Wall - I actually used to love this app. I was even considering subscribing to get all its features. Then one day my super basic mix that I used on the free version stopped being free. I thought well that’s odd. Then I come to discover 90% of what was free is now behind a pay wall. Wow. Insane g"
-- BetterSleep: Relax and Sleep, 1 star: "Disappointed - This is so disappointing. I’ve been using this app for years. I had a favorite sound for sleeping and now all those sounds I use are blocked behind a subscription paywall. Sad to see this app go down. I would’ve been open to a one-time fee but the sub model is so annoying. We have too"
-- MyFitnessPal: Calorie Counter, 2 star: "Used to be decent. Now a spam for premium - Your app is SO INCREDIBLY FRUSTRATING. I used to use and pay for it. I probably would have again after even a couple of days but I am so incredibly mad at the SPAMMING with every key press that you push to premium that I am now literally downloading and le"
-- MyFitnessPal: Calorie Counter, 3 star: "No longer  a subscriber - After being a subscriber I decided to cancel my subscription until I look at other apps as well since I use more than one app to track my workouts and other stats.  The app worked like a charm while I have been subscribing but now it glitches and freezes for now reason.  Af"
+- Microsoft OneNote, 1 star: "Workspaces destroyed the app - This used to be one of my favorite apps. There was a recent update and Workspaces got added to the app. Since then the app does not function at all. It constantly freezes and stops working. I have an iPhone 17 Pro with the latest iOS update."
+- Microsoft OneNote, 1 star: "Bad - It’s so slow, takes forever to sync and copy and is crashes a lot and takes forever to clean up"
+- Microsoft OneNote, 1 star: "Need help with an issue - I am new to Microsoft OneNote but for some reason for when I try to create a notebook, the same issue always pops up. It tells me ‘Cannot Create This Notebook. The location may not be available at this time, or  you might not have permission to save files to it. Also try us"
+- Microsoft OneNote, 1 star: "Not really OneNote at all - All data is online, which voids my using it for work. Useless for PII.  Add to this a crippled set of functions and options, I see this as a complete and epic failure."
+- Glassdoor | Jobs & Careers, 1 star: "Don’t bother, it’s all phishing! - You’d be better off putting on some boots & a mini skirt and picking the worst corner in town to stand on. You have a better chance at selling your kidney, than actually getting a chance to get in touch with a “potential employer”. There is not one helpful thing ab"
+- Glassdoor | Jobs & Careers, 1 star: "Not user friendly - Used to be a great resource but now they pressure you to share your own personal data in order to get access to all reviews about a company. It’s selfish and really frustrating.. doesn’t put the community or people at the center of the experience. I don’t want to share new data e"
 
-## pets
+## hobbies & collecting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Care.com Caregiver: Find Jobs](https://apps.apple.com/us/app/care-com-caregiver-find-jobs/id1367528046?uo=4) (us) | 168079 | 4.62803 | Free | 19 | 9 |
-| [Chewy - Pet Care & Pharmacy](https://apps.apple.com/us/app/chewy-pet-care-pharmacy/id1149449468?uo=4) (us) | 1312920 | 4.91 | Free | 8 | 0 |
-| [Instawork: Work when you want](https://apps.apple.com/us/app/instawork-work-when-you-want/id1123819773?uo=4) (us) | 105337 | 4.71515 | Free | 11 | 2 |
-| [PetDesk](https://apps.apple.com/us/app/petdesk/id631377773?uo=4) (us) | 516304 | 4.85927 | Free | 14 | 3 |
-| [Rover – Pet Sitters](https://apps.apple.com/us/app/rover-pet-sitters/id547320928?uo=4) (us) | 527541 | 4.88567 | Free | 16 | 6 |
-| [Finch: Self-Care Pet](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748?uo=4) (us) | 783683 | 4.94721 | Free | 5 | 1 |
-| [Wag! - Dog Walkers & Sitters](https://apps.apple.com/us/app/wag-dog-walkers-sitters/id940734609?uo=4) (us) | 68447 | 4.76556 | Free | 31 | 6 |
-| [Finch: Self-Care Pet](https://apps.apple.com/gb/app/finch-self-care-pet/id1528595748?uo=4) (gb) | 80391 | 4.9299 | Free | 4 | 2 |
+| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119766 | 4.58564 | Free | 21 | 11 |
+| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 617945 | 4.82809 | Free | 32 | 6 |
+| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 350930 | 4.78568 | Free | 25 | 9 |
+| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78199 | 4.66415 | Free | 15 | 7 |
+| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 114920 | 4.75357 | Free | 29 | 12 |
+| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 152483 | 4.81196 | Free | 3 | 2 |
+| [AnyList: Grocery Shopping List](https://apps.apple.com/us/app/anylist-grocery-shopping-list/id522167641?uo=4) (us) | 82022 | 4.86306 | Free | 3 | 1 |
+| [Collectr - TCG Collector App](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248?uo=4) (us) | 71891 | 4.88323 | Free | 14 | 7 |
 
-Repeated complaint phrases: none yet
+Repeated complaint phrases: canceled my subscription (3); trying to charge (3)
 
-- Instawork: Work when you want, 2 star: "Ai support is SO BAD. - I wish I can add pictures of proof but Instawork clocked me out of work while I was working and I was depending on instant pay for bills. Clocking out required a code so when I finally got on my app to input it, they said I can’t get paid until support fixes it.. here we are "
-- Finch: Self-Care Pet, 3 star: "Good idea, but… - Finch worked really well for me for about 6 months. Bought a year’s subscription.  Until I missed a few days… and I realized how much time I’d been wasting every day buying him new clothes, re-decorating his house, and sending him off on new adventures.  So, if you don’t mind wasti"
-- Rover – Pet Sitters, 1 star: "They don’t care for animal safety!! - Rover does not care about animal safety!! Please read!  I was a star status sitter who was loyal to Rover following the terms with repeat clients, 5 star reviews and multiple bookings.   I had one unfortunate booking that was not as it appeared. The account owne"
-- Rover – Pet Sitters, 1 star: "GREEDY COMPANY - I used to love rover but you guys have gotten so greedy. I do not care what excuse you have for their use, the fees you take from our earnings as pet sitters is way too much. If you take less from everyone, you would still have more than enough. It is so disheartening to see over $2"
-- Rover – Pet Sitters, 1 star: "Needs improving for Sitters!! - Customers aren’t aware of your 20% fees imposed on sitters and tips aren’t guided for customers properly! Sitters are left missing money. Secondly - reviews should be like Uber with star ratings for customers too!! It would be helpful to rate customers AFTER their fee"
-- Rover – Pet Sitters, 1 star: "Don’t trust rover - I did everything that ask me to do and for some reason I couldn’t set up an account.  And yet they kept my 49 dollars for a background check. 100 rip off"
+- Phase 10: Casual Card Game, 1 star: "Terrible game - They took out the journey mode side missions/levels. No idea why considering a lot of players love that, support tells me it is to enhance the player experience. Unfortunate as I once enjoyed this game but now it’s just boring and does not live up to the game it used to be. Will no l"
+- Phase 10: Casual Card Game, 1 star: "money grab - game is great for first 10 rounds, then it becomes a sad money grab where u legit cannot win in any regard without paying for power ups or extra features."
+- Phase 10: Casual Card Game, 1 star: "🚨🚨MONEY GRAB SCAM🚨🚨 - Can you play for free? Sure.  Is it fun? No.  Are the bots overpowered? 100% Do they shove paid powers down your throat every time you fail because all 3 bots got the perfect hand on their first turn before you even get to draw a card? 😂😂😂😂  Whoever is responsible for respondin"
+- Phase 10: Casual Card Game, 1 star: "Rigged in favor of NPC players - As others have stated, this game is rigged in favor of the NPC/bot players. Multiple times I have had the bots use a skip card on me 2-3 turns in a row, despite other, non human players being in a higher phase than me with only a few cards left, while I haven’t even "
+- Phase 10: Casual Card Game, 1 star: "Games are horrendously rigged - Computer opponents win rounds instantly about 90% of the time while you pull the same exact useless cards 90% of the time and it takes 5 turns to get something of value in your hand. But by then the game is over. Unless you spend money every round for wildcards…"
+- Phase 10: Casual Card Game, 2 star: "Ok card game - This is definitely a “pay to play” game. It is tedious and impossible without contributing some money. It is super fun, but unfortunately becomes a bit expensive with the paywalls."
