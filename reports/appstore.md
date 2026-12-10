@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-09
-Keyword groups today: study & work, hobbies & collecting | countries: gb, us
+# App Store review report — 2026-12-10
+Keyword groups today: travel & relocation, creators & sellers | countries: gb, us
 Fetch errors: none
 
-## study & work
+## travel & relocation
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1075764 | 4.70925 | Free | 26 | 10 |
-| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210312 | 4.56898 | Free | 36 | 9 |
-| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 474241 | 4.71774 | Free | 30 | 19 |
-| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 795369 | 4.7661 | Free | 29 | 12 |
-| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200501 | 4.64794 | Free | 31 | 6 |
-| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 467738 | 4.76316 | Free | 21 | 8 |
-| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 680901 | 4.838 | Free | 20 | 5 |
-| [Structured: Daily Planner Todo](https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946?uo=4) (us) | 169864 | 4.79286 | Free | 19 | 7 |
+| [Google](https://apps.apple.com/us/app/google/id284815942?uo=4) (us) | 5487574 | 4.64455 | Free | 10 | 1 |
+| [Expedia: Hotels, Flights, Cars](https://apps.apple.com/us/app/expedia-hotels-flights-cars/id427916203?uo=4) (us) | 6055513 | 4.78768 | Free | 22 | 5 |
+| [Booking.com: Hotels & Travel](https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839?uo=4) (us) | 2260626 | 4.84642 | Free | 13 | 4 |
+| [Skyscanner Flights & Travel](https://apps.apple.com/gb/app/skyscanner-flights-travel/id415458524?uo=4) (gb) | 481423 | 4.74978 | Free | 20 | 4 |
+| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/us/app/tripadvisor-plan-book-trips/id284876795?uo=4) (us) | 482625 | 4.82203 | Free | 16 | 2 |
+| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/gb/app/tripadvisor-plan-book-trips/id284876795?uo=4) (gb) | 284228 | 4.78768 | Free | 11 | 2 |
+| [TripIt: Travel Planner](https://apps.apple.com/us/app/tripit-travel-planner/id311035142?uo=4) (us) | 314435 | 4.8415 | Free | 14 | 5 |
+| [Viator Tours & Attractions](https://apps.apple.com/us/app/viator-tours-attractions/id434832826?uo=4) (us) | 303371 | 4.92384 | Free | 19 | 6 |
 
-Repeated complaint phrases: fix the search (3)
+Repeated complaint phrases: none yet
 
-- Microsoft OneNote, 1 star: "Workspaces destroyed the app - This used to be one of my favorite apps. There was a recent update and Workspaces got added to the app. Since then the app does not function at all. It constantly freezes and stops working. I have an iPhone 17 Pro with the latest iOS update."
-- Microsoft OneNote, 1 star: "Bad - It’s so slow, takes forever to sync and copy and is crashes a lot and takes forever to clean up"
-- Microsoft OneNote, 1 star: "Need help with an issue - I am new to Microsoft OneNote but for some reason for when I try to create a notebook, the same issue always pops up. It tells me ‘Cannot Create This Notebook. The location may not be available at this time, or  you might not have permission to save files to it. Also try us"
-- Microsoft OneNote, 1 star: "Not really OneNote at all - All data is online, which voids my using it for work. Useless for PII.  Add to this a crippled set of functions and options, I see this as a complete and epic failure."
-- Glassdoor | Jobs & Careers, 1 star: "Don’t bother, it’s all phishing! - You’d be better off putting on some boots & a mini skirt and picking the worst corner in town to stand on. You have a better chance at selling your kidney, than actually getting a chance to get in touch with a “potential employer”. There is not one helpful thing ab"
-- Glassdoor | Jobs & Careers, 1 star: "Not user friendly - Used to be a great resource but now they pressure you to share your own personal data in order to get access to all reviews about a company. It’s selfish and really frustrating.. doesn’t put the community or people at the center of the experience. I don’t want to share new data e"
+- Expedia: Hotels, Flights, Cars, 1 star: "Outdated email. Account has no way to change /update. - Above"
+- Expedia: Hotels, Flights, Cars, 1 star: "Scam - No reserves auto online mejor directo con a la agencia , el dinero que te va cobrar Expedis online no cuenta cuando llegues por tu coche botaste el dinero"
+- Expedia: Hotels, Flights, Cars, 2 star: "They Don’t refund if you cancel one day before is very bad service - I cannot went to my stay 4 months ago they never refund me my money"
+- Expedia: Hotels, Flights, Cars, 2 star: "Online reservations - Beware. You are getting charged travel insurance without checking the “box”.  Feels like a scam by Expedia."
+- Expedia: Hotels, Flights, Cars, 3 star: "Friday-Sunday - I picked this hotel based on customer’s reviews and because there were no reports of roaches, but I did not really like my stay. Booked 2 rooms. I did not take any photos but I don’t see myself rebooking here. The photos look nice on the website and make the place look bigger and nic"
+- Google, 2 star: "News - Google is fine but the news shorts are paywall or cookies."
 
-## hobbies & collecting
+## creators & sellers
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119766 | 4.58564 | Free | 21 | 11 |
-| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 617945 | 4.82809 | Free | 32 | 6 |
-| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 350930 | 4.78568 | Free | 25 | 9 |
-| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78199 | 4.66415 | Free | 15 | 7 |
-| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 114920 | 4.75357 | Free | 29 | 12 |
-| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 152483 | 4.81196 | Free | 3 | 2 |
-| [AnyList: Grocery Shopping List](https://apps.apple.com/us/app/anylist-grocery-shopping-list/id522167641?uo=4) (us) | 82022 | 4.86306 | Free | 3 | 1 |
-| [Collectr - TCG Collector App](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248?uo=4) (us) | 71891 | 4.88323 | Free | 14 | 7 |
+| [Pinterest](https://apps.apple.com/us/app/pinterest/id429047995?uo=4) (us) | 5851360 | 4.77531 | Free | 32 | 10 |
+| [OfferUp Buy & Sell Marketplace](https://apps.apple.com/us/app/offerup-buy-sell-marketplace/id468996152?uo=4) (us) | 4452180 | 4.75338 | Free | 37 | 13 |
+| [Amazon Shopping](https://apps.apple.com/us/app/amazon-shopping/id297606951?uo=4) (us) | 8513806 | 4.82549 | Free | 39 | 7 |
+| [eBay online shopping & selling](https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4) (us) | 4969593 | 4.81602 | Free | 47 | 19 |
+| [eBay marketplace: shopping app](https://apps.apple.com/gb/app/ebay-marketplace-shopping-app/id282614216?uo=4) (gb) | 2260761 | 4.75318 | Free | 0 | 0 |
+| [Etsy: Shop from Real People](https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284?uo=4) (us) | 7460791 | 4.92415 | Free | 21 | 5 |
+| [Vinted: Shop & sell pre-loved](https://apps.apple.com/gb/app/vinted-shop-sell-pre-loved/id632064380?uo=4) (gb) | 3868125 | 4.89599 | Free | 5 | 0 |
+| [Amazon Shopping](https://apps.apple.com/gb/app/amazon-shopping/id335187483?uo=4) (gb) | 1096906 | 4.79912 | Free | 39 | 5 |
 
-Repeated complaint phrases: canceled my subscription (3); trying to charge (3)
+Repeated complaint phrases: amount of ads (3); used to love (3)
 
-- Phase 10: Casual Card Game, 1 star: "Terrible game - They took out the journey mode side missions/levels. No idea why considering a lot of players love that, support tells me it is to enhance the player experience. Unfortunate as I once enjoyed this game but now it’s just boring and does not live up to the game it used to be. Will no l"
-- Phase 10: Casual Card Game, 1 star: "money grab - game is great for first 10 rounds, then it becomes a sad money grab where u legit cannot win in any regard without paying for power ups or extra features."
-- Phase 10: Casual Card Game, 1 star: "🚨🚨MONEY GRAB SCAM🚨🚨 - Can you play for free? Sure.  Is it fun? No.  Are the bots overpowered? 100% Do they shove paid powers down your throat every time you fail because all 3 bots got the perfect hand on their first turn before you even get to draw a card? 😂😂😂😂  Whoever is responsible for respondin"
-- Phase 10: Casual Card Game, 1 star: "Rigged in favor of NPC players - As others have stated, this game is rigged in favor of the NPC/bot players. Multiple times I have had the bots use a skip card on me 2-3 turns in a row, despite other, non human players being in a higher phase than me with only a few cards left, while I haven’t even "
-- Phase 10: Casual Card Game, 1 star: "Games are horrendously rigged - Computer opponents win rounds instantly about 90% of the time while you pull the same exact useless cards 90% of the time and it takes 5 turns to get something of value in your hand. But by then the game is over. Unless you spend money every round for wildcards…"
-- Phase 10: Casual Card Game, 2 star: "Ok card game - This is definitely a “pay to play” game. It is tedious and impossible without contributing some money. It is super fun, but unfortunately becomes a bit expensive with the paywalls."
+- eBay online shopping & selling, 1 star: "Foul live auctions - Stop force feeding me AI generated content and eBay live. Give people an option to turn it off, eBay is not a live streaming site. How embarrassing. Your site is now overrun by cheap temu trash and scammers."
+- OfferUp Buy & Sell Marketplace, 2 star: "Not good anymore - The app used to be great. I loved browsing items and finding deals. There are so many ads now it has made the app unusable so I just went to a different place and hardly ever go to OfferUp anymore. Bummer that this app is going downhill."
+- OfferUp Buy & Sell Marketplace, 1 star: "Scammers island - They allow to many people to get away with taking people hard worked money and does nothing to accommodate the people that lost instead of gaining! Close the app down indefinitely"
+- OfferUp Buy & Sell Marketplace, 1 star: "Useless - This platform needs to auto-deactivate listings after 10-15 days and do something about all of the unresponsive sellers like giving them a response rate badge like most other selling platforms do. This app is supposed to be a breeze but nobody responds so it’s a nightmare and therefore tot"
+- OfferUp Buy & Sell Marketplace, 1 star: "Full of Scams - As far as I can tell, this app is just full of scams. Every person that messages asks for your number - idk all around sketchy vibes"
+- Amazon Shopping, 1 star: "Customer Suppression Scum - Amazon is also not delivering next day, what am I paying for? ‘Delivery attempted’ when I’m sat at the door.   Amazon is now striking reviews for product that do not focus exclusively on the product even though packaging and service is part of what you are buying.  They w"
