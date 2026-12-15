@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-13
-Keyword groups today: property & home, family & parenting | countries: gb, us
+# App Store review report — 2026-12-15
+Keyword groups today: study & work, hobbies & collecting | countries: gb, us
 Fetch errors: none
 
-## property & home
+## study & work
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [U-Haul: Moving Made Easier®](https://apps.apple.com/us/app/u-haul-moving-made-easier/id989307692?uo=4) (us) | 218200 | 4.48428 | Free | 44 | 12 |
-| [Zillow Real Estate & Rentals](https://apps.apple.com/us/app/zillow-real-estate-rentals/id310738695?uo=4) (us) | 7244897 | 4.80006 | Free | 42 | 9 |
-| [Apartment List: Rental Finder](https://apps.apple.com/us/app/apartment-list-rental-finder/id659694038?uo=4) (us) | 512045 | 4.69105 | Free | 38 | 15 |
-| [Redfin: Buy, Sell & Rent Homes](https://apps.apple.com/us/app/redfin-buy-sell-rent-homes/id327962480?uo=4) (us) | 1662372 | 4.79803 | Free | 32 | 8 |
-| [Realtor.com Real Estate & Rent](https://apps.apple.com/us/app/realtor-com-real-estate-rent/id336698281?uo=4) (us) | 1095789 | 4.78945 | Free | 25 | 7 |
-| [Trulia Real Estate & Rentals](https://apps.apple.com/us/app/trulia-real-estate-rentals/id288487321?uo=4) (us) | 1416258 | 4.81632 | Free | 27 | 8 |
-| [Houzz - Home Design & Remodel](https://apps.apple.com/us/app/houzz-home-design-remodel/id399563465?uo=4) (us) | 325435 | 4.84307 | Free | 20 | 6 |
-| [Thumbtack: Home Service Pros](https://apps.apple.com/us/app/thumbtack-home-service-pros/id852703300?uo=4) (us) | 487080 | 4.89039 | Free | 12 | 3 |
+| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1076489 | 4.70912 | Free | 27 | 11 |
+| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210457 | 4.56886 | Free | 35 | 9 |
+| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 475129 | 4.71769 | Free | 29 | 15 |
+| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 795879 | 4.76614 | Free | 30 | 12 |
+| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200910 | 4.64827 | Free | 30 | 7 |
+| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 468535 | 4.7634 | Free | 23 | 9 |
+| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 683348 | 4.83784 | Free | 21 | 8 |
+| [Structured: Daily Planner Todo](https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946?uo=4) (us) | 170027 | 4.79282 | Free | 17 | 6 |
 
-Repeated complaint phrases: matching your search (3); filters to find (3); find more homes (3)
+Repeated complaint phrases: fix this issue (3); able to see (3)
 
-- Apartment List: Rental Finder, 1 star: "Scams - People posting real apartments and claiming availability and changing the phone numbers to theirs so you’re calling them not the actual place. They want to steal your info when you apply and take your money when you pay application fees and or even deposits if you don’t tour. Only way to pro"
-- Trulia Real Estate & Rentals, 1 star: "Missing the most important feature - For the life of me, I can’t understand why the search feature doesn’t allow you to narrow by geographic area. Every single day, the app is sending me recommended listings for the wrong part of the city and there is NO way to stop it from doing this. I’ve deleted "
-- Trulia Real Estate & Rentals, 1 star: "Used to be my favorite home-search app — please fix Map Search - I’ve used Trulia for years, and it’s astonishing that one change to the app has made me dislike using it this much.  I search primarily using the map with very specific filters already set. Previously, if I moved the map into an area w"
-- Apartment List: Rental Finder, 1 star: "Most places are scams :( - I have reached out to four or five different places and every single one was a scam someone not living in Minnesota. They were on vacation and I have pulled up to homes with for sale. Signs out front."
-- Apartment List: Rental Finder, 1 star: "Scam City - Every listing I found on here was a scam, and the apartment I signed on through here was a scam and they stole my money. Don’t use this app."
-- Apartment List: Rental Finder, 1 star: "Fake listings - These apartments are fake the people behind it are scammers. One person in particular told me that i of to pay a deposit before viewing the apartment, what if i don’t like the apartment how do i get my money back, no viewing no payment it’s that’s simple."
+- Microsoft OneNote, 1 star: "Bad - It’s so slow, takes forever to sync and copy and is crashes a lot and takes forever to clean up"
+- Microsoft OneNote, 1 star: "Need help with an issue - I am new to Microsoft OneNote but for some reason for when I try to create a notebook, the same issue always pops up. It tells me ‘Cannot Create This Notebook. The location may not be available at this time, or  you might not have permission to save files to it. Also try us"
+- Microsoft OneNote, 1 star: "Not really OneNote at all - All data is online, which voids my using it for work. Useless for PII.  Add to this a crippled set of functions and options, I see this as a complete and epic failure."
+- Glassdoor | Jobs & Careers, 1 star: "Don’t bother, it’s all phishing! - You’d be better off putting on some boots & a mini skirt and picking the worst corner in town to stand on. You have a better chance at selling your kidney, than actually getting a chance to get in touch with a “potential employer”. There is not one helpful thing ab"
+- Glassdoor | Jobs & Careers, 1 star: "Not user friendly - Used to be a great resource but now they pressure you to share your own personal data in order to get access to all reviews about a company. It’s selfish and really frustrating.. doesn’t put the community or people at the center of the experience. I don’t want to share new data e"
+- Glassdoor | Jobs & Careers, 1 star: "This app is now cancer indeed - Get ready to prove you aren’t a robot 100,000 times! It appears indeed has acquired Glassdoor. I literally cannot login. The forced indeed window opens in a web modal with zero webhook back to authenticate me. Great work!"
 
-## family & parenting
+## hobbies & collecting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Flo Cycle & Period Tracker](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065?uo=4) (us) | 2045880 | 4.73922 | Free | 29 | 10 |
-| [Cozi Family Organizer](https://apps.apple.com/us/app/cozi-family-organizer/id407108860?uo=4) (us) | 405555 | 4.80694 | Free | 5 | 2 |
-| [Saturn Calendar](https://apps.apple.com/us/app/saturn-calendar/id1454483188?uo=4) (us) | 68059 | 4.68746 | Free | 0 | 0 |
-| [Baby Tracker - Newborn Log](https://apps.apple.com/us/app/baby-tracker-newborn-log/id779656557?uo=4) (us) | 230622 | 4.79971 | Free | 6 | 0 |
-| [Pregnancy Tracker App - WTE](https://apps.apple.com/us/app/pregnancy-tracker-app-wte/id289560144?uo=4) (us) | 381963 | 4.8707 | Free | 3 | 1 |
-| [BabyCenter Pregnancy Tracker](https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579?uo=4) (us) | 299894 | 4.89208 | Free | 1 | 1 |
-| [Babylist Baby Registry](https://apps.apple.com/us/app/babylist-baby-registry/id718582092?uo=4) (us) | 145850 | 4.92346 | Free | 18 | 4 |
-| [TimeTree: Shared Calendar](https://apps.apple.com/gb/app/timetree-shared-calendar/id952578473?uo=4) (gb) | 45678 | 4.82948 | Free | 9 | 3 |
+| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119783 | 4.58573 | Free | 21 | 11 |
+| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 618505 | 4.82805 | Free | 37 | 6 |
+| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 353134 | 4.78578 | Free | 22 | 16 |
+| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78387 | 4.66457 | Free | 0 | 0 |
+| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 114986 | 4.75352 | Free | 29 | 11 |
+| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 152964 | 4.81199 | Free | 2 | 1 |
+| [AnyList: Grocery Shopping List](https://apps.apple.com/us/app/anylist-grocery-shopping-list/id522167641?uo=4) (us) | 82109 | 4.86282 | Free | 3 | 1 |
+| [Collectr - TCG Collector App](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248?uo=4) (us) | 72240 | 4.88299 | Free | 17 | 6 |
 
-Repeated complaint phrases: want to pay (3)
+Repeated complaint phrases: trying to charge (4); canceled my subscription (3)
 
-- Flo Cycle & Period Tracker, 1 star: "Kinda useless for partners - If you share it with your significant other you can’t see anything else other then the days the put in previously for their period not any projected or anything else"
-- Flo Cycle & Period Tracker, 1 star: "Money hungry switched to baby tracker - I used to love this app before they  started charging for EVERYTHING. Literally anything you click they want u to pay. It wasn’t like this 7 years ago. You guys suck and are money hungry. Deleted and switched to baby tracker which is free and they don’t charge"
-- Flo Cycle & Period Tracker, 1 star: "Paywall - Putting information behind a paywall is crazy"
-- Flo Cycle & Period Tracker, 1 star: "Paywall - Has potential to be an app I would like and use but all information except how far along you are, is stuck behind the dumb paywall. Why would I ever want to pay a subscription for an app to tell me how my baby is developing in the womb when I could just google it. And EVERY time you open t"
-- Flo Cycle & Period Tracker, 1 star: "Too Many Pop Ups - I used to really enjoy this app but it’s become extremely frustrating to use when every time I open the app, I am flooded with multiple pop ups before I can even see my cycle. I only use this app to simply track when I should expect my period to come, and do not care for any extra"
-- Flo Cycle & Period Tracker, 2 star: "Wrong info - This app used to be great back in the day. Now everytime I open the app I have to do stupid clicks to get out of the ad and then it tells me it’s been a while since my last period or that I’ve missed my period. It literally says it’s in 7 days once I make that message go away. It sicks "
+- Phase 10: Casual Card Game, 1 star: "Terrible game - They took out the journey mode side missions/levels. No idea why considering a lot of players love that, support tells me it is to enhance the player experience. Unfortunate as I once enjoyed this game but now it’s just boring and does not live up to the game it used to be. Will no l"
+- Phase 10: Casual Card Game, 1 star: "Complete scam - The bots win on their first turn EVERY TIME.  Complete joke."
+- Phase 10: Casual Card Game, 3 star: "Needs better algorithms - So, initially I thought this was a great game, after playing it more regularly, this game is run by simple algorithms at random on losing streaks. I have determined that on many of my losing streaks the first card I discard ends up being the same number card that will be di"
+- Phase 10: Casual Card Game, 1 star: "Unplayable, unfortunately - Cannot stand all of the “events” and similar minigames pop ups. There’s no way to disable them. This used to be my favorite app but the popups for these side games makes it unplayable."
+- Phase 10: Casual Card Game, 1 star: "🚨🚨MONEY GRAB SCAM🚨🚨 - Can you play for free? Sure.  Is it fun? No.  Are the bots overpowered? 100% Do they shove paid powers down your throat every time you fail because all 3 bots got the perfect hand on their first turn before you even get to draw a card? 😂😂😂😂  Whoever is responsible for respondin"
+- Phase 10: Casual Card Game, 1 star: "Rigged in favor of NPC players - As others have stated, this game is rigged in favor of the NPC/bot players. Multiple times I have had the bots use a skip card on me 2-3 turns in a row, despite other, non human players being in a higher phase than me with only a few cards left, while I haven’t even "
