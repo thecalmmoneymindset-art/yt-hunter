@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-15
-Keyword groups today: study & work, hobbies & collecting | countries: gb, us
+# App Store review report — 2026-12-16
+Keyword groups today: travel & relocation, creators & sellers | countries: gb, us
 Fetch errors: none
 
-## study & work
+## travel & relocation
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1076489 | 4.70912 | Free | 27 | 11 |
-| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210457 | 4.56886 | Free | 35 | 9 |
-| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 475129 | 4.71769 | Free | 29 | 15 |
-| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 795879 | 4.76614 | Free | 30 | 12 |
-| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 200910 | 4.64827 | Free | 30 | 7 |
-| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 468535 | 4.7634 | Free | 23 | 9 |
-| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 683348 | 4.83784 | Free | 21 | 8 |
-| [Structured: Daily Planner Todo](https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946?uo=4) (us) | 170027 | 4.79282 | Free | 17 | 6 |
+| [Expedia: Hotels, Flights, Cars](https://apps.apple.com/us/app/expedia-hotels-flights-cars/id427916203?uo=4) (us) | 6061800 | 4.78767 | Free | 23 | 3 |
+| [Booking.com: Hotels & Travel](https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839?uo=4) (us) | 2265732 | 4.84646 | Free | 16 | 3 |
+| [Skyscanner Flights & Travel](https://apps.apple.com/gb/app/skyscanner-flights-travel/id415458524?uo=4) (gb) | 481833 | 4.74979 | Free | 18 | 2 |
+| [Booking.com Travel Deals](https://apps.apple.com/gb/app/booking-com-travel-deals/id367003839?uo=4) (gb) | 1322506 | 4.84022 | Free | 23 | 8 |
+| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/us/app/tripadvisor-plan-book-trips/id284876795?uo=4) (us) | 482708 | 4.82205 | Free | 16 | 2 |
+| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/gb/app/tripadvisor-plan-book-trips/id284876795?uo=4) (gb) | 284263 | 4.78768 | Free | 11 | 2 |
+| [TripIt: Travel Planner](https://apps.apple.com/us/app/tripit-travel-planner/id311035142?uo=4) (us) | 314630 | 4.84152 | Free | 15 | 5 |
+| [Viator Tours & Attractions](https://apps.apple.com/us/app/viator-tours-attractions/id434832826?uo=4) (us) | 304065 | 4.92384 | Free | 18 | 5 |
 
-Repeated complaint phrases: fix this issue (3); able to see (3)
+Repeated complaint phrases: none yet
 
-- Microsoft OneNote, 1 star: "Bad - It’s so slow, takes forever to sync and copy and is crashes a lot and takes forever to clean up"
-- Microsoft OneNote, 1 star: "Need help with an issue - I am new to Microsoft OneNote but for some reason for when I try to create a notebook, the same issue always pops up. It tells me ‘Cannot Create This Notebook. The location may not be available at this time, or  you might not have permission to save files to it. Also try us"
-- Microsoft OneNote, 1 star: "Not really OneNote at all - All data is online, which voids my using it for work. Useless for PII.  Add to this a crippled set of functions and options, I see this as a complete and epic failure."
-- Glassdoor | Jobs & Careers, 1 star: "Don’t bother, it’s all phishing! - You’d be better off putting on some boots & a mini skirt and picking the worst corner in town to stand on. You have a better chance at selling your kidney, than actually getting a chance to get in touch with a “potential employer”. There is not one helpful thing ab"
-- Glassdoor | Jobs & Careers, 1 star: "Not user friendly - Used to be a great resource but now they pressure you to share your own personal data in order to get access to all reviews about a company. It’s selfish and really frustrating.. doesn’t put the community or people at the center of the experience. I don’t want to share new data e"
-- Glassdoor | Jobs & Careers, 1 star: "This app is now cancer indeed - Get ready to prove you aren’t a robot 100,000 times! It appears indeed has acquired Glassdoor. I literally cannot login. The forced indeed window opens in a web modal with zero webhook back to authenticate me. Great work!"
+- Expedia: Hotels, Flights, Cars, 1 star: "Bad counter employee, he gave me a car that only had 100 miles of charge! It should have been fully - Bad counter employee, he gave me a car that only had 100 miles of charge! It should have been fully charged at 240 miles! He also made comments that the electric car were old and wore out!"
+- Expedia: Hotels, Flights, Cars, 1 star: "Don’t trust expedia - Last 3 trips they have done something stupid to cause unnecessary stress. This time it was booking my name backwards. Now I cannot check in without getting flagged by tsa despite having a known traveler number. Very frustrating…and the last time using them. 3 strikes."
+- Expedia: Hotels, Flights, Cars, 1 star: "Too expensive - Higher prices"
+- Booking.com: Hotels & Travel, 1 star: "Deceptive company! Avoid at all costs! - So turns out that I rented a car through them which I was going pick up at Localiza (Brasil). I was missing a document so Localiza decided to create a whole new reservation under my fiancées name. Localiza told me to talk to Booking for a refund. I was totall"
+- Booking.com: Hotels & Travel, 1 star: "piece of useless dormetory - keeps showing dormetory and bunk beds for hotels and private washrooms, no option to turn if dormetiry"
+- Booking.com: Hotels & Travel, 1 star: "Never again - They advertised and received my payment for an hotel that was shut down at least 10 days before I booked and got charged. When I got to the place nobody answered my messages. I wrote several times during the next 3 days until I was able to call on day 4 and it took more than 30 minutes"
 
-## hobbies & collecting
+## creators & sellers
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119783 | 4.58573 | Free | 21 | 11 |
-| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 618505 | 4.82805 | Free | 37 | 6 |
-| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 353134 | 4.78578 | Free | 22 | 16 |
-| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78387 | 4.66457 | Free | 0 | 0 |
-| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 114986 | 4.75352 | Free | 29 | 11 |
-| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 152964 | 4.81199 | Free | 2 | 1 |
-| [AnyList: Grocery Shopping List](https://apps.apple.com/us/app/anylist-grocery-shopping-list/id522167641?uo=4) (us) | 82109 | 4.86282 | Free | 3 | 1 |
-| [Collectr - TCG Collector App](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248?uo=4) (us) | 72240 | 4.88299 | Free | 17 | 6 |
+| [WhatsApp](https://apps.apple.com/gb/app/whatsapp/id310633997?uo=4) (gb) | 4280015 | 4.70207 | Free | 31 | 8 |
+| [Pinterest](https://apps.apple.com/us/app/pinterest/id429047995?uo=4) (us) | 5855181 | 4.77522 | Free | 34 | 17 |
+| [OfferUp Buy & Sell Marketplace](https://apps.apple.com/us/app/offerup-buy-sell-marketplace/id468996152?uo=4) (us) | 4452554 | 4.75337 | Free | 39 | 15 |
+| [Amazon Shopping](https://apps.apple.com/us/app/amazon-shopping/id297606951?uo=4) (us) | 8522756 | 4.82544 | Free | 32 | 9 |
+| [eBay online shopping & selling](https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4) (us) | 4969534 | 4.81599 | Free | 43 | 16 |
+| [eBay marketplace: shopping app](https://apps.apple.com/gb/app/ebay-marketplace-shopping-app/id282614216?uo=4) (gb) | 2260748 | 4.75317 | Free | 48 | 16 |
+| [Etsy: Shop from Real People](https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284?uo=4) (us) | 7473706 | 4.92412 | Free | 16 | 3 |
+| [Vinted: Shop & sell pre-loved](https://apps.apple.com/gb/app/vinted-shop-sell-pre-loved/id632064380?uo=4) (gb) | 3878429 | 4.89581 | Free | 5 | 1 |
 
-Repeated complaint phrases: trying to charge (4); canceled my subscription (3)
+Repeated complaint phrases: used to love (6); ads and ai (5); want to use (3)
 
-- Phase 10: Casual Card Game, 1 star: "Terrible game - They took out the journey mode side missions/levels. No idea why considering a lot of players love that, support tells me it is to enhance the player experience. Unfortunate as I once enjoyed this game but now it’s just boring and does not live up to the game it used to be. Will no l"
-- Phase 10: Casual Card Game, 1 star: "Complete scam - The bots win on their first turn EVERY TIME.  Complete joke."
-- Phase 10: Casual Card Game, 3 star: "Needs better algorithms - So, initially I thought this was a great game, after playing it more regularly, this game is run by simple algorithms at random on losing streaks. I have determined that on many of my losing streaks the first card I discard ends up being the same number card that will be di"
-- Phase 10: Casual Card Game, 1 star: "Unplayable, unfortunately - Cannot stand all of the “events” and similar minigames pop ups. There’s no way to disable them. This used to be my favorite app but the popups for these side games makes it unplayable."
-- Phase 10: Casual Card Game, 1 star: "🚨🚨MONEY GRAB SCAM🚨🚨 - Can you play for free? Sure.  Is it fun? No.  Are the bots overpowered? 100% Do they shove paid powers down your throat every time you fail because all 3 bots got the perfect hand on their first turn before you even get to draw a card? 😂😂😂😂  Whoever is responsible for respondin"
-- Phase 10: Casual Card Game, 1 star: "Rigged in favor of NPC players - As others have stated, this game is rigged in favor of the NPC/bot players. Multiple times I have had the bots use a skip card on me 2-3 turns in a row, despite other, non human players being in a higher phase than me with only a few cards left, while I haven’t even "
+- eBay online shopping & selling, 1 star: "Not anymore - If you sell an item for 370 + shipping- the buyer spends 515 in tax and shipping total. Then eBay collects its sales tax, and eBay takes $70 in transaction fee. You walk away with less than 300. eBay used to be great now it’s horrible. Greedy as can be I will be using other forms to se"
+- eBay online shopping & selling, 1 star: "Buggy - I have not gotten notifications for my last few auctions and have lost them due to thinking no one outbid me. My setting are all turned on but it never tells me when I’m out bid. It also let a seller send me nothing with no photo proof of delivery and a shipping number that never updated and"
+- eBay online shopping & selling, 1 star: "ebay covers fraudsters - 1. fraud is package never gets sent. There is NO support from ebay, no way to get support from delivery company  2. ebay KNOWs about this and tries to stop lawful claims to cc (recent change of terms). Try to get response from ebay - no support, no way to file a claim!  is v"
+- eBay online shopping & selling, 1 star: "Avoid this app. - This is app is completely trash now. They put live auction streams at the top of the homepage. As soon as you open the app, live streams of auctions automatically play and drain your data. Even scrolling on other pages, every few seconds there are more live streams that pop up and "
+- eBay online shopping & selling, 1 star: "Shape Up The Protection of Customers - I been using eBay for close to 20 years and eBay has evolved and transformed from a protected to an unprotected site at new home for thieves and criminals, and un honest Sellers, I remember the time when you couldn’t get away with things like the thing to the h"
+- eBay online shopping & selling, 1 star: "Buyer protection without accountability - An eBay seller supplied misleading USPS tracking information and fulfilled my order through Amazon. Despite my full transparency, eBay promised a refund without a return and later refused to honor that commitment or provide escalation to a supervisor.  Custo"
