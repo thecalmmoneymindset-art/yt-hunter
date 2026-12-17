@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-16
-Keyword groups today: travel & relocation, creators & sellers | countries: gb, us
+# App Store review report — 2026-12-17
+Keyword groups today: cars & transport, events & community | countries: gb, us
 Fetch errors: none
 
-## travel & relocation
+## cars & transport
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Expedia: Hotels, Flights, Cars](https://apps.apple.com/us/app/expedia-hotels-flights-cars/id427916203?uo=4) (us) | 6061800 | 4.78767 | Free | 23 | 7 |
-| [Booking.com: Hotels & Travel](https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839?uo=4) (us) | 2265732 | 4.84646 | Free | 15 | 4 |
-| [Skyscanner Flights & Travel](https://apps.apple.com/gb/app/skyscanner-flights-travel/id415458524?uo=4) (gb) | 481955 | 4.74978 | Free | 19 | 2 |
-| [Booking.com Travel Deals](https://apps.apple.com/gb/app/booking-com-travel-deals/id367003839?uo=4) (gb) | 1323071 | 4.8402 | Free | 23 | 8 |
-| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/us/app/tripadvisor-plan-book-trips/id284876795?uo=4) (us) | 482708 | 4.82205 | Free | 15 | 2 |
-| [Tripadvisor: Plan & Book Trips](https://apps.apple.com/gb/app/tripadvisor-plan-book-trips/id284876795?uo=4) (gb) | 284270 | 4.78767 | Free | 10 | 2 |
-| [TripIt: Travel Planner](https://apps.apple.com/us/app/tripit-travel-planner/id311035142?uo=4) (us) | 314630 | 4.84152 | Free | 15 | 5 |
-| [Viator Tours & Attractions](https://apps.apple.com/us/app/viator-tours-attractions/id434832826?uo=4) (us) | 304065 | 4.92384 | Free | 18 | 5 |
+| [Zutobi: Permit & Driving Prep](https://apps.apple.com/us/app/zutobi-permit-driving-prep/id1394069110?uo=4) (us) | 239766 | 4.72682 | Free | 37 | 14 |
+| [ParkNYC Powered by Flowbird](https://apps.apple.com/us/app/parknyc-powered-by-flowbird/id1135073877?uo=4) (us) | 266211 | 4.76542 | Free | 27 | 5 |
+| [Driving Theory Test 4 in 1 Kit](https://apps.apple.com/gb/app/driving-theory-test-4-in-1-kit/id829581836?uo=4) (gb) | 405214 | 4.81981 | £5.99 | 1 | 0 |
+| [YourParkingSpace - Parking App](https://apps.apple.com/gb/app/yourparkingspace-parking-app/id1107618222?uo=4) (gb) | 63262 | 4.66509 | Free | 41 | 11 |
+| [Driving Theory Test Kit | RAC](https://apps.apple.com/gb/app/driving-theory-test-kit-rac/id1442848883?uo=4) (gb) | 101983 | 4.72778 | Free | 7 | 4 |
+| [ParkWhiz - #1 Parking App](https://apps.apple.com/us/app/parkwhiz-1-parking-app/id595743376?uo=4) (us) | 187763 | 4.80642 | Free | 48 | 8 |
+| [CARFAX Car Care](https://apps.apple.com/us/app/carfax-car-care/id552472249?uo=4) (us) | 129885 | 4.84107 | Free | 20 | 3 |
+| [Driving Theory Test Kit 4 in 1](https://apps.apple.com/gb/app/driving-theory-test-kit-4-in-1/id1078352542?uo=4) (gb) | 41618 | 4.80018 | Free | 1 | 0 |
 
-Repeated complaint phrases: none yet
+Repeated complaint phrases: cancel my subscription (3); let you cancel (3); flash and quit (3)
 
-- Expedia: Hotels, Flights, Cars, 1 star: "Slow - Freezes"
-- Expedia: Hotels, Flights, Cars, 3 star: "Hotel - Loud third floor guests.  Parking too expensive"
-- Expedia: Hotels, Flights, Cars, 1 star: "Refund - They refused to refund my money as the hotel manager said  didn’t receive any money from Expedia, but my bank account was charged. Expedia refused to refund me till they hear from the hotel manager, the manager wasn’t picking their calls. My mother and her sister never slept on their second"
-- Expedia: Hotels, Flights, Cars, 1 star: "Avoid Expedia at all costs – awful customer service and zero accountability - As a longtime customer, I am shocked at how much Expedia’s reliability and customer support have degraded. Two recent reservations highlight systemic failures on their platform and I’m done with them.  - Failure to Remit P"
-- Expedia: Hotels, Flights, Cars, 1 star: "Bad counter employee, he gave me a car that only had 100 miles of charge! It should have been fully - Bad counter employee, he gave me a car that only had 100 miles of charge! It should have been fully charged at 240 miles! He also made comments that the electric car were old and wore out!"
-- Expedia: Hotels, Flights, Cars, 1 star: "Don’t trust expedia - Last 3 trips they have done something stupid to cause unnecessary stress. This time it was booking my name backwards. Now I cannot check in without getting flagged by tsa despite having a known traveler number. Very frustrating…and the last time using them. 3 strikes."
+- ParkWhiz - #1 Parking App, 1 star: "Reservation not honored. - I had a reservation for this morning at the iPark garage on 15 E 83rd St NYC. When I arrived, the attendant refused to even look at my confirmed & prepaid reservation. He said the garage was full and ParkWhiz has no knowledge of the parking availability when it booked my r"
+- ParkWhiz - #1 Parking App, 1 star: "Do not use in Chicago! - This app ended up being useless in Chicago. We were unable to locate an actual lot that matched the address, descriptions and pictures of the first place we booked. The picture shows street parking that is all reserved parking; the description made no sense regarding locatio"
+- YourParkingSpace - Parking App, 1 star: "Useless - Wont login with Google or Apple, parking locations not being identified. Constant red banner saying “unauthorised” but no explanation to fix the issue."
+- ParkNYC Powered by Flowbird, 1 star: "What a rip off. - Terrible service to the people who come to work and visit New York just a horrible company"
+- ParkNYC Powered by Flowbird, 1 star: "Replenishing is a scam - replenish function meaning you have to put minimum $25 in is ridiculous and a scam. people need to be able to just park and not pay $25"
+- ParkNYC Powered by Flowbird, 2 star: "Payment Method.. - Hate that you have to reload your account, instead of paying as you go like it used to be, despite having a card on file!"
 
-## creators & sellers
+## events & community
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Pinterest](https://apps.apple.com/us/app/pinterest/id429047995?uo=4) (us) | 5855860 | 4.7752 | Free | 38 | 8 |
-| [OfferUp Buy & Sell Marketplace](https://apps.apple.com/us/app/offerup-buy-sell-marketplace/id468996152?uo=4) (us) | 4452760 | 4.75336 | Free | 38 | 14 |
-| [Amazon Shopping](https://apps.apple.com/us/app/amazon-shopping/id297606951?uo=4) (us) | 8525858 | 4.82543 | Free | 39 | 11 |
-| [eBay online shopping & selling](https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4) (us) | 4969561 | 4.81597 | Free | 47 | 17 |
-| [eBay marketplace: shopping app](https://apps.apple.com/gb/app/ebay-marketplace-shopping-app/id282614216?uo=4) (gb) | 2260737 | 4.75316 | Free | 48 | 17 |
-| [Etsy: Shop from Real People](https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284?uo=4) (us) | 7477468 | 4.9241 | Free | 16 | 4 |
-| [Vinted: Shop & sell pre-loved](https://apps.apple.com/gb/app/vinted-shop-sell-pre-loved/id632064380?uo=4) (gb) | 3880905 | 4.89578 | Free | 6 | 1 |
-| [Amazon Shopping](https://apps.apple.com/gb/app/amazon-shopping/id335187483?uo=4) (gb) | 1097312 | 4.79901 | Free | 37 | 7 |
+| [Sam's Club Shopping & Delivery](https://apps.apple.com/us/app/sams-club-shopping-delivery/id382497397?uo=4) (us) | 5722343 | 4.8907 | Free | 19 | 0 |
+| [BJs Wholesale Club](https://apps.apple.com/us/app/bjs-wholesale-club/id1287596508?uo=4) (us) | 1143884 | 4.84192 | Free | 14 | 2 |
+| [Eventbrite](https://apps.apple.com/us/app/eventbrite/id487922291?uo=4) (us) | 1860629 | 4.89602 | Free | 19 | 5 |
+| [Eventbrite](https://apps.apple.com/gb/app/eventbrite/id487922291?uo=4) (gb) | 360592 | 4.82266 | Free | 26 | 6 |
+| [Co-op Membership: Shop & Save](https://apps.apple.com/gb/app/co-op-membership-shop-save/id1473611046?uo=4) (gb) | 122385 | 4.7704 | Free | 15 | 2 |
+| [The Knot: Wedding Planner App](https://apps.apple.com/us/app/the-knot-wedding-planner-app/id457941553?uo=4) (us) | 225504 | 4.85405 | Free | 30 | 3 |
+| [AAA Auto Club](https://apps.apple.com/us/app/aaa-auto-club/id1094393125?uo=4) (us) | 96612 | 4.82904 | Free | 8 | 1 |
+| [Zola - Wedding Planner](https://apps.apple.com/us/app/zola-wedding-planner/id852691916?uo=4) (us) | 99885 | 4.91282 | Free | 30 | 7 |
 
 Repeated complaint phrases: none yet
 
-- Etsy: Shop from Real People, 1 star: "Disgusting AI Slop Takeover - This app has just become a dumpster for AI slop accounts. So disappointing and disgusting to see what used to be a network of creativity just become a constant scroll of AI generated products."
-- Pinterest, 1 star: "what happened - this app used to actually be usable and a good resource for creatives. now all it is, is ads and ai. and now, i’m assuming with whatever update, there’s a second delay before any actual post opens. but sure enough, there’s only .1 milliseconds before an ad opens."
-- eBay online shopping & selling, 1 star: "THIEVES!!! - eBay has become 100% sleazy, money grubbing POSs. $450 sale. I barely made anything after all the fees. huge rip-off will not be selling on eBay anymore. And now your total is equal to the full sale amount, not the actual sale amount? You show me making almost 600 on this sale. What a j"
-- eBay online shopping & selling, 1 star: "App crashes - Every time I add an item to my watch list the app freezes and I’m forced to restart it.  I updated it and still persists.  Also the eBay live stuff is annoying. Too many scams and counterfeits on it."
-- eBay online shopping & selling, 1 star: "The Reality Of It - I think this website is looking to get sued, the amount of fees you have to pay let alone even get your first ever payment is ridiculous, why do I have to wait days until I get paid? When I paid for a label, shipping, and a ton of fees can we be realistic it’s not worth selling o"
-- eBay online shopping & selling, 1 star: "Not anymore - If you sell an item for 370 + shipping- the buyer spends 515 in tax and shipping total. Then eBay collects its sales tax, and eBay takes $70 in transaction fee. You walk away with less than 300. eBay used to be great now it’s horrible. Greedy as can be I will be using other forms to se"
+- Eventbrite, 1 star: "Stupid App - This stupid app will not accept my phone number as a valid phone number. Therefore, I cannot collect my tickets."
+- Eventbrite, 3 star: "Eventbrite: Cap your fees! - Processing fees are getting to be too expensive!!!"
+- Eventbrite, 1 star: "Doesnt work well - Bad enough I need to download their app just to get the tickets, but it crashes and can’t find my tickets. I then need to search for them but only through the email. No clear way to download them to my wallet but it says there is. Im not sure whose rating this highly but I suspect"
+- Eventbrite, 1 star: "Scam - Don’t buy tickets through here. An event scammed me and never refunded me my money and the customer service here doesn’t do anything about it. They have options to open up a claim but no one ever gets back to you!"
+- Eventbrite, 1 star: "What the heck?! - This used to be such a nice, easy app to use. They made updates that have made signing up for monthly events 10 times harder! Why?? Why do I now get 3 emails about the 1 event? Why, do I have to add my name when it’s already showing? Why, can’t I sign up for the weekly events like "
+- BJs Wholesale Club, 1 star: "Log in does not work anymore - Don’t trust this app to hold membership information.  It crashes and then will not let you log in.  Was a stable app but now has lost all functionality"
