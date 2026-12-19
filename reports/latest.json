@@ -1,71 +1,654 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "rows": [
   {
-   "cat": "senior & elderly care",
-   "video": "Clearing Out a Garage Full of Memories & Tools and dealing with dementia",
-   "url": "https://youtu.be/e6zWE9uIku4",
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 8.38,
+   "likes": 5,
+   "text": "First game is so good. I will happily buy that game."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The EASIEST Ways to Make Money With AI in 2027",
+   "url": "https://youtu.be/8XAN_LmliG0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 7.69,
+   "likes": 61,
+   "text": "living in Texas I am 58 this year. Last month alone I made $140k but the moment that made me cry wasn't the money - it was seeing my whole family around one dinner table after everything we survived together. There were years I truly thought life was over for me. Keep fighting. Your current situation can change in one season."
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 6.3,
+   "likes": 2,
+   "text": "I would pay zero dollars for that fishing game."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
+   "url": "https://youtu.be/mMLruVS-bjg",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 6.3,
+   "likes": 2,
+   "text": "As an Indiana fan I would buy in an instant"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The EASIEST Ways to Make Money With AI in 2027",
+   "url": "https://youtu.be/8XAN_LmliG0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 6.2,
+   "likes": 22,
+   "text": "I don't know how can I use it  other things didn't work out"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Build a Trading Algo with AI | No Coding Required",
+   "url": "https://youtu.be/V9Ra8klDzrM",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 5.97,
+   "likes": 3,
+   "text": "I wanted to do this since a long time, thanks Karthik and Akshay for the wonderful video. I could follow it step by step and got the same output shown in your video. Codex was asking for internet access time and again. Due to this issue I had to manually execute some steps. Things worked out well."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why I stopped 3D printing and started injection moulding products",
+   "url": "https://youtu.be/J00qybe5lpM",
    "signals": [
     "manual_pain"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "Omg dude!  I\u2019m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I\u2019ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I\u2019ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It\u2019s so hard cause even I dont 100% want to get rid of thi"
+   "text": "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get \"rapid prototypes\" that anyone today could make for way under $1000.    The issue with injection mo"
   },
   {
-   "cat": "home DIY & renovation",
-   "video": "Which ASUS Board is Best?",
-   "url": "https://youtu.be/b74UHpX5WWU",
+   "cat": "hobbies & collecting",
+   "video": "Can I Afford the Most Expensive English Jolteon Card? \u2014 Every Jolteon Ever Printed | Ep 18 \"Agility\"",
+   "url": "https://youtu.be/WOowuBXi7WQ",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The EASIEST Ways to Make Money With AI in 2027",
+   "url": "https://youtu.be/8XAN_LmliG0",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "What tool do you need to use so that you dont need to ship and make the frame but only put in the design"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The EASIEST Ways to Make Money With AI in 2027",
+   "url": "https://youtu.be/8XAN_LmliG0",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "Hi mark  Is there any way make money online with 0$ no even 1$ setup completely for free even if it wasn't millions but at least few hundred dollars"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
+   "url": "https://youtu.be/N0E5dsKmtQo",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "I\u2019m commenting only three minutes into your video.  Awesome video your production is crazy. Good just amazingly good. All that crazy transforming awesomeness. My God man that\u2019s gonna take hours probably maybe I don\u2019t even know you might be laughing right now and said I just said that AI do this I don\u2019t know. I also don\u2019t know why you bother subscribing I know it\u2019s to help the creator and I\u2019m all f"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "How We're Saving Tons Of Silicone For Our Small Molds",
+   "url": "https://youtu.be/GJqCg3Anc_I",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.91,
+   "likes": 4,
+   "text": "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned \ud83d\udc4d"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "casinos have been doing this for a LOOOOONG time...go after them first if you are going to go after ppl for trying to scam others out of their money"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "What a scam. I can't believe ppl are actually into this. I get that it's a fun hobby ( I'm a millennial - I used to collect XMEN cards back in the day) but I think THIS is becoming predatory.\ud83d\ude05 "
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "I always thought physical trading cards was a waste of time, but at least you had something. Buying digital ones is just subhumanly dumb."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Give Me 17 Minutes and I\u2019ll Change How You Collect Pok\u00e9mon Cards",
+   "url": "https://youtu.be/axjkh8Pjcn8",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "I just buy cards that I think look cool and NO slabs. Those things are scam cubes."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why I stopped 3D printing and started injection moulding products",
+   "url": "https://youtu.be/J00qybe5lpM",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "It's a scam. I don't know how anyone can defend this and say it's 'Not bad' ...   It's a complete scam, unless you're spending THOUSANDS you won't get anything decent.  On top of that, having a fee to open packs and ship cards is a scam as well.   Avoid these sites."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "Its a scam. You pay to open. Have to pay to get paid pay to have an account and pay to get your card shipped to you."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 3.0,
+   "likes": 0,
+   "text": "I think it pretty fair!! I mean I would pay more for shipping if it something of value due to all the horror stories I\u2019ve seen about shipping companies"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
+   "url": "https://youtu.be/VrorM6jxecs",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 3.0,
+   "likes": 0,
+   "text": "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?",
+   "url": "https://youtu.be/G-YB9PJCx1w",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 3.0,
+   "likes": 0,
+   "text": "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Anything with logan paul is a scam some how some way. Triumph is better and packz. No playform fees and 100% buyback rate. Screw ripit lol"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Easy. Anything Logan Paul does is a scam"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "SCAM SITE / OPEN FEE/ SELL FEE/ WITHDRAW FEE/ % ARE SHIT/ DON'T GAMBLE KIDS! IT WILL DESTROY YOUR LIFE! ESPECIALLY DON'T GAMBLE AND DON'T BELIEVE IF IT'S PROMOTED BY PEOPLE WHO SIT AT HOME AND LIVE THEIR LIFE HOW THEY WANT WHILE ALWAYS RECORDING! THEY USING YOU!"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "People don\u2019t learn anything associated with Paul family is a scam"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "But aren\u2019t digital cards worthless? Sounds more like a scam than you get any penny from it"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "It\u2019s a sad scam.  Worse than gambling"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried 3 Pok\u00e9mon Card Apps \u2014 Here\u2019s the One I\u2019d Actually Use",
+   "url": "https://youtu.be/B_hmmTFBDMQ",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "My issue is I tried to get cards shipped from Crown, and for $20 in cards shipped, was well over $100 in shipping alone for 4 ungraded cards...that felt really fucking bad."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Don\u2019t Go to Your First Card Show Until You Watch This",
+   "url": "https://youtu.be/wNkA7pXo16A",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Is there a way to send you my pc parts list and pics. And get your advice on my build?"
+   "text": "what app is good and free to use for pricing information? i use ebay and its not very helpful."
   },
   {
-   "cat": "home DIY & renovation",
-   "video": "Which ASUS Board is Best?",
-   "url": "https://youtu.be/b74UHpX5WWU",
+   "cat": "hobbies & collecting",
+   "video": "Best Way to Start Sculpting in Blender?",
+   "url": "https://youtu.be/1p9HRCacGM8",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Honestly I hate doing the all \"add a sphere add a sphere add a sphere\" thing.  The way I block out Is basically I add shares to make the head. Neck. Torso. Shoulders. Arms and legs.  Then add feet and hands.  Then sketch over it with a grease pencil to see what I want to make  Then i refine the base sculpting to make it similar to the sketch. Add stuff if needed  Then retopologise it. With multi r"
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Does anyone know if there\u2019s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
+   "url": "https://youtu.be/VrorM6jxecs",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Beautiful. Is there any way to get that magnetic cover off without leaving pry marks?"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
+   "url": "https://youtu.be/ezoixH2YtUQ",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Ok. I love the idea of creating the 3d animation yourself and then feeding that to AI for the render. THESE are the kinds of tools that will eventually make AI an actual tool and not a gimmick.  Right now still AI is a gimmick, but once we can step inside and fix everything manually, AI will become an actual tool, that can create ACUAL art. And I am here for it."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The EASIEST Ways to Make Money With AI in 2027",
+   "url": "https://youtu.be/8XAN_LmliG0",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Is there any way to fix your posture without using a vortalex posture corrector? Your posture has improved SO MUCH lately \ud83d\ude2d Just look at ur vids from 2-3 weeks ago.. huge difference"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Here in Europe it\u2019s still a nightmare to buy 30th,  everytime some store gets a delivery of 3 boosters some scalpers grab it and list it on marketplaces for 100% markup."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "The Ultimate Beginner\u2019s Guide to Hermes Agent",
+   "url": "https://youtu.be/XNcKUSL1CTE",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "I've been thinking about getting a 3000 myself. Fully offline, zero hallucinations, no subscriptions, and an unlimited context window. Only downside is that I have to generate all the tokens manually. \ud83d\ude02"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Opening 30th until I get an RGB MEW or ELSE...",
+   "url": "https://youtu.be/FYZ3CAklkMc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Is there any way for you to share the list of every card your binder has"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "BEAUTIFUL PULL! \ud83e\udd2f FINALLY PULLED ONE! 2026 Topps Update Series Baseball Jumbo Hobby Box! #shorts",
+   "url": "https://youtu.be/Su0WaxbUrNU",
    "signals": [
     "wish_build"
    ],
    "score": 2.0,
    "likes": 0,
-   "text": "I wish there was a strix matx board black"
+   "text": "That is an insane card. The sad part is probably the worst car you could\u2019ve got out of all those. But still, what a fabulous pull I wish it would\u2019ve been a better player."
   },
   {
-   "cat": "senior & elderly care",
-   "video": "Sister",
-   "url": "https://youtu.be/ODF1I9kQoRc",
+   "cat": "hobbies & collecting",
+   "video": "Building before & after a 3D printer: Bambu Lab P2S Combo. #bambulabpartner #makerworld",
+   "url": "https://youtu.be/NIud_Jr-vl0",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "This reminds me of the afternoon I spent tracking down the under $10 a month insurance policies that my dad had. One was from 1949 and was a college insurance policy for death and dismemberment. It took an afternoon of phone calls to track down what company was holding the policy."
+   "text": "Don\u2019t not cross cut on a table saw like that without a sled. Not being an internet power tool nazi either. It\u2019s just not worth it."
   },
   {
-   "cat": "home DIY & renovation",
-   "video": "Building a House in 2027: What It REALLY Costs! (4 Actual Quotes) Barndominium vs. Traditional Home",
-   "url": "https://youtu.be/bamDGhKk_k0",
+   "cat": "hobbies & collecting",
+   "video": "How to AFFORDABLY Buy Pok\u00e9mon Cards in LATE 2026",
+   "url": "https://youtu.be/wUFOKRtnSl0",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "1:01  impact fees are Florida thing. You basically buy land. And they want you to pay a fee to be able to build. It\u2019s just more money in their pockets. It\u2019s really a scam. I used to live there until last year."
+   "text": "People need to calm down because of fomo for 30th Celebration. I am a collector since childhood and anniversary Sets Like generations or Celebration will BE printed to the ground and for longer than a year. The cards will for a Long Time stay cheap (Look at Celebration 25th). And maybe at the start the prices are high but will drop when they realize Nobody is buying the cards.   Also dont sell you"
   },
   {
-   "cat": "home DIY & renovation",
-   "video": "Best OLED Gaming Monitor 2026 | Budget, 1440p & 4K OLED | Best OLED Gaming Monitor for PC PS5 Xbox",
-   "url": "https://youtu.be/ILhwMC_UmTo",
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "I'm not buying any oled monitor until they fix all the issues, not worth it for the price"
+   "text": "I mean tbh it\u2019s no more or less a scam than a scratch ticket at the end of the day it\u2019s both gambling and people should go on understanding that"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Like your video \u2764 but f rip it scam stuff"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Haha I\u2019d bet money before watching the vid it\u2019s either a scam or looks good on the surface but is actually a terrible deal when you break it down. Gunna watch the vid now to see if I\u2019m right or right \ud83d\ude02"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "All scam triumph rips is best"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Wow\u2026 Logan Paul\u2019s rip site seems like a scam. So much fees."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
+   "url": "https://youtu.be/s67te-4YOtA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Only a Sucker would have anything to do with a SCAM artist."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards",
+   "url": "https://youtu.be/kJnlZ1p8Lds",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "bro dont resubmit at $80, $80 barely worth it $160(or more) DEFINITELY not worth it"
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "wooohoooo more ai scam game demos on steam \u2026. basically 90% of steam is full of this ai trashgames nowadays \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\udd95"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
+   "url": "https://youtu.be/RXTUQYkmKsI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "How anyone believes that\u2019s these or Vegas slots aren\u2019t just taking their money is crazy. Anyone remember csgo by that T Martin guy 10 years ago? All a scam."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Can You MAKE Money Opening Sports Cards in 2026?",
+   "url": "https://youtu.be/DQMKdKZtkhA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Flagship is such a waste of money"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "\"I cant scam children how dare the corporation!\" \ud83d\ude2d\ud83d\ude2d"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "\u201cHow am i supposed to steal from children then scam their fathers!?\u201d"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
+   "url": "https://youtu.be/mMLruVS-bjg",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Why is the punchhole still in tacked when he took it off the hanger, scam post, thats not the packed pulled off the rack"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
+   "url": "https://youtu.be/mMLruVS-bjg",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Even tho you can see thru the packaging it\u2019s not worth it there almost all ruined in shipping at least for me"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
+   "url": "https://youtu.be/mMLruVS-bjg",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "This product is Ass IMO\u2026 mega boxes were such a waste of money"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I love these mlp cards #mlp",
+   "url": "https://youtu.be/qx3S-DaTQWI",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.51,
+   "likes": 1,
+   "text": "WHERE CAN I FIND THESE CARDS!!!"
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.3,
+   "likes": 0,
+   "text": "Where can I get into project zero to try out everyone\u2019s games"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
+   "url": "https://youtu.be/N0E5dsKmtQo",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.3,
+   "likes": 0,
+   "text": "Hey bro\u2026 Skadis stl file, where can i get it?"
   }
  ]
 }

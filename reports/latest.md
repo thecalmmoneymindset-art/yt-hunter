@@ -1,48 +1,75 @@
-# YouTube demand report — 2026-12-18
-Videos scanned: 31 | signal comments (all types): 6 | window: last 120 days
-Categories scanned today: renters & home admin, home DIY & renovation, gardening & allotments, food & hospitality, cooking & meal planning, health & fitness, senior & elderly care
+# YouTube demand report — 2026-12-19
+Videos scanned: 64 | signal comments (all types): 59 | window: last 120 days
+Categories scanned today: parenting & family, weddings & events, pets, hobbies & collecting, gaming & tabletop, sports & clubs, outdoors & camping
 API errors: none
 
 ## Recurring phrases in signal comments (candidate problems)
-- ve been trying (2)
+- add sphere add (2)
+- sphere add sphere (2)
+- waste of money (2)
 
 ## Signals per category (top 6 each; a category with 0 means nothing found, not nothing exists)
-### renters & home admin — 0 signal comments across 0 videos
-### home DIY & renovation — 2 signal comments across 1 videos
-- [ask_for_tool] score 2.5, 0 likes — "Is there a way to send you my pc parts list and pics. And get your advice on my build?" — _Which ASUS Board is Best?_ (https://youtu.be/b74UHpX5WWU)
-- [wish_build] score 2.0, 0 likes — "I wish there was a strix matx board black" — _Which ASUS Board is Best?_ (https://youtu.be/b74UHpX5WWU)
-### gardening & allotments — 0 signal comments across 0 videos
-### food & hospitality — 0 signal comments across 0 videos
-### cooking & meal planning — 0 signal comments across 0 videos
-### health & fitness — 0 signal comments across 0 videos
-### senior & elderly care — 1 signal comments across 1 videos
-- [manual_pain] score 4.23, 1 likes — "Omg dude!  I’m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I’ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I’ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It’s so hard cause even I dont 100% want to get rid of thi" — _Clearing Out a Garage Full of Memories & Tools and dealing with dementia_ (https://youtu.be/e6zWE9uIku4)
+### parenting & family — 0 signal comments across 0 videos
+### weddings & events — 0 signal comments across 0 videos
+### pets — 0 signal comments across 0 videos
+### hobbies & collecting — 19 signal comments across 16 videos
+- [would_pay] score 6.3, 2 likes — "As an Indiana fan I would buy in an instant" — _I Can’t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!_ (https://youtu.be/mMLruVS-bjg)
+- [manual_pain] score 5.97, 3 likes — "I wanted to do this since a long time, thanks Karthik and Akshay for the wonderful video. I could follow it step by step and got the same output shown in your video. Codex was asking for internet access time and again. Due to this issue I had to manually execute some steps. Things worked out well." — _Build a Trading Algo with AI | No Coding Required_ (https://youtu.be/V9Ra8klDzrM)
+- [manual_pain] score 4.23, 1 likes — "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get "rapid prototypes" that anyone today could make for way under $1000.    The issue with injection mo" — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
+- [manual_pain] score 4.23, 1 likes — "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything." — _Can I Afford the Most Expensive English Jolteon Card? — Every Jolteon Ever Printed | Ep 18 "Agility"_ (https://youtu.be/WOowuBXi7WQ)
+- [ask_for_tool] score 4.23, 1 likes — "What tool do you need to use so that you dont need to ship and make the frame but only put in the design" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+- [ask_for_tool] score 4.23, 1 likes — "Hi mark  Is there any way make money online with 0$ no even 1$ setup completely for free even if it wasn't millions but at least few hundred dollars" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+### gaming & tabletop — 3 signal comments across 1 videos
+- [would_pay] score 8.38, 5 likes — "First game is so good. I will happily buy that game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- [would_pay] score 6.3, 2 likes — "I would pay zero dollars for that fishing game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- [ask_for_tool] score 2.5, 0 likes — "Does anyone know if there’s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+### sports & clubs — 0 signal comments across 0 videos
+### outdoors & camping — 0 signal comments across 0 videos
 ### trending — 0 signal comments across 0 videos
 
 ## Same ask on 2+ different videos (strongest evidence of a real recurring need)
 - none yet
 
 ## Money-method verdicts (what viewers say happened when they tried it; anecdotes, not proof)
-- 0 likes — "This reminds me of the afternoon I spent tracking down the under $10 a month insurance policies that my dad had. One was from 1949 and was a college insurance policy for death and dismemberment. It took an afternoon of phone calls to track down what company was holding the policy." — _Sister_ (https://youtu.be/ODF1I9kQoRc)
-- 0 likes — "1:01  impact fees are Florida thing. You basically buy land. And they want you to pay a fee to be able to build. It’s just more money in their pockets. It’s really a scam. I used to live there until last year." — _Building a House in 2027: What It REALLY Costs! (4 Actual Quotes) Barndominium vs. Traditional Home_ (https://youtu.be/bamDGhKk_k0)
-- 0 likes — "I'm not buying any oled monitor until they fix all the issues, not worth it for the price" — _Best OLED Gaming Monitor 2026 | Budget, 1440p & 4K OLED | Best OLED Gaming Monitor for PC PS5 Xbox_ (https://youtu.be/ILhwMC_UmTo)
+- 61 likes — "living in Texas I am 58 this year. Last month alone I made $140k but the moment that made me cry wasn't the money - it was seeing my whole family around one dinner table after everything we survived together. There were years I truly thought life was over for me. Keep fighting. Your current situation can change in one season." — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+- 22 likes — "I don't know how can I use it  other things didn't work out" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+- 4 likes — "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned 👍" — _How We're Saving Tons Of Silicone For Our Small Molds_ (https://youtu.be/GJqCg3Anc_I)
+- 3 likes — "casinos have been doing this for a LOOOOONG time...go after them first if you are going to go after ppl for trying to scam others out of their money" — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
+- 3 likes — "What a scam. I can't believe ppl are actually into this. I get that it's a fun hobby ( I'm a millennial - I used to collect XMEN cards back in the day) but I think THIS is becoming predatory.😅 " — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
+- 3 likes — "I always thought physical trading cards was a waste of time, but at least you had something. Buying digital ones is just subhumanly dumb." — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
+- 2 likes — "I just buy cards that I think look cool and NO slabs. Those things are scam cubes." — _Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards_ (https://youtu.be/axjkh8Pjcn8)
+- 2 likes — "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it." — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
+- 2 likes — "It's a scam. I don't know how anyone can defend this and say it's 'Not bad' ...   It's a complete scam, unless you're spending THOUSANDS you won't get anything decent.  On top of that, having a fee to open packs and ship cards is a scam as well.   Avoid these sites." — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
+- 2 likes — "Its a scam. You pay to open. Have to pay to get paid pay to have an account and pay to get your card shipped to you." — _Trading Card Collecting Takes A DYSTOPIAN Turn_ (https://youtu.be/RXTUQYkmKsI)
+- 1 likes — "Anything with logan paul is a scam some how some way. Triumph is better and packz. No playform fees and 100% buyback rate. Screw ripit lol" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
+- 1 likes — "Easy. Anything Logan Paul does is a scam" — _We Tested Logan Paul's New Digital Pokémon Mystery Packs..._ (https://youtu.be/s67te-4YOtA)
 
 ## Videos with most signal comments
-- 2 signals — Which ASUS Board is Best? (META PCs, 259102 views) https://youtu.be/b74UHpX5WWU
-- 1 signals — Clearing Out a Garage Full of Memories & Tools and dealing with dementia (The Millennial Inheritance with Nick Fox, 25466 views) https://youtu.be/e6zWE9uIku4
-  - description: Suggested Description: Going through a loved one’s workshop or garage isn't just physical work—it’s an emotional journey, especially while navigating dementia. Sending so much love and support to Lois.  What was the hardest room or category of items for you to sort through during an estate clear-out?  #EstatePlanning #GarageCleanout #DementiaCare #CaregiverSupport #MillennialInheritance #Shorts
-- 1 signals — Sister (Saturday Night Live, 866311 views) https://youtu.be/ODF1I9kQoRc
-- 1 signals — Building a House in 2027: What It REALLY Costs! (4 Actual Quotes) Barndominium vs. Traditional Home (Our Feathered Farm, 57441 views) https://youtu.be/bamDGhKk_k0
-  - description: How much does it cost to build a home in 2027? In today's video, we're sharing four real home-building estimates, including traditional stick-built homes and barndominiums!  We're getting ready to build our new home on our family compound, but first, we have to sell our current home to help fund the build. In the meantime, we're gathering estimates, comparing prices, and putting together a game plan.  We're still deciding between a traditional stick-built home, a barndominium, and a manufactured
-- 1 signals — Best OLED Gaming Monitor 2026 | Budget, 1440p & 4K OLED | Best OLED Gaming Monitor for PC PS5 Xbox (PC Builder, 283837 views) https://youtu.be/ILhwMC_UmTo
-  - description: Best OLED Gaming Monitor 2026 Buying Guide. We cover the best OLED gaming monitors 2026, including best budget OLED gaming monitor 2026, Best 1440p OLED gaming monitor 2026, best 4K OLED gaming monitor 2026 & more.🔻Click More For Deal Links🔻  $27 Monitor Arm https://amzn.to/4ewNFjW  *Best OLED Gaming Monitor 2026 Recommendations* *NOTE:* List regularly checked/replaced if better deals 🔥 = Deal 🔥🔥 = Amazing Deal OOS = Out of Stock  ▶️ Best Cheap OLED Gaming Monitor 2026  27” 1440p *(REDUCED BRIGH
-- 0 signals — September Garden Checklist: What to Do Now (From Seed to Spoon Garden Planning App, 857 views) https://youtu.be/WKtvTX4bX3M
-- 0 signals — Sister - SNL (Saturday Night Live, 11500668 views) https://youtu.be/-X9dxL17t1k
-- 0 signals — Meals planning reinvented👏💪🫶🏼😊 #mealplanning #grocerybudget #mealinspo #mysterybudget (Sarah Lee, 20032 views) https://youtu.be/StRW2IdLgyA
-- 0 signals — అమ్మ Tablet వేసుకుందో లేదో ఇలా తెలుసుకోండి #IsmartShiva #TabletTime #MedicineReminder (iSmart Shiva, 1037415 views) https://youtu.be/M9yfslHFCzM
-- 0 signals — How to Shop Smarter When Grocery Prices Keep Rising | #budgeting #savingmoney (Budgeting Just Because, 2146 views) https://youtu.be/uZT9Qc8yyGY
-- 0 signals — How to Start a Chocolate Business From Home | Watch This First! | Complete Beginner’s Guide (Ritika Gupta, 207871 views) https://youtu.be/ad1yuZ8Gunc
-- 0 signals — DIY Bathroom Renovation | New Electrical + Shower Reno Plans (Kelsey Romito DIY, 23175 views) https://youtu.be/ydGN-gmQU0U
-- 0 signals — How to Budget the EASY WAY in 2027 | Budgeting for beginners & Low Income Tips (APinkeClothlife, 4004 views) https://youtu.be/LD84-n2GYAo
-- 0 signals — Salat vom Baum: Diese 3 Bäume kennt fast niemand als Gemüse - meine absoluten Favoriten (Zirkeldreher Permakultur-Design, 41465 views) https://youtu.be/5-YViy0-wU0
-- 0 signals — ఇంటి నుండే Online ద్వారా సంపాదించడం ఎలా? 🤔🏠💵 #shorts #business #website #profit #ad (Kowshik Maridi, 1087694 views) https://youtu.be/Ec_BGRW01M4
+- 12 signals — We Tested Logan Paul's New Digital Pokémon Mystery Packs... (TOAK Pulls, 236818 views) https://youtu.be/s67te-4YOtA
+  - description: Today, we are taking a deep dive into Logan Paul's digital mystery pack website and it's worse than we thought... --------------------------------------------------------------------------------------------------------- 👉Get Hat Tricks HERE: https://toakpulls.com/products/hat-trick-mystery-pack 👉Become A Member HERE: https://www.youtube.com/@TOAKPulls/membership --------------------------------------------------------------------------------------------------------- Check Out Our Socials!  ►TikT
+- 7 signals — Trading Card Collecting Takes A DYSTOPIAN Turn (The Young Turks, 124336 views) https://youtu.be/RXTUQYkmKsI
+  - description: Digital trading card platforms are turning trading card collecting into a disturbing form of gambling. Ana Kasparian discusses on The Young Turks. Do you agree with TYT's take? Tell us what you think in the comments below.   SUBSCRIBE today: ☞ https://go.tyt.com/ytsubscribe  🔥 Tired of corporate media? Get honest news and bold commentary with TYT. 📲 Click Subscribe → https://go.tyt.com/subscribe 🔔 Hit the bell icon so you never miss an episode! 🫶 Love this video? Leave a Super Thanks (💖) and hel
+- 5 signals — This Game Was Built Only With AI in 11 Weeks (Stefan 3D AI, 389470 views) https://youtu.be/6a5VLKPlJRo
+  - description: My subscribers started making their own games with AI, and some of them are crazy good.   🔹 Try TripoAI and get 500 free credits: https://studio.tripo3d.ai/home?via=stefan&invite_code=GY5YYQ  I reached out to most of the developers and asked how they built their games and what it cost them. There's a cozy fishing game Claude built through Blender MCP, a pixel-art diorama RPG where every single asset is code, a 1920s fishing and smuggling game one developer has been making with Claude for 11 week
+- 5 signals — The EASIEST Ways to Make Money With AI in 2027 (Mark Tilbury, 1087773 views) https://youtu.be/8XAN_LmliG0
+  - description: Get an EXTRA 30% OFF Higgsfield with code TILBURY (limited to 5,000 people): https://higgsfield.ai/ab/dlutfm  *This extra 30% discount stacks on top of any existing Higgsfield promotions. Only available to the first 5,000 people who use the link and redeem the code.  Get the FREE cheat sheet here: https://cheatsheet.marktilbury.com/ai-business-ideas ________________________________________________  TIME STAMPS:  00:00 Intro 00:32 AI Method One 04:22 AI Method Two 08:03 AI Method Three 12:19 AI M
+- 4 signals — I Can’t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack! (American Arbitrage Cards, 420847 views) https://youtu.be/mMLruVS-bjg
+- 3 signals — Pokemon Scalpers Are Pissed. (Just NickO, 9755171 views) https://youtu.be/c4qDqHsqTXc
+- 2 signals — Why I stopped 3D printing and started injection moulding products (Buildy Bryce, 2069178 views) https://youtu.be/J00qybe5lpM
+  - description: @PCBWayCom
+- 2 signals — Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three – Alba #shorts (myoozguitars, 1400591 views) https://youtu.be/VrorM6jxecs
+  - description: From individual pieces of wood to a finished instrument.  The making of Myooz Guitar, Model Three – Alba, featuring an intricate puzzle pattern inspired by a traditional Transylvanian rug handwoven by my grandmother.  A journey through design, woodworking, precision craftsmanship and the art of guitar making.  Subscribe for more behind-the-scenes guitar making and craftsmanship.  Discover more at https://myoozguitars.com  #MyoozGuitars #GuitarMaking #HandmadeGuitar #GuitarBuilder #Luthier #Woodw
+- 2 signals — Why Didn’t I Print This 5 Years Ago? (Made by Madman, 1123307 views) https://youtu.be/N0E5dsKmtQo
+  - description: I finally transformed my messy workshop using 3D printing, and this new modular storage wall changed everything. In this video, I take you through my entire workshop organization process—from planning the wall layout to printing custom tool holders and modular organization racks.  If your workbench is constantly cluttered and you’re looking for smart 3D printing workshop ideas, this DIY storage setup is a complete game changer. Watch the full transformation from complete chaos to the ultimate cl
+- 1 signals — Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards (Collector's Corner TCG, 121697 views) https://youtu.be/axjkh8Pjcn8
+  - description: 🥇 Check out my FAVORITE way to build, sort, and track my TCG collection with the Collectr app today! Use the link https://link-to.app/amMGkitMif to let them know I sent you!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  🎥 Pokémon Classics Fundamentals: https://youtu.be/QyY_HZnmCvM?si=o71RsVQpJpSv8jqx 🎥 How to Protect & Store: https://youtu.be/LGwcc9okpCk?si=-fRt_UIS8tSKFPw- 🎥 Pack Expected Value: https://theexpectedvalue.com/pokemon/  👇 My favorite things (affiliate li
+- 1 signals — Building before & after a 3D printer: Bambu Lab P2S Combo. #bambulabpartner #makerworld (Madison Clysdale, 326211 views) https://youtu.be/NIud_Jr-vl0
+  - description: Building before & after I got a 3D printer  We’ve been having so much fun creating with the Bambu Lab P2S Combo. It opened up a world of imagination and engineering. Making useful items. I have over 100 hours on mine now.  Bambu Lab is running their biggest sale of the year. The Black Friday deals run October 27th at 8am until December 1st at 2 AM (EDT / EST). Save up to $450 USD when you use my link https://tidd.ly/4e1kZyh  Bambu Lab P2S Combo (with AMS 2 Pro)  Press and play, it’s actually tha
+- 1 signals — Don’t Go to Your First Card Show Until You Watch This (Sports Card Investor, 113278 views) https://youtu.be/wNkA7pXo16A
+  - description: Watch this before attending a card show.  🛒 SHOP CARDS & SUPPLIES Shop CardsHQ ► https://tinyurl.com/sciyoutubechq  📈 MARKET MOVERS Track card prices & your collection ► https://tinyurl.com/sciyoutubemm  🔥 JOIN US ON WHATNOT CardsHQ Breaks ► https://bit.ly/cardshqbreaks CardsHQ Shop ► https://bit.ly/cardshqshop CardsHQ Blitz ► https://bit.ly/cardshqblitz CardsHQ Hoops ► https://bit.ly/cardshqhoops CardsHQ Poke ► https://bit.ly/cardshqpoke  📱 DOWNLOAD THE SCI APP Apple ► https://apple.co/3riGbb5 
+- 1 signals — How to AFFORDABLY Buy Pokémon Cards in LATE 2026 (Collector's Corner TCG, 158012 views) https://youtu.be/wUFOKRtnSl0
+  - description: 🥇 Buy AFFORDABLE cards straight from Japan with Buyee! Join with my link https://buyee-link.co/collectorscornertcg to get 10% off your first purchase!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  Pokémon Center Drops YT Channel: https://www.youtube.com/@Itwasneveraphasecards  Pokémon Center Drops Discord: https://discordbotlist.com/servers/rattlepokemon/join#goog_rewarded  👇 My favorite things (affiliate links also support the channel!):  ✅ CHANNEL PARTNERS (what I us
+- 1 signals — Build a Trading Algo with AI | No Coding Required (Zerodha Varsity, 840070 views) https://youtu.be/V9Ra8klDzrM
+  - description: Algo trading has traditionally seemed out of reach for non-programmers. AI coding assistants are changing that. In this video, Karthik Rangappa, an experienced trader but a non-programmer, builds his very first semi-automated algo with Akshay guiding him through the process. Using simple natural-language prompts and an AI coding assistant, they go from a simple moving-average crossover idea to an actionable screener — without Karthik having to write a single line of code. From setting up the req
+- 1 signals — Best Way to Start Sculpting in Blender? (Indoalok, 559893 views) https://youtu.be/1p9HRCacGM8
+  - description: DM me to submit your character for review Instagram: @indo.alok Gumroad: Indoalok.gumroad.com Ko-fi: Ko-fi.com/indoalok  #blender #sculpting #character #b3d

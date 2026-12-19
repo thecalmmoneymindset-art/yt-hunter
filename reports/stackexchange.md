@@ -1,85 +1,71 @@
-# Stack Exchange unmet-needs report — 2026-12-18
-Sites today: softwarerecs, money, diy, pets, gardening, cooking | window: last 365 days | questions with zero answers, ranked by votes
+# Stack Exchange unmet-needs report — 2026-12-19
+Sites today: parenting, travel, workplace, expatriates, bicycles, mechanics | window: last 365 days | questions with zero answers, ranked by votes
 
 Fetch errors: none
 
-## softwarerecs (30 unanswered popular questions; API quota left: 299)
+## parenting (1 unanswered popular questions; API quota left: 299)
 Repeated phrases: none
 
-- 2 votes, 141 views — [Is there a free, self-contained application for Windows 10 to translate sentences from French to English offline with no administrative rights?](https://softwarerecs.stackexchange.com/questions/95342/is-there-a-free-self-contained-application-for-windows-10-to-translate-sentence) — tags: windows, gratis, offline, translation
-- 1 votes, 113 views — [FOSS alternative for fullpagepdf.com](https://softwarerecs.stackexchange.com/questions/95443/foss-alternative-for-fullpagepdf-com) — tags: open-source, pdf, html, web
-- 1 votes, 95 views — [Linux terminal with GUI tabs, where I can rename tabs in addition to titles (because tools overwrite titles)](https://softwarerecs.stackexchange.com/questions/95323/linux-terminal-with-gui-tabs-where-i-can-rename-tabs-in-addition-to-titles-bec) — tags: linux, terminal-emulator, terminal-user-interface, vibe-coding
-- 1 votes, 90 views — [Does any software provide a graphical interface to sign text with an SSH key?](https://softwarerecs.stackexchange.com/questions/95777/does-any-software-provide-a-graphical-interface-to-sign-text-with-an-ssh-key) — tags: gui, ssh, pgp
-- 1 votes, 88 views — [Cast local media file to chromecast from Android, FOSS](https://softwarerecs.stackexchange.com/questions/95454/cast-local-media-file-to-chromecast-from-android-foss) — tags: gratis, android, open-source, vlc
-- 2 votes, 83 views — [PDF printer on Windows, non AGPL licensed](https://softwarerecs.stackexchange.com/questions/95580/pdf-printer-on-windows-non-agpl-licensed) — tags: windows, gratis, printing, pdf-generation
-- 1 votes, 79 views — [Android app for digitizing books & photo albums](https://softwarerecs.stackexchange.com/questions/95524/android-app-for-digitizing-books-photo-albums) — tags: android, photography, scanning, books
-- 2 votes, 78 views — [Music streaming app with "vibe" customization](https://softwarerecs.stackexchange.com/questions/95331/music-streaming-app-with-vibe-customization) — tags: android, music
-- 2 votes, 71 views — [Archiving Physical Media](https://softwarerecs.stackexchange.com/questions/95208/archiving-physical-media) — tags: archiving, optical-media
-- 2 votes, 68 views — [Does a search engine have an option to return only one result per host where the query matches?](https://softwarerecs.stackexchange.com/questions/95229/does-a-search-engine-have-an-option-to-return-only-one-result-per-host-where-the) — tags: search-engine
+- 1 votes, 215 views — [How do I tell my mom and dad that I like a boy?](https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy) — tags: teen, parents, relationships, dating
 
-## money (9 unanswered popular questions; API quota left: 298)
+## travel (30 unanswered popular questions; API quota left: 298)
 Repeated phrases: none
 
-- 5 votes, 279 views — [How to invest long-term when moving countries frequently?](https://money.stackexchange.com/questions/169996/how-to-invest-long-term-when-moving-countries-frequently) — tags: investing, united-kingdom, financial-literacy, international
-- 0 votes, 222 views — [Is there an accessible way to purchase surrogacy insurance?](https://money.stackexchange.com/questions/169199/is-there-an-accessible-way-to-purchase-surrogacy-insurance) — tags: united-states, insurance, life-insurance
-- 0 votes, 196 views — [How do I remove payees in gnucash?](https://money.stackexchange.com/questions/169278/how-do-i-remove-payees-in-gnucash) — tags: gnucash
-- 1 votes, 176 views — [Are UK pension overpayments recoverable where the pension scheme itself calculated and confirmed the amount?](https://money.stackexchange.com/questions/169604/are-uk-pension-overpayments-recoverable-where-the-pension-scheme-itself-calculat) — tags: united-kingdom, pension, mistakes
-- 0 votes, 170 views — [How can a European invest in Swiss stocks using Swiss Francs?](https://money.stackexchange.com/questions/169563/how-can-a-european-invest-in-swiss-stocks-using-swiss-francs) — tags: stocks, currency, europe, switzerland
-- -1 votes, 163 views — [Has anyone had a PayPal dispute reopened for manual review?](https://money.stackexchange.com/questions/170016/has-anyone-had-a-paypal-dispute-reopened-for-manual-review) — tags: paypal
-- 0 votes, 93 views — [Does Tax form 8911 allow a personal credit?](https://money.stackexchange.com/questions/169559/does-tax-form-8911-allow-a-personal-credit) — tags: united-states, income-tax, tax-credit
-- 0 votes, 58 views — [UK tax return overseas income as self-employed](https://money.stackexchange.com/questions/169227/uk-tax-return-overseas-income-as-self-employed) — tags: taxes, united-kingdom
-- 0 votes, 44 views — [Is a Swiss Pillar 3a tax-deductible for a cross-border worker living in France?](https://money.stackexchange.com/questions/170218/is-a-swiss-pillar-3a-tax-deductible-for-a-cross-border-worker-living-in-france) — tags: taxes, retirement, france, switzerland
+- 5 votes, 657 views — [Refusal of Entry stamp with code "b." from Germany](https://travel.stackexchange.com/questions/203499/refusal-of-entry-stamp-with-code-b-from-germany) — tags: schengen-visas, germany, denial-of-entry
+- 2 votes, 559 views — [Global Entry address change](https://travel.stackexchange.com/questions/204468/global-entry-address-change) — tags: usa, global-entry, trusted-traveler
+- 2 votes, 498 views — [UK Travel Visa rejected twice. Is there any realistic chance 3rd will be approved?](https://travel.stackexchange.com/questions/203334/uk-travel-visa-rejected-twice-is-there-any-realistic-chance-3rd-will-be-approve) — tags: uk, visa-refusals, standard-visitor-visas
+- 2 votes, 453 views — [Indonesian citizen, US green card holder, can I enter Korea visa-free?](https://travel.stackexchange.com/questions/203241/indonesian-citizen-us-green-card-holder-can-i-enter-korea-visa-free) — tags: transit-visas, south-korea, visa-free-entry, indonesian-citizens
+- 3 votes, 414 views — [Can a chargeback backfire even if justified?](https://travel.stackexchange.com/questions/204412/can-a-chargeback-backfire-even-if-justified) — tags: air-travel, lufthansa
+- 3 votes, 406 views — [Age 23, US SUV Rental](https://travel.stackexchange.com/questions/203607/age-23-us-suv-rental) — tags: usa, driving, car-rentals
+- 3 votes, 371 views — [Impact of EES on connection times when entering Poland](https://travel.stackexchange.com/questions/203536/impact-of-ees-on-connection-times-when-entering-poland) — tags: short-connections, poland, waw, ees
+- 4 votes, 365 views — [Which town is this in Quebec, with white church steeple?](https://travel.stackexchange.com/questions/204253/which-town-is-this-in-quebec-with-white-church-steeple) — tags: identify-this, where-on-earth
+- 5 votes, 330 views — [Can visitors use computers in Tokyo public libraries, for free?](https://travel.stackexchange.com/questions/203832/can-visitors-use-computers-in-tokyo-public-libraries-for-free) — tags: tokyo
+- 1 votes, 291 views — [Are there any other places in the world where tipping could be rude besides Japan?](https://travel.stackexchange.com/questions/203827/are-there-any-other-places-in-the-world-where-tipping-could-be-rude-besides-japa) — tags: tipping
 
-## diy (30 unanswered popular questions; API quota left: 297)
+## workplace (2 unanswered popular questions; API quota left: 297)
 Repeated phrases: none
 
-- 2 votes, 364 views — [Is it a problem that rebar was cut in an exterior brick wall?](https://diy.stackexchange.com/questions/329461/is-it-a-problem-that-rebar-was-cut-in-an-exterior-brick-wall) — tags: brick, masonry, rebar
-- 4 votes, 351 views — [Why do I have 2 gas lines for my hot water tank?](https://diy.stackexchange.com/questions/328754/why-do-i-have-2-gas-lines-for-my-hot-water-tank) — tags: plumbing, water-heater, furnace, natural-gas
-- 2 votes, 212 views — [Penetration through complicated wall](https://diy.stackexchange.com/questions/329476/penetration-through-complicated-wall) — tags: walls, garage, ethernet
-- 2 votes, 207 views — [New boiler to support DHW (indirect tank) and 16 zones of in concrete radiant heat](https://diy.stackexchange.com/questions/330773/new-boiler-to-support-dhw-indirect-tank-and-16-zones-of-in-concrete-radiant-he) — tags: boiler, radiant-heating
-- 2 votes, 178 views — [Do I need to replace one or both capacitors in my inoperative ceiling fan?](https://diy.stackexchange.com/questions/329620/do-i-need-to-replace-one-or-both-capacitors-in-my-inoperative-ceiling-fan) — tags: ceiling-fan, capacitor
-- 1 votes, 176 views — [What is this chalky layer behind my drywall?](https://diy.stackexchange.com/questions/332304/what-is-this-chalky-layer-behind-my-drywall) — tags: drywall
-- 3 votes, 158 views — [Why isn't my GE fridge dispensing water?](https://diy.stackexchange.com/questions/330565/why-isnt-my-ge-fridge-dispensing-water) — tags: water, refrigerator
-- 2 votes, 153 views — [Are these plastic gutter screens properly installed?](https://diy.stackexchange.com/questions/330255/are-these-plastic-gutter-screens-properly-installed) — tags: gutters, humidity, screens
-- 2 votes, 149 views — [Should I be concerned about this garage wall reframing?](https://diy.stackexchange.com/questions/330816/should-i-be-concerned-about-this-garage-wall-reframing) — tags: framing, garage, structural, carpentry
-- 1 votes, 137 views — [Why isn't my new inverter generator providing power via the transfer switch?](https://diy.stackexchange.com/questions/332317/why-isnt-my-new-inverter-generator-providing-power-via-the-transfer-switch) — tags: electrical
+- -2 votes, 368 views — [Strategy to take care of my mental health](https://workplace.stackexchange.com/questions/203917/strategy-to-take-care-of-my-mental-health) — tags: mental-health, toxic-culture, academia
+- -1 votes, 20 views — [Wie dokumentiere ich Überstunden und Pausen in Deutschland richtig?](https://workplace.stackexchange.com/questions/205008/wie-dokumentiere-ich-%c3%9cberstunden-und-pausen-in-deutschland-richtig) — tags: communication, work-environment
 
-## pets (8 unanswered popular questions; API quota left: 296)
+## expatriates (12 unanswered popular questions; API quota left: 296)
 Repeated phrases: none
 
-- 5 votes, 149 views — [What should I be looking out for when getting a small breed puppy?](https://pets.stackexchange.com/questions/39675/what-should-i-be-looking-out-for-when-getting-a-small-breed-puppy) — tags: dogs
-- 0 votes, 88 views — [Custom Mode for Surefeed Microchip Pet Feeder](https://pets.stackexchange.com/questions/39774/custom-mode-for-surefeed-microchip-pet-feeder) — tags: cats
-- 0 votes, 86 views — [Dog shoes for summer heat?](https://pets.stackexchange.com/questions/39668/dog-shoes-for-summer-heat) — tags: dogs
-- 1 votes, 85 views — [How to prevent a dog from eating stones?](https://pets.stackexchange.com/questions/39642/how-to-prevent-a-dog-from-eating-stones) — tags: dogs
-- 2 votes, 83 views — [Introducing 2 pairs of cats gone wrong since october](https://pets.stackexchange.com/questions/39688/introducing-2-pairs-of-cats-gone-wrong-since-october) — tags: cats
-- 0 votes, 68 views — [What Size Crate for Two Large Cats in Hold](https://pets.stackexchange.com/questions/39700/what-size-crate-for-two-large-cats-in-hold) — tags: cats, health, safety, travel
-- 2 votes, 56 views — [When should we introduce a new sugar glider when one of the pair may be dying soon?](https://pets.stackexchange.com/questions/39630/when-should-we-introduce-a-new-sugar-glider-when-one-of-the-pair-may-be-dying-so) — tags: multi-pet-families, introducing-pets, death, exotic-pets
-- 0 votes, 34 views — [My cat seems to not trust me anymore after an incident](https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident) — tags: cats, behavior, psychology, bonding
+- 1 votes, 320 views — [Which countries in Southeast Asia have digital nomad visas?](https://expatriates.stackexchange.com/questions/28315/which-countries-in-southeast-asia-have-digital-nomad-visas) — tags: visa, digital-nomads
+- 0 votes, 146 views — [Application for a long-stay working visa for France from Canada with maintained status](https://expatriates.stackexchange.com/questions/28506/application-for-a-long-stay-working-visa-for-france-from-canada-with-maintained) — tags: canada, france
+- 0 votes, 137 views — [Should I actively reschedule delivery of a termination letter sent by DHL Express?](https://expatriates.stackexchange.com/questions/28312/should-i-actively-reschedule-delivery-of-a-termination-letter-sent-by-dhl-expres) — tags: germany, resident-permit
+- 0 votes, 123 views — [Self-petitioning an EB-2 NIW without a lawyer: what evidence actually proves 'national importance'?](https://expatriates.stackexchange.com/questions/28528/self-petitioning-an-eb-2-niw-without-a-lawyer-what-evidence-actually-proves-na) — tags: usa, working-visas, immigration
+- 0 votes, 119 views — [Greek citizen living in Estonia, applying for a US E1 visa](https://expatriates.stackexchange.com/questions/28361/greek-citizen-living-in-estonia-applying-for-a-us-e1-visa) — tags: usa, working-visas
+- 1 votes, 103 views — [Do I need an unlimited contract, or a minimum contract length for Permanent Residency in Germany (Niederlassungserlaubnis)?](https://expatriates.stackexchange.com/questions/28314/do-i-need-an-unlimited-contract-or-a-minimum-contract-length-for-permanent-resi) — tags: visa, germany, blue-card, residency
+- 1 votes, 96 views — [UK passport renewal for not-quite-expat](https://expatriates.stackexchange.com/questions/28335/uk-passport-renewal-for-not-quite-expat) — tags: united-kingdom, passport
+- 3 votes, 84 views — [Fate of leave extension when registered as citizen](https://expatriates.stackexchange.com/questions/28404/fate-of-leave-extension-when-registered-as-citizen) — tags: united-kingdom, uk-visa, uk-citizenship
+- 0 votes, 59 views — [Question About International Driving Permit and B196 Extension While Living Abroad](https://expatriates.stackexchange.com/questions/28341/question-about-international-driving-permit-and-b196-extension-while-living-abro) — tags: germany, resident-permit, driving-license, driving
+- 0 votes, 39 views — [Permesso Soggiorno is Expired – Application for Short-Term Visa (Thesis Defense)](https://expatriates.stackexchange.com/questions/28333/permesso-soggiorno-is-expired-application-for-short-term-visa-thesis-defense) — tags: visa, resident-permit, italy
 
-## gardening (30 unanswered popular questions; API quota left: 295)
+## bicycles (24 unanswered popular questions; API quota left: 295)
 Repeated phrases: none
 
-- 3 votes, 175 views — [Do dandelions help or inhibit the growth of white clover?](https://gardening.stackexchange.com/questions/70847/do-dandelions-help-or-inhibit-the-growth-of-white-clover) — tags: clover, dandelions
-- 2 votes, 117 views — [Why is my lawn not germinating?](https://gardening.stackexchange.com/questions/70902/why-is-my-lawn-not-germinating) — tags: grass, germination
-- 2 votes, 113 views — [What's causing the dark blotches on my camellia?](https://gardening.stackexchange.com/questions/70712/whats-causing-the-dark-blotches-on-my-camellia) — tags: camellia
-- 4 votes, 112 views — [Silver maple sawdust](https://gardening.stackexchange.com/questions/70936/silver-maple-sawdust) — tags: diagnosis, tree-care, insects
-- 1 votes, 100 views — [What is this weed in Florida?](https://gardening.stackexchange.com/questions/70502/what-is-this-weed-in-florida) — tags: identification, weeds
-- 5 votes, 99 views — [Help- avocado plant looks like it’s dying](https://gardening.stackexchange.com/questions/70946/help-avocado-plant-looks-like-it-s-dying) — tags: diagnosis, plant-health, plant-care, plant-recommendations
-- 0 votes, 88 views — [Why is my Tulsi (Holy Basil) plant not growing well?](https://gardening.stackexchange.com/questions/70789/why-is-my-tulsi-holy-basil-plant-not-growing-well) — tags: houseplants, plant-health, plant-care
-- 2 votes, 87 views — [What is this small citrus plant?](https://gardening.stackexchange.com/questions/70761/what-is-this-small-citrus-plant) — tags: identification, citrus
-- 1 votes, 87 views — [Rhododendrons not blooming . Why is that?](https://gardening.stackexchange.com/questions/70820/rhododendrons-not-blooming-why-is-that) — tags: shrubs, fertilizer
-- 3 votes, 86 views — [Why is my plant losing so many leaves?](https://gardening.stackexchange.com/questions/70787/why-is-my-plant-losing-so-many-leaves) — tags: houseplants, plant-health, plant-care
+- 2 votes, 203 views — [What causes this clicking noise on my Cube Nuroad Pro 2026?](https://bicycles.stackexchange.com/questions/100558/what-causes-this-clicking-noise-on-my-cube-nuroad-pro-2026) — tags: hub, noise, gravel
+- 4 votes, 171 views — [What brand of BMX bike is this?](https://bicycles.stackexchange.com/questions/100102/what-brand-of-bmx-bike-is-this) — tags: identify-this-bike, bmx
+- 2 votes, 167 views — [Help with assembling back bottom bracket](https://bicycles.stackexchange.com/questions/100042/help-with-assembling-back-bottom-bracket) — tags: crankset, bottom-bracket, press-fit
+- 0 votes, 157 views — [I am looking for a second battery that fits my Gocio ebike rack and having trouble finding a new battery - need help identifying brand and rack](https://bicycles.stackexchange.com/questions/100139/i-am-looking-for-a-second-battery-that-fits-my-gocio-ebike-rack-and-having-troub) — tags: battery
+- 1 votes, 155 views — [Does standing a bike vertically cause hydraulic fluid to leak?](https://bicycles.stackexchange.com/questions/100244/does-standing-a-bike-vertically-cause-hydraulic-fluid-to-leak) — tags: disc-brake, hydraulic-disc-brake
+- 4 votes, 153 views — [Looking for folding bike stem without rise angle](https://bicycles.stackexchange.com/questions/100036/looking-for-folding-bike-stem-without-rise-angle) — tags: compatibility, parts, handlebars, stem
+- -2 votes, 143 views — [How could semi-solid-state and solid-state batteries reduce e-bike weight while doubling range?](https://bicycles.stackexchange.com/questions/100825/how-could-semi-solid-state-and-solid-state-batteries-reduce-e-bike-weight-while) — tags: electric-bike, weight, battery, technology
+- 1 votes, 136 views — [Can someone help me identify my Kona bike?](https://bicycles.stackexchange.com/questions/99931/can-someone-help-me-identify-my-kona-bike) — tags: mountain-bike, identify-this-bike
+- 1 votes, 120 views — [Postmount clearance issues (brake caliper body hitting the mount)](https://bicycles.stackexchange.com/questions/100473/postmount-clearance-issues-brake-caliper-body-hitting-the-mount) — tags: brakes, rotor, caliper, adapter
+- 4 votes, 111 views — [What is the best way to estimate rider power in a BLDC-based smart trainer using a VESC controller?](https://bicycles.stackexchange.com/questions/100066/what-is-the-best-way-to-estimate-rider-power-in-a-bldc-based-smart-trainer-using) — tags: power, trainer, electronics
 
-## cooking (19 unanswered popular questions; API quota left: 294)
+## mechanics (30 unanswered popular questions; API quota left: 294)
 Repeated phrases: none
 
-- 6 votes, 584 views — [How safe is rice horchata?](https://cooking.stackexchange.com/questions/136766/how-safe-is-rice-horchata) — tags: food-safety, rice, drinks
-- 1 votes, 307 views — [Strange precipitation in molten butter](https://cooking.stackexchange.com/questions/136798/strange-precipitation-in-molten-butter) — tags: food-safety, food-science, oil, butter
-- 2 votes, 262 views — [What role do eggs play in egg cheese, and why did they scramble when I added lemon juice first?](https://cooking.stackexchange.com/questions/137095/what-role-do-eggs-play-in-egg-cheese-and-why-did-they-scramble-when-i-added-lem) — tags: cheese, cheese-making, scrambled-eggs
-- 1 votes, 259 views — [Thawed vacuum-sealed meat always seems to have tiny bubbles - safe or not?](https://cooking.stackexchange.com/questions/136579/thawed-vacuum-sealed-meat-always-seems-to-have-tiny-bubbles-safe-or-not) — tags: food-safety, meat, lamb, vacuum
-- 1 votes, 253 views — [What are these tiny white dots on my frozen shrimp?](https://cooking.stackexchange.com/questions/137173/what-are-these-tiny-white-dots-on-my-frozen-shrimp) — tags: shrimp
-- 3 votes, 208 views — [How to reduce moisture and improve the texture of fresh pork sausage filling?](https://cooking.stackexchange.com/questions/136795/how-to-reduce-moisture-and-improve-the-texture-of-fresh-pork-sausage-filling) — tags: sausages, food-processing, charcuterie
-- 0 votes, 206 views — [How long do shimeji mushrooms last unopened in the fridge?](https://cooking.stackexchange.com/questions/136974/how-long-do-shimeji-mushrooms-last-unopened-in-the-fridge) — tags: food-safety, mushrooms, packaging
-- 1 votes, 172 views — [Concerns for small piece of plastic toothpick broken and fell into the hole of the tray holder](https://cooking.stackexchange.com/questions/137005/concerns-for-small-piece-of-plastic-toothpick-broken-and-fell-into-the-hole-of-t) — tags: baking, food-safety, temperature, oven
-- 0 votes, 172 views — [Forgot to cook salsa before steam canning - do I need to toss it?](https://cooking.stackexchange.com/questions/137220/forgot-to-cook-salsa-before-steam-canning-do-i-need-to-toss-it) — tags: food-safety, canning
-- 0 votes, 158 views — [Can I cook a prime rib and ham in the oven at the same time?](https://cooking.stackexchange.com/questions/136578/can-i-cook-a-prime-rib-and-ham-in-the-oven-at-the-same-time) — tags: oven, roasting, ham, timing
+- 2 votes, 225 views — [Re-programming a Ford PCM -- How to?](https://mechanics.stackexchange.com/questions/101864/re-programming-a-ford-pcm-how-to) — tags: ford, electronic-control-module, f-250
+- 1 votes, 187 views — [2014 Tundra 5.7 Camshaft Position Sensor trigger voltage](https://mechanics.stackexchange.com/questions/101963/2014-tundra-5-7-camshaft-position-sensor-trigger-voltage) — tags: toyota, obd-ii, tundra
+- 1 votes, 144 views — [2011 Honda CRV DRL and High Beam not working after bulb replacement](https://mechanics.stackexchange.com/questions/101824/2011-honda-crv-drl-and-high-beam-not-working-after-bulb-replacement) — tags: honda, headlight, cr-v, daytime-running-lights
+- 2 votes, 137 views — [Sealing failure with MLS head gasket?](https://mechanics.stackexchange.com/questions/101976/sealing-failure-with-mls-head-gasket) — tags: head-gasket, jaguar
+- 1 votes, 108 views — [How far does a brake line fitting need to thread into the hose?](https://mechanics.stackexchange.com/questions/102404/how-far-does-a-brake-line-fitting-need-to-thread-into-the-hose) — tags: brakes, stripped-thread, brake-lines, thread
+- 1 votes, 102 views — [Steering column creaking noise? Mazda CX-5 2017](https://mechanics.stackexchange.com/questions/102266/steering-column-creaking-noise-mazda-cx-5-2017) — tags: noise, mazda, cx5
+- 1 votes, 88 views — [Brakes or something else](https://mechanics.stackexchange.com/questions/101928/brakes-or-something-else) — tags: brakes, noise, vw, polo
+- 1 votes, 88 views — [2014 Toyota Avalon heater intermittently blowing cold](https://mechanics.stackexchange.com/questions/101885/2014-toyota-avalon-heater-intermittently-blowing-cold) — tags: toyota, hvac, heater, avalon
+- 1 votes, 86 views — [Identifying the steering-wheel remote wiring on a 2013 Renault Duster (8-pin OEM connector)](https://mechanics.stackexchange.com/questions/102544/identifying-the-steering-wheel-remote-wiring-on-a-2013-renault-duster-8-pin-oem) — tags: audio, renault, control, duster
+- 1 votes, 84 views — [2015 Chevy Malibu HVAC console won't work even though it is getting power](https://mechanics.stackexchange.com/questions/102149/2015-chevy-malibu-hvac-console-wont-work-even-though-it-is-getting-power) — tags: electrical, chevrolet, wiring, hvac
