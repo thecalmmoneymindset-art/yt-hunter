@@ -1,654 +1,577 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "rows": [
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 17.42,
+   "likes": 389,
+   "text": "For anyone wondering what's the app name it's Astra Ai"
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "This Free App Turns the Fitbit Air Into a Whoop #FitbitAir #Whoop #Bevel #FitnessTracker #TechFinds",
+   "url": "https://youtu.be/Ox8OpDutwNQ",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 16.15,
+   "likes": 79,
+   "text": "I would have the Bevel app if it was available on Android. Think the biggest mistake they're making is ignoring the Android market completely. I'd pay their premium price, but I'm not buying an iPhone just to have Bevel."
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "I Wore Both for 2 Weeks - Noise REP vs Fitbit Air",
+   "url": "https://youtu.be/eAfufDq6Sas",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 14.42,
+   "likes": 44,
+   "text": "9999 for a noise product is very expensive. 4999 is the max i will pay"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Learn English with TANGLED \u2014 Rapunzel's Birthday Wish",
+   "url": "https://youtu.be/oZXiFpqxTuw",
+   "signals": [
+    "wish_build"
+   ],
+   "score": 12.16,
+   "likes": 160,
+   "text": "I started learning english 3 years ago from zero and now I've got to the point where I confidently communicate with natives while expressing myself in a way I'd like. I stopped practicing english  almost a year ago. I just came here as this is the greatest and most helpful channel that I had back when I was still learning. I just wanted to stop by to inform how grateful I am for all the lessons I "
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 8.71,
+   "likes": 11,
+   "text": "What is the name of this app?"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
    "signals": [
     "would_pay"
    ],
    "score": 8.38,
    "likes": 5,
-   "text": "First game is so good. I will happily buy that game."
+   "text": "I was stationed in Spain when I was in the military. I really like motorcycles so I would buy motorcycles magazines and read them with the help of my Spanish / English dictionary. Once, after I had been doing this for a while and was getting a handle on it, I was having a real tough time reading. The words were spelled funny and the verbs weren't conjugating properly. I finally figured out that I "
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The EASIEST Ways to Make Money With AI in 2027",
-   "url": "https://youtu.be/8XAN_LmliG0",
-   "signals": [
-    "result_report"
-   ],
-   "score": 7.69,
-   "likes": 61,
-   "text": "living in Texas I am 58 this year. Last month alone I made $140k but the moment that made me cry wasn't the money - it was seeing my whole family around one dinner table after everything we survived together. There were years I truly thought life was over for me. Keep fighting. Your current situation can change in one season."
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 6.3,
-   "likes": 2,
-   "text": "I would pay zero dollars for that fishing game."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 6.3,
-   "likes": 2,
-   "text": "As an Indiana fan I would buy in an instant"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "The EASIEST Ways to Make Money With AI in 2027",
-   "url": "https://youtu.be/8XAN_LmliG0",
-   "signals": [
-    "result_report"
-   ],
-   "score": 6.2,
-   "likes": 22,
-   "text": "I don't know how can I use it  other things didn't work out"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Build a Trading Algo with AI | No Coding Required",
-   "url": "https://youtu.be/V9Ra8klDzrM",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
     "manual_pain"
+   ],
+   "score": 7.99,
+   "likes": 8,
+   "text": "I had a CRIQA for a month and I ended up returning it, I use an Applewatch ultra 2 for my trainings and really wanted to start using garmin or being inside the garmin ecosystem with the CIRQA, hwever for training , even though it is true it gives you a lot of data , it is not able to pick one single training automatically. I run, swim, do hyrox and strength training, and I had to start every singl"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
+   "signals": [
+    "result_report"
+   ],
+   "score": 7.62,
+   "likes": 58,
+   "text": "In School I couldn't really follow my French and English teacher. What I did was reading as a refresher \"The Eagle has landed\" in German, a book I had read several times before. Then I bought the same book in English and French and read them both consecutively and several times. Within a year my grades in both languages had gone up. Although it didn't work for Latin. That was in the early 80's and"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 7.36,
+   "likes": 6,
+   "text": "Tell me name of this app please didi"
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 6.3,
+   "likes": 2,
+   "text": "With support for more browsers on mac i would pay but i use helium \ud83d\ude2d"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
    ],
    "score": 5.97,
    "likes": 3,
-   "text": "I wanted to do this since a long time, thanks Karthik and Akshay for the wonderful video. I could follow it step by step and got the same output shown in your video. Codex was asking for internet access time and again. Due to this issue I had to manually execute some steps. Things worked out well."
+   "text": "What is the name of this app  I really need  Not only me everyone needs it"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Why I stopped 3D printing and started injection moulding products",
-   "url": "https://youtu.be/J00qybe5lpM",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "manual_pain"
+    "ask_for_tool"
    ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get \"rapid prototypes\" that anyone today could make for way under $1000.    The issue with injection mo"
+   "score": 5.97,
+   "likes": 3,
+   "text": "Name of the app / website"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Can I Afford the Most Expensive English Jolteon Card? \u2014 Every Jolteon Ever Printed | Ep 18 \"Agility\"",
-   "url": "https://youtu.be/WOowuBXi7WQ",
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
    "signals": [
-    "manual_pain"
+    "result_report"
    ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything."
+   "score": 5.84,
+   "likes": 17,
+   "text": "German experiment doesn't work as well if you're a native speaker \ud83d\ude14"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The EASIEST Ways to Make Money With AI in 2027",
-   "url": "https://youtu.be/8XAN_LmliG0",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 5.08,
+   "likes": 1,
+   "text": "I really REALLY want to love my Fitbit air as I think the premium AI coach is awesome but I have had mine for 4 months now and it does everything great, except my HRV which I get a flat 300ms most nights and so it thinks my range is 270-310 and when it does drop down to an equally unlikely 150 It tanks my readiness score.  I have tried resets clearing data, repairing it and have just got it back f"
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
    "signals": [
     "ask_for_tool"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "What tool do you need to use so that you dont need to ship and make the frame but only put in the design"
+   "text": "Is there a way to integrate the apple book app to the habit first app? What is the book app you are using to read and how did you integrate it to your app?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The EASIEST Ways to Make Money With AI in 2027",
-   "url": "https://youtu.be/8XAN_LmliG0",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
     "ask_for_tool"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "Hi mark  Is there any way make money online with 0$ no even 1$ setup completely for free even if it wasn't millions but at least few hundred dollars"
+   "text": "What's the name of this app"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
-   "url": "https://youtu.be/N0E5dsKmtQo",
+   "cat": "personal finance & admin",
+   "video": "Fitbit Air Review | Fitness Tracker | The Good & Bad",
+   "url": "https://youtu.be/Xa_TLtuHB8Y",
    "signals": [
     "manual_pain"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "I\u2019m commenting only three minutes into your video.  Awesome video your production is crazy. Good just amazingly good. All that crazy transforming awesomeness. My God man that\u2019s gonna take hours probably maybe I don\u2019t even know you might be laughing right now and said I just said that AI do this I don\u2019t know. I also don\u2019t know why you bother subscribing I know it\u2019s to help the creator and I\u2019m all f"
+   "text": "Garmin also missed NAPs for me, I have to manually start the nap to get it tracked on my Garmin"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How We're Saving Tons Of Silicone For Our Small Molds",
-   "url": "https://youtu.be/GJqCg3Anc_I",
+   "cat": "personal finance & admin",
+   "video": "I Tested EVERY Fitness Tracker (Don't Make This Mistake)",
+   "url": "https://youtu.be/rF2uk3JKSQs",
    "signals": [
     "result_report"
    ],
-   "score": 3.91,
-   "likes": 4,
-   "text": "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned \ud83d\udc4d"
+   "score": 4.19,
+   "likes": 5,
+   "text": "Hume 2.0 is a scam. It says it\u2019s subscription free but it\u2019s not. You still have to get subscription to avail more services and it hardly have workout options in it. Disappointing"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.58,
-   "likes": 3,
-   "text": "casinos have been doing this for a LOOOOONG time...go after them first if you are going to go after ppl for trying to scam others out of their money"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.58,
-   "likes": 3,
-   "text": "What a scam. I can't believe ppl are actually into this. I get that it's a fun hobby ( I'm a millennial - I used to collect XMEN cards back in the day) but I think THIS is becoming predatory.\ud83d\ude05 "
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.58,
-   "likes": 3,
-   "text": "I always thought physical trading cards was a waste of time, but at least you had something. Buying digital ones is just subhumanly dumb."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Give Me 17 Minutes and I\u2019ll Change How You Collect Pok\u00e9mon Cards",
-   "url": "https://youtu.be/axjkh8Pjcn8",
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
    "signals": [
     "result_report"
    ],
    "score": 3.15,
    "likes": 2,
-   "text": "I just buy cards that I think look cool and NO slabs. Those things are scam cubes."
+   "text": "Also watch things with subtitels. It's how I learned english, before i got it as a subject at school. One day the subtitels didn't work at the tv station and I realized i didn't need them anymore. Later I even disagreed with the subtitels...and I would be very critical about poor literal translations missing the joke or true cultural meaning entirely. At school my teacher stopped asking me why I k"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Why I stopped 3D printing and started injection moulding products",
-   "url": "https://youtu.be/J00qybe5lpM",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.15,
-   "likes": 2,
-   "text": "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.15,
-   "likes": 2,
-   "text": "It's a scam. I don't know how anyone can defend this and say it's 'Not bad' ...   It's a complete scam, unless you're spending THOUSANDS you won't get anything decent.  On top of that, having a fee to open packs and ship cards is a scam as well.   Avoid these sites."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.15,
-   "likes": 2,
-   "text": "Its a scam. You pay to open. Have to pay to get paid pay to have an account and pay to get your card shipped to you."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "personal finance & admin",
+   "video": "Google FitBit Air - FINALLY in India ! #Shorts",
+   "url": "https://youtu.be/85s2K7SSoTQ",
    "signals": [
     "would_pay"
    ],
    "score": 3.0,
    "likes": 0,
-   "text": "I think it pretty fair!! I mean I would pay more for shipping if it something of value due to all the horror stories I\u2019ve seen about shipping companies"
+   "text": "i want to buy it but I don't have money i am fitness king of boy and i play cricket also i want it but money problem I order that 5 time but not have i cancel it so if you help me please I lik that to much, first when i watch that i think i will buy it"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
-   "url": "https://youtu.be/VrorM6jxecs",
+   "cat": "personal finance & admin",
+   "video": "I Wore Both for 2 Weeks - Noise REP vs Fitbit Air",
+   "url": "https://youtu.be/eAfufDq6Sas",
    "signals": [
     "would_pay"
    ],
    "score": 3.0,
    "likes": 0,
-   "text": "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!"
+   "text": "Bro i want to buy it but I don't have money i am fitness king of boy and i play cricket also i want it but money problem I order that 5 time but not have i cancel it so if you help me please I lik that to much, first when i watch that i think i will buy it"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?",
-   "url": "https://youtu.be/G-YB9PJCx1w",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 3.0,
-   "likes": 0,
-   "text": "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
    "signals": [
     "result_report"
    ],
    "score": 2.54,
    "likes": 1,
-   "text": "Anything with logan paul is a scam some how some way. Triumph is better and packz. No playform fees and 100% buyback rate. Screw ripit lol"
+   "text": "I really love this app and really love the new update. However I still can't get websites to be blocked on Samsung browser.  No idea why it doesn't work"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "personal finance & admin",
+   "video": "I Wore Both for 2 Weeks - Noise REP vs Fitbit Air",
+   "url": "https://youtu.be/eAfufDq6Sas",
    "signals": [
     "result_report"
    ],
    "score": 2.54,
    "likes": 1,
-   "text": "Easy. Anything Logan Paul does is a scam"
+   "text": "Dear sir, Don,t purchase this product, sleep data and recovery data not generation after 4 days use, waste of money"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "languages & translation",
+   "video": "\ud83d\ude33\ud83d\ude48\ud83e\udee3 Do you get embarrassed easily? | Improve your listening with Real Easy English",
+   "url": "https://youtu.be/60DxmhYEyHI",
    "signals": [
     "result_report"
    ],
    "score": 2.54,
    "likes": 1,
-   "text": "SCAM SITE / OPEN FEE/ SELL FEE/ WITHDRAW FEE/ % ARE SHIT/ DON'T GAMBLE KIDS! IT WILL DESTROY YOUR LIFE! ESPECIALLY DON'T GAMBLE AND DON'T BELIEVE IF IT'S PROMOTED BY PEOPLE WHO SIT AT HOME AND LIVE THEIR LIFE HOW THEY WANT WHILE ALWAYS RECORDING! THEY USING YOU!"
+   "text": "I try always to avoid embarrassing situations but sometimes doesn't work for example recently I met a friend I wanted to shake his hand but he didn't realize me and was talking with another person  so Iwalked away land went back like someone moves everywhere  I was cringe and mortified but I didn't blush I used these new vocabulary"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "personal finance & admin",
+   "video": "I Tested EVERY Fitness Tracker (Don't Make This Mistake)",
+   "url": "https://youtu.be/rF2uk3JKSQs",
    "signals": [
     "result_report"
    ],
    "score": 2.54,
    "likes": 1,
-   "text": "People don\u2019t learn anything associated with Paul family is a scam"
+   "text": "I owned a whoop for 3 years, I eventually gave up on the lack of reliability and the inability to pick up short sleeps after a 5hour training ride. Whoops response was log the sleep which is total rubbish, waste of money."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "But aren\u2019t digital cards worthless? Sounds more like a scam than you get any penny from it"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "It\u2019s a sad scam.  Worse than gambling"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I Tried 3 Pok\u00e9mon Card Apps \u2014 Here\u2019s the One I\u2019d Actually Use",
-   "url": "https://youtu.be/B_hmmTFBDMQ",
-   "signals": [
-    "result_report"
-   ],
-   "score": 2.54,
-   "likes": 1,
-   "text": "My issue is I tried to get cards shipped from Crown, and for $20 in cards shipped, was well over $100 in shipping alone for 4 ungraded cards...that felt really fucking bad."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Don\u2019t Go to Your First Card Show Until You Watch This",
-   "url": "https://youtu.be/wNkA7pXo16A",
+   "cat": "education & study",
+   "video": "How to use one of the most underrated revision tools you already own \ud83d\udcda\ud83e\udde0\u270d\ud83c\udffc",
+   "url": "https://youtu.be/ImiKbRenTFo",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "what app is good and free to use for pricing information? i use ebay and its not very helpful."
+   "text": "Hi , does anyone know what the background music is pls"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Best Way to Start Sculpting in Blender?",
-   "url": "https://youtu.be/1p9HRCacGM8",
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "It's my first day on the app. Is there any way of manually putting my workout? Or should I add an habit that says exercise."
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Is there a way with the Android anki widget to open anki rather than habits first?"
+  },
+  {
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
    "signals": [
     "manual_pain"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Honestly I hate doing the all \"add a sphere add a sphere add a sphere\" thing.  The way I block out Is basically I add shares to make the head. Neck. Torso. Shoulders. Arms and legs.  Then add feet and hands.  Then sketch over it with a grease pencil to see what I want to make  Then i refine the base sculpting to make it similar to the sketch. Add stuff if needed  Then retopologise it. With multi r"
+   "text": "not sure if it exists already - but I would like the functionality to not use social media for the first hour of the day after i wake up  i think you can go into the Habits First app and manually start a timer  but I was wondering if its possible to start this timer automatically from when you first open your phone  OR if you could have a button on the lock screen to start this timer"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "personal finance & admin",
+   "video": "I spent 1,000 hours building the ultimate screen time app (no subscriptions)",
+   "url": "https://youtu.be/bSDwsZujZCk",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Does anyone know if there\u2019s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.."
+   "text": "Love the app but still feel like it\u2019s too easy to cheat by turning it off - is there a way you can prevent the turn off and only use screentime code for example to turn it off ? That way we can hand the screen time code to someone else and it\u2019s a hard lock and not easy to cheat ?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
-   "url": "https://youtu.be/VrorM6jxecs",
-   "signals": [
-    "ask_for_tool"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "Beautiful. Is there any way to get that magnetic cover off without leaving pry marks?"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
-   "url": "https://youtu.be/ezoixH2YtUQ",
+   "cat": "personal finance & admin",
+   "video": "I Found a Way to Use WHOOP Without Paying $300/Year! \ud83d\ude31",
+   "url": "https://youtu.be/Bmdiqqz2am0",
    "signals": [
     "manual_pain"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Ok. I love the idea of creating the 3d animation yourself and then feeding that to AI for the render. THESE are the kinds of tools that will eventually make AI an actual tool and not a gimmick.  Right now still AI is a gimmick, but once we can step inside and fix everything manually, AI will become an actual tool, that can create ACUAL art. And I am here for it."
+   "text": "Does it auto detect workouts and sleep or should I select it manually everytime?"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "The EASIEST Ways to Make Money With AI in 2027",
-   "url": "https://youtu.be/8XAN_LmliG0",
+   "cat": "personal finance & admin",
+   "video": "I Found a Way to Use WHOOP Without Paying $300/Year! \ud83d\ude31",
+   "url": "https://youtu.be/Bmdiqqz2am0",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Is there any way to fix your posture without using a vortalex posture corrector? Your posture has improved SO MUCH lately \ud83d\ude2d Just look at ur vids from 2-3 weeks ago.. huge difference"
+   "text": "Bro, what is this app called nobody"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "Here in Europe it\u2019s still a nightmare to buy 30th,  everytime some store gets a delivery of 3 boosters some scalpers grab it and list it on marketplaces for 100% markup."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "The Ultimate Beginner\u2019s Guide to Hermes Agent",
-   "url": "https://youtu.be/XNcKUSL1CTE",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "I've been thinking about getting a 3000 myself. Fully offline, zero hallucinations, no subscriptions, and an unlimited context window. Only downside is that I have to generate all the tokens manually. \ud83d\ude02"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Opening 30th until I get an RGB MEW or ELSE...",
-   "url": "https://youtu.be/FYZ3CAklkMc",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
     "ask_for_tool"
    ],
    "score": 2.5,
    "likes": 0,
-   "text": "Is there any way for you to share the list of every card your binder has"
+   "text": "Tell the name of the app plsssss"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "BEAUTIFUL PULL! \ud83e\udd2f FINALLY PULLED ONE! 2026 Topps Update Series Baseball Jumbo Hobby Box! #shorts",
-   "url": "https://youtu.be/Su0WaxbUrNU",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "wish_build"
+    "ask_for_tool"
    ],
-   "score": 2.0,
+   "score": 2.5,
    "likes": 0,
-   "text": "That is an insane card. The sad part is probably the worst car you could\u2019ve got out of all those. But still, what a fabulous pull I wish it would\u2019ve been a better player."
+   "text": "What app is 5his please tell me"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Building before & after a 3D printer: Bambu Lab P2S Combo. #bambulabpartner #makerworld",
-   "url": "https://youtu.be/NIud_Jr-vl0",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Don\u2019t not cross cut on a table saw like that without a sled. Not being an internet power tool nazi either. It\u2019s just not worth it."
+   "text": "What is the name of the app bro"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "How to AFFORDABLY Buy Pok\u00e9mon Cards in LATE 2026",
-   "url": "https://youtu.be/wUFOKRtnSl0",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "People need to calm down because of fomo for 30th Celebration. I am a collector since childhood and anniversary Sets Like generations or Celebration will BE printed to the ground and for longer than a year. The cards will for a Long Time stay cheap (Look at Celebration 25th). And maybe at the start the prices are high but will drop when they realize Nobody is buying the cards.   Also dont sell you"
+   "text": "Bro what is the name of the app"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "I mean tbh it\u2019s no more or less a scam than a scratch ticket at the end of the day it\u2019s both gambling and people should go on understanding that"
+   "text": "What is this app plz tell"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Like your video \u2764 but f rip it scam stuff"
+   "text": "Whats the name of this app"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Haha I\u2019d bet money before watching the vid it\u2019s either a scam or looks good on the surface but is actually a terrible deal when you break it down. Gunna watch the vid now to see if I\u2019m right or right \ud83d\ude02"
+   "text": "Can u pls Tell is Name of the app, i honestly rlly need it cuz i get a lil Bad grades"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "All scam triumph rips is best"
+   "text": "What's the name of this app , pls"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Wow\u2026 Logan Paul\u2019s rip site seems like a scam. So much fees."
+   "text": "What is the name of the app"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "We Tested Logan Paul's New Digital Pok\u00e9mon Mystery Packs...",
-   "url": "https://youtu.be/s67te-4YOtA",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
-    "result_report"
+    "ask_for_tool"
    ],
-   "score": 1.5,
+   "score": 2.5,
    "likes": 0,
-   "text": "Only a Sucker would have anything to do with a SCAM artist."
+   "text": "What is the name of this app"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards",
-   "url": "https://youtu.be/kJnlZ1p8Lds",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "bro dont resubmit at $80, $80 barely worth it $160(or more) DEFINITELY not worth it"
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "personal finance & admin",
+   "video": "LUNA BAND First Look: $149 and No Subscription",
+   "url": "https://youtu.be/XftJbuxOleY",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "wooohoooo more ai scam game demos on steam \u2026. basically 90% of steam is full of this ai trashgames nowadays \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\udd95"
+   "text": "Another scam like the Hume Band"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Trading Card Collecting Takes A DYSTOPIAN Turn",
-   "url": "https://youtu.be/RXTUQYkmKsI",
+   "cat": "personal finance & admin",
+   "video": "Budget Loan App 2026 || Budget Loan Real Or Fake || Budget Loan Review ",
+   "url": "https://youtu.be/dVHqE2JGoI4",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "How anyone believes that\u2019s these or Vegas slots aren\u2019t just taking their money is crazy. Anyone remember csgo by that T Martin guy 10 years ago? All a scam."
+   "text": "Mera id hi nahi ban raha he inlog ke sath mene hi scam kardiya he 2 bar 1200 1200 nikal ke alag alag app se loan leker Unown number block call per daldo Or whatapp only contact per kardo setting me app option he use on kardo mobile secure 1 week tak aese hi rehne do wo khud call sms karna ban karenge Or aap ne jiska number diya he reference me uska mobile me bhi aesa hi kardo scamer ke sath scam f"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Can You MAKE Money Opening Sports Cards in 2026?",
-   "url": "https://youtu.be/DQMKdKZtkhA",
+   "cat": "education & study",
+   "video": "Literally after three failed exams, I found this app\ud83e\udd79\ud83e\udd79#astraai #studentlife #examprep",
+   "url": "https://youtu.be/mtpY1DC6IM4",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Flagship is such a waste of money"
+   "text": "Its a scam bc it wants money nonstop"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
+   "cat": "personal finance & admin",
+   "video": "Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026",
+   "url": "https://youtu.be/WdZjoMi6W7Y",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "\"I cant scam children how dare the corporation!\" \ud83d\ude2d\ud83d\ude2d"
+   "text": "I\u2019m a beginner, but I haven\u2019t a clue what\u2019s happening! It\u2019s all meaningless. A total waste of time."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
+   "cat": "personal finance & admin",
+   "video": "\ud83d\udd25 Noise Rep Unboxing & Review \u2014 Is It Better Than Fitbit & Whoop? | No Subscription! || In Telugu ||",
+   "url": "https://youtu.be/5svKHdl0iZI",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "\u201cHow am i supposed to steal from children then scam their fathers!?\u201d"
+   "text": "Dear brother, Don't purchase noise rep this product, sleep data and recovery data not generation after 4 days use, waste of money"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "education & study",
+   "video": "The ONLY STUDY APP you need #studywithme #studymotivation",
+   "url": "https://youtu.be/Wsxc8swk38A",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Why is the punchhole still in tacked when he took it off the hanger, scam post, thats not the packed pulled off the rack"
+   "text": "Useless app I have purchased the premium version it has glitches no matter how much I lock \ud83d\udd10 it but still after one of three times distracting app can still open coz iam so addicted to youtube i waste my time so I invested in this app so I could be productive at first I was really happy that i can't open distracting app no matter what but after one day  after 2 attempts it opened \ud83d\ude2d waste of money."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "Even tho you can see thru the packaging it\u2019s not worth it there almost all ruined in shipping at least for me"
+   "text": "Since you asked, I think they are a waste of money if you have even the most basic sports watch and probably even if you don't. Good overview though!"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
+   "cat": "cars & motoring",
+   "video": "Track DIY Maintenance And Oil Changes With This App | How To Set Up & Features Explained",
+   "url": "https://youtu.be/5CnUjbSiV_Y",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "This product is Ass IMO\u2026 mega boxes were such a waste of money"
+   "text": "That's why buying a new car or truck is just not worth it you can't even work on a vehicle you bought. Lease is sounding like a lot better option like with my Toyota 3yr free old change."
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I love these mlp cards #mlp",
-   "url": "https://youtu.be/qx3S-DaTQWI",
+   "cat": "languages & translation",
+   "video": "\ud83e\uded6\ud83e\uddcb\ud83e\udd5bHow do you take your tea? | Improve your listening with Real Easy English",
+   "url": "https://youtu.be/KLf25wR7bNQ",
    "signals": [
     "link_ask"
    ],
-   "score": 0.51,
-   "likes": 1,
-   "text": "WHERE CAN I FIND THESE CARDS!!!"
+   "score": 0.63,
+   "likes": 2,
+   "text": "Where can i get worksheets? Could you send me? Bedankt"
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "personal finance & admin",
+   "video": "WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!",
+   "url": "https://youtu.be/uS6BrQrBiGo",
    "signals": [
     "link_ask"
    ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can I get into project zero to try out everyone\u2019s games"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Why Didn\u2019t I Print This 5 Years Ago?",
-   "url": "https://youtu.be/N0E5dsKmtQo",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Hey bro\u2026 Skadis stl file, where can i get it?"
+   "score": 0.63,
+   "likes": 2,
+   "text": "I like that Fitbit air band! Where can I get one from?"
   }
  ]
 }
