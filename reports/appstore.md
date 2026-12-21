@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-20
-Keyword groups today: health & fitness, pets | countries: gb, us
+# App Store review report — 2026-12-21
+Keyword groups today: study & work, hobbies & collecting | countries: gb, us
 Fetch errors: none
 
-## health & fitness
+## study & work
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=4) (us) | 2406314 | 4.71422 | Free | 0 | 0 |
-| [MyFitnessPal: Calorie Counter](https://apps.apple.com/gb/app/myfitnesspal-calorie-counter/id341232718?uo=4) (gb) | 478411 | 4.70407 | Free | 0 | 0 |
-| [Reminders](https://apps.apple.com/us/app/reminders/id1108187841?uo=4) (us) | 1095394 | 4.8272 | Free | 15 | 3 |
-| [BetterSleep: Relax and Sleep](https://apps.apple.com/us/app/bettersleep-relax-and-sleep/id314498713?uo=4) (us) | 390998 | 4.74113 | Free | 0 | 0 |
-| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 355218 | 4.78564 | Free | 0 | 0 |
-| [Workout for Women: Home & Gym](https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4) (us) | 532823 | 4.84579 | Free | 22 | 12 |
-| [Finch: Self-Care Pet](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748?uo=4) (us) | 786975 | 4.94716 | Free | 0 | 0 |
-| [Tasty: Recipes, Cooking Videos](https://apps.apple.com/us/app/tasty-recipes-cooking-videos/id1217456898?uo=4) (us) | 433063 | 4.90793 | Free | 0 | 0 |
+| [Microsoft OneNote](https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4) (us) | 1077460 | 4.70897 | Free | 29 | 12 |
+| [Microsoft OneNote](https://apps.apple.com/gb/app/microsoft-onenote/id410395246?uo=4) (gb) | 210626 | 4.56867 | Free | 34 | 9 |
+| [Goodnotes: AI Notes, Docs, PDF](https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602?uo=4) (us) | 476253 | 4.71778 | Free | 30 | 15 |
+| [Glassdoor | Jobs & Careers](https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942?uo=4) (us) | 796628 | 4.7662 | Free | 27 | 13 |
+| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 201458 | 4.6486 | Free | 31 | 7 |
+| [Notability: AI Notes & Study](https://apps.apple.com/us/app/notability-ai-notes-study/id360593530?uo=4) (us) | 469271 | 4.76354 | Free | 23 | 13 |
+| [Notes](https://apps.apple.com/us/app/notes/id1110145109?uo=4) (us) | 686739 | 4.83769 | Free | 22 | 7 |
+| [Structured: Daily Planner Todo](https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946?uo=4) (us) | 170269 | 4.79273 | Free | 0 | 0 |
 
-Repeated complaint phrases: used to love (3)
+Repeated complaint phrases: fix this issue (3); able to see (3)
 
-- Workout for Women: Home & Gym, 1 star: "Pay firewall - I downloaded this game thinking that I could just work out to lose some of the weight I have to be more active and whatnot but that app put up a paywall that wouldn’t let me get through to the actual app."
-- Workout for Women: Home & Gym, 2 star: "Used to love this app - I used to love this app when it was free. Now they want you to pay a subscription. I thought there was a free version but it’s not"
-- Reminders, 1 star: "App is not worth it - One of the worst apps I have used constantly freezes or time out"
-- Reminders, 1 star: "Crashes - Application crashes when trying to open “today” reminders. Reinstalling did not help."
-- Reminders, 1 star: "Ignores bug fixes - There’s a known bug where reminders get stuck on an old version, and won’t sync properly with iCloud. It’s a known, widely reported issue for years, yet apple does nothing about it."
-- Workout for Women: Home & Gym, 1 star: "Everything is money now - They used to have some free workouts and some paid and now they want you to pay for every single thing including updating your own settings"
+- Microsoft OneNote, 1 star: "Bad - It’s so slow, takes forever to sync and copy and is crashes a lot and takes forever to clean up"
+- Microsoft OneNote, 1 star: "Need help with an issue - I am new to Microsoft OneNote but for some reason for when I try to create a notebook, the same issue always pops up. It tells me ‘Cannot Create This Notebook. The location may not be available at this time, or  you might not have permission to save files to it. Also try us"
+- Glassdoor | Jobs & Careers, 1 star: "PHone Number - It’s amazing (in a negative way) the info they want to grab to have you log in. An email used to be fine.  I get enough spam’s on my number.  No way am I giving it to you."
+- Glassdoor | Jobs & Careers, 1 star: "Trash - Doesn't work"
+- Glassdoor | Jobs & Careers, 1 star: "Zero stars - I remember the better days of Glassdoor, when it wasn’t paired with Indeed, and you did not have to go through a lengthy log in process with your email and phone number to simply read honest reviews of potential employers. Not worth the hassle and intrusion of your privacy and personal "
+- Glassdoor | Jobs & Careers, 1 star: "Not worth it - Been using this site for almost a year and literally no job. No matter how skilled I am"
 
-## pets
+## hobbies & collecting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Care.com Caregiver: Find Jobs](https://apps.apple.com/us/app/care-com-caregiver-find-jobs/id1367528046?uo=4) (us) | 169477 | 4.62923 | Free | 21 | 7 |
-| [Woofz - Puppy and Dog Training](https://apps.apple.com/us/app/woofz-puppy-and-dog-training/id1532020050?uo=4) (us) | 59438 | 4.55572 | Free | 0 | 0 |
-| [Chewy - Pet Care & Pharmacy](https://apps.apple.com/us/app/chewy-pet-care-pharmacy/id1149449468?uo=4) (us) | 1331003 | 4.90977 | Free | 0 | 0 |
-| [Instawork: Work when you want](https://apps.apple.com/us/app/instawork-work-when-you-want/id1123819773?uo=4) (us) | 106135 | 4.7145 | Free | 0 | 0 |
-| [PetDesk](https://apps.apple.com/us/app/petdesk/id631377773?uo=4) (us) | 519245 | 4.85931 | Free | 16 | 4 |
-| [Rover – Pet Sitters](https://apps.apple.com/us/app/rover-pet-sitters/id547320928?uo=4) (us) | 531294 | 4.8859 | Free | 0 | 0 |
-| [Wag! - Dog Walkers & Sitters](https://apps.apple.com/us/app/wag-dog-walkers-sitters/id940734609?uo=4) (us) | 68678 | 4.76591 | Free | 0 | 0 |
-| [AllTrails: Hike, Run & Walk](https://apps.apple.com/gb/app/alltrails-hike-run-walk/id405075943?uo=4) (gb) | 65887 | 4.84445 | Free | 0 | 0 |
+| [Plantum - AI Plant Identifier](https://apps.apple.com/us/app/plantum-ai-plant-identifier/id1476047194?uo=4) (us) | 119805 | 4.58579 | Free | 19 | 10 |
+| [Phase 10: Casual Card Game](https://apps.apple.com/us/app/phase-10-casual-card-game/id1463509237?uo=4) (us) | 619199 | 4.82802 | Free | 42 | 6 |
+| [ReciMe: Recipes & Meal Planner](https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280?uo=4) (us) | 355797 | 4.78577 | Free | 22 | 9 |
+| [Fishbrain - Fishing App](https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=4) (us) | 78547 | 4.66471 | Free | 15 | 8 |
+| [MONOPOLY Solitaire: Card Games](https://apps.apple.com/us/app/monopoly-solitaire-card-games/id1536804215?uo=4) (us) | 75663 | 4.69959 | Free | 39 | 11 |
+| [Planta: Plant & Garden Care](https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781?uo=4) (us) | 115061 | 4.75356 | Free | 30 | 11 |
+| [Outsmarted - Companion App](https://apps.apple.com/gb/app/outsmarted-companion-app/id1541321303?uo=4) (gb) | 153877 | 4.81194 | Free | 1 | 1 |
+| [Collectr - TCG Collector App](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248?uo=4) (us) | 72681 | 4.88302 | Free | 19 | 7 |
 
-Repeated complaint phrases: none yet
+Repeated complaint phrases: trying to charge (3)
 
-- PetDesk, 1 star: "Email verification doesn't work - I’ve been trying to create an account, but the email verification process is completely broken. Every time I try to sign in, it asks me to verify my email. I receive the email, click the verification link, and it takes me to a website that doesn’t give me any option"
-- PetDesk, 1 star: "Bad - Cannot get into the app. I entered all my information, clicked on the link to validate my email, but it sends me right back to the page that says “check your email”. I tried two different times in two different browsers. Circular trap."
-- PetDesk, 1 star: "Useless - Phone apps should never log out, especially if they have needlessly complex password requirements like this one does"
-- PetDesk, 1 star: "Software is written for Phones - I use my iPad for most all of my internet work. This program is set-up for use on a phone in portrait mode. I use a keyboard  with my iPad so my screen is in Landscape mode all of the time. When I run across programs like this it requires me to read the screen on its"
-- Care.com Caregiver: Find Jobs, 1 star: "Doesn't work - Been on here for almost a year and haven't been able to find work at all"
-- Care.com Caregiver: Find Jobs, 1 star: "Dangerous and waste of time! - First of all, it sucks that you can’t do this online and can only use the app. It’s difficult to get a judge of character when their words are limited and writing will not dictate through personal personality as most people will do talk to text one paragraph.   Secondl"
+- Phase 10: Casual Card Game, 2 star: "Bring back the free coins !! - We love playing this game. But we can’t play as often as we would like to because the developers removed the daily free coins that we used too get every 6 hours. I realize the point is to make people buy coins. But we refuse to. Guess we will have to find a different g"
+- Phase 10: Casual Card Game, 1 star: "Rigged to a fault - I love the game. I really wish the app wasn’t so bad. It costs 5 “energy” to play one level of each game within each level which is already not fair. Unlike “lives” where you can keep playing until you lose, this one takes five “energy” per game. And at the second chapter, I’ve n"
+- Phase 10: Casual Card Game, 2 star: "Too Many Annoying Side Games - I really wanted to love this app, but there’s just wayyyyyy too many annoying side games that you’re forced to go through a tutorial for. I just want to open the app and play the actual game. I don’t care for the side games at all. Every time there’s a new game mode or"
+- Phase 10: Casual Card Game, 1 star: "Complete scam - The bots win on their first turn EVERY TIME.  Complete joke."
+- Phase 10: Casual Card Game, 3 star: "Needs better algorithms - So, initially I thought this was a great game, after playing it more regularly, this game is run by simple algorithms at random on losing streaks. I have determined that on many of my losing streaks the first card I discard ends up being the same number card that will be di"
+- Phase 10: Casual Card Game, 1 star: "Unplayable, unfortunately - Cannot stand all of the “events” and similar minigames pop ups. There’s no way to disable them. This used to be my favorite app but the popups for these side games makes it unplayable."
