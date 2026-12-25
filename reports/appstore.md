@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-24
-Keyword groups today: money & budgeting, small business & freelance | countries: gb, us
+# App Store review report — 2026-12-25
+Keyword groups today: property & home, family & parenting | countries: gb, us
 Fetch errors: none
 
-## money & budgeting
+## property & home
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Rocket Money - Bills & Budgets](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4) (us) | 418441 | 4.4694 | Free | 38 | 18 |
-| [Microsoft Excel](https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4) (us) | 1509259 | 4.74655 | Free | 25 | 9 |
-| [Microsoft Excel](https://apps.apple.com/gb/app/microsoft-excel/id586683407?uo=4) (gb) | 288615 | 4.65639 | Free | 39 | 15 |
-| [Expensify - Travel & Expense](https://apps.apple.com/us/app/expensify-travel-expense/id471713959?uo=4) (us) | 159194 | 4.63122 | Free | 47 | 11 |
-| [Plum: Smart Saving & Investing](https://apps.apple.com/gb/app/plum-smart-saving-investing/id1456139507?uo=4) (gb) | 71009 | 4.67459 | Free | 44 | 18 |
-| [EveryDollar: Budget Management](https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4) (us) | 84350 | 4.73155 | Free | 19 | 7 |
-| [MoneySavingExpert](https://apps.apple.com/gb/app/moneysavingexpert/id1590502794?uo=4) (gb) | 159615 | 4.85278 | Free | 17 | 2 |
-| [Monarch: Budget & Track Money](https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4) (us) | 124263 | 4.88991 | Free | 16 | 6 |
+| [Zillow Real Estate & Rentals](https://apps.apple.com/us/app/zillow-real-estate-rentals/id310738695?uo=4) (us) | 7245842 | 4.80004 | Free | 41 | 10 |
+| [Apartment List: Rental Finder](https://apps.apple.com/us/app/apartment-list-rental-finder/id659694038?uo=4) (us) | 513377 | 4.69083 | Free | 37 | 15 |
+| [Redfin: Buy, Sell & Rent Homes](https://apps.apple.com/us/app/redfin-buy-sell-rent-homes/id327962480?uo=4) (us) | 1665507 | 4.79785 | Free | 27 | 4 |
+| [Realtor.com Real Estate & Rent](https://apps.apple.com/us/app/realtor-com-real-estate-rent/id336698281?uo=4) (us) | 1098025 | 4.7896 | Free | 27 | 7 |
+| [Trulia Real Estate & Rentals](https://apps.apple.com/us/app/trulia-real-estate-rentals/id288487321?uo=4) (us) | 1416385 | 4.8163 | Free | 26 | 8 |
+| [Rent. Apartments and Homes](https://apps.apple.com/us/app/rent-apartments-and-homes/id388038507?uo=4) (us) | 224633 | 4.7384 | Free | 29 | 8 |
+| [Houzz - Home Design & Remodel](https://apps.apple.com/us/app/houzz-home-design-remodel/id399563465?uo=4) (us) | 325567 | 4.84299 | Free | 21 | 7 |
+| [Thumbtack: Home Service Pros](https://apps.apple.com/us/app/thumbtack-home-service-pros/id852703300?uo=4) (us) | 489290 | 4.89046 | Free | 12 | 1 |
 
-Repeated complaint phrases: interest earning pockets (3); used to love (3)
+Repeated complaint phrases: used to love (3); matching your search (3); filters to find (3); find more homes (3)
 
-- Monarch: Budget & Track Money, 1 star: "Ineffective & Frequent Changes Make Unusable - Numerous bugs and poor UI. Unfortunately the new app design and layout has changed my functionality so much that I am inclined to not renew and find another financial app. The latest update caused a massive layout change that truncated all my transactio"
-- Plum: Smart Saving & Investing, 1 star: "Was a good app - This used to be a great app but they have recently changed it- it’s now very confusing to set up pockets to save money and seems to have become more expensive to use. I’ve been using it for several years but I am now looking to move to a different savings app."
-- Plum: Smart Saving & Investing, 1 star: "Must pay for interest on savings - Had a savings pot closed with talk of great things coming to then find out the great things are requiring to pay for the top tier subscription to get interest on savings. Absolute joke. Emptied my accounts and using a far superior service now in trading 212"
-- Plum: Smart Saving & Investing, 1 star: "Leaving after nearly 6 years - I’ve been with Plum for nearly 6 years and I’ve regularly recommended it to others. This week they’re removing the ability to have separate interest-bearing pots and a technical issue during this switch nearly caused chaos with my existing funds and investments. Comms "
-- Plum: Smart Saving & Investing, 3 star: "Disappointed - I’ve always loved and believed in Plum. I even invested in the company when I first got the chance. However, I’ve been seeing a bit of a decline recently - it used to be possible to create pockets that earned interest, now that’s gone, unless you pay X amount of money for the most exp"
-- Microsoft Excel, 1 star: "Updates always suck! - Microsoft, I am giving you a one star because I am so tired of your updates sucking all the time. The latest is that every time I reopen a file, I need to set the zoom again because, for some reason, the zoom is set and it doesn't save when I adjust it."
+- Trulia Real Estate & Rentals, 1 star: "Missing the most important feature - For the life of me, I can’t understand why the search feature doesn’t allow you to narrow by geographic area. Every single day, the app is sending me recommended listings for the wrong part of the city and there is NO way to stop it from doing this. I’ve deleted "
+- Trulia Real Estate & Rentals, 1 star: "Used to be my favorite home-search app — please fix Map Search - I’ve used Trulia for years, and it’s astonishing that one change to the app has made me dislike using it this much.  I search primarily using the map with very specific filters already set. Previously, if I moved the map into an area w"
+- Apartment List: Rental Finder, 1 star: "Most places are scams :( - I have reached out to four or five different places and every single one was a scam someone not living in Minnesota. They were on vacation and I have pulled up to homes with for sale. Signs out front."
+- Apartment List: Rental Finder, 1 star: "Scam City - Every listing I found on here was a scam, and the apartment I signed on through here was a scam and they stole my money. Don’t use this app."
+- Apartment List: Rental Finder, 1 star: "Fake listings - These apartments are fake the people behind it are scammers. One person in particular told me that i of to pay a deposit before viewing the apartment, what if i don’t like the apartment how do i get my money back, no viewing no payment it’s that’s simple."
+- Apartment List: Rental Finder, 1 star: "Emails and alerts and preferences - I have changed my preferences numerous times and I still receive emails from the wrong location that I’m looking for. I also get emails that says I have matches when I go onto the app. I cannot find any matches not to user-friendly."
 
-## small business & freelance
+## family & parenting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Fetch: Earn Rewards Every Day](https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649?uo=4) (us) | 7967265 | 4.85051 | Free | 13 | 5 |
-| [Ibotta: Save & Earn Cash Back](https://apps.apple.com/us/app/ibotta-save-earn-cash-back/id559887125?uo=4) (us) | 1988241 | 4.79925 | Free | 27 | 8 |
-| [QuickBooks Workforce](https://apps.apple.com/us/app/quickbooks-workforce/id864076487?uo=4) (us) | 201639 | 4.64877 | Free | 31 | 7 |
-| [Receipt Hog: Shopping Rewards](https://apps.apple.com/us/app/receipt-hog-shopping-rewards/id525373618?uo=4) (us) | 281820 | 4.75059 | Free | 19 | 7 |
-| [Scanner App: Genius Scan](https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876?uo=4) (us) | 1387532 | 4.89879 | Free | 5 | 1 |
-| [TopCashback: Cashback Deals](https://apps.apple.com/gb/app/topcashback-cashback-deals/id408175694?uo=4) (gb) | 158661 | 4.79453 | Free | 27 | 7 |
-| [Adobe Scan: PDF & OCR Scanner](https://apps.apple.com/gb/app/adobe-scan-pdf-ocr-scanner/id1199564834?uo=4) (gb) | 198260 | 4.83068 | Free | 7 | 3 |
-| [Pogo: Earn Cash & Rewards](https://apps.apple.com/us/app/pogo-earn-cash-rewards/id1509325230?uo=4) (us) | 149090 | 4.84717 | Free | 32 | 13 |
+| [Flo Cycle & Period Tracker](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065?uo=4) (us) | 2056225 | 4.73834 | Free | 31 | 10 |
+| [Cozi Family Organizer](https://apps.apple.com/us/app/cozi-family-organizer/id407108860?uo=4) (us) | 406171 | 4.80699 | Free | 8 | 4 |
+| [Baby Tracker - Newborn Log](https://apps.apple.com/us/app/baby-tracker-newborn-log/id779656557?uo=4) (us) | 230856 | 4.79964 | Free | 7 | 0 |
+| [Pregnancy Tracker App - WTE](https://apps.apple.com/us/app/pregnancy-tracker-app-wte/id289560144?uo=4) (us) | 382348 | 4.87076 | Free | 2 | 1 |
+| [BabyCenter Pregnancy Tracker](https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579?uo=4) (us) | 300175 | 4.89215 | Free | 3 | 3 |
+| [Babylist Baby Registry](https://apps.apple.com/us/app/babylist-baby-registry/id718582092?uo=4) (us) | 146497 | 4.92364 | Free | 18 | 4 |
+| [Pregnancy + | Tracker App](https://apps.apple.com/gb/app/pregnancy-tracker-app/id505864483?uo=4) (gb) | 40328 | 4.81715 | Free | 11 | 2 |
+| [TimeTree: Shared Calendar](https://apps.apple.com/gb/app/timetree-shared-calendar/id952578473?uo=4) (gb) | 45826 | 4.82927 | Free | 9 | 3 |
 
-Repeated complaint phrases: again and again (3)
+Repeated complaint phrases: none yet
 
-- Pogo: Earn Cash & Rewards, 1 star: "SCAM!!! - This app is an absolute scam, the ad said you can earn by watching YouTube and listening to music like normal but you can’t. It is selling your data to potentially dangerous people. Dont download this fraud app"
-- Pogo: Earn Cash & Rewards, 1 star: "Not worth it, won’t get your points - Did surveys, spent a lot of time doing video interviews to get 5,000 plus points, did everything that was required, and didn’t get points. Contacted help desk and they said there was an error and wouldn’t issue the points. Not worth keeping the app."
-- Pogo: Earn Cash & Rewards, 1 star: "Privacy concerns - This used to be a good app i had multiple people join after showing them how it work recently they’ve decided to require way to much private information they will be acquired through a third party that will retain this info for who knows how long that’s truly concerning when your "
-- Pogo: Earn Cash & Rewards, 1 star: "The surveys are gone - I’ve had this app for a few years now and it was easy to se and cash out. Three days ago there was a bug fix and since then there are no surveys. I thought it was just my account however it’s not. I have Senior friends like me that had the same thing happen."
-- Pogo: Earn Cash & Rewards, 1 star: "Sketchy App, that wants ur ID card and scans ur face. - Major Red Flags - Unable to Redeem My Money This app raised red flags for me almost immediately. To redeem rewards or receive any payout, Pogo requires users to complete several intrusive verification steps. They want you to scan your face, sca"
-- Fetch: Earn Rewards Every Day, 1 star: "This app is a scam - do not download I was permanently banned for no reason with over $150 in points - At first, I loved this app and would use it constantly to scan reciepts, play games, etc. I was even able to redeem a $50 gift card after a while of saving up. I have been using this app for over a"
+- Flo Cycle & Period Tracker, 1 star: "Used to be a great app - Flow was a great app until they started charging and now I’m waiting for them to charge me to get my period. All the free capabilities that I used to enjoy now requires a subscription. Only reason I still use flo is because of my fear of change."
+- Flo Cycle & Period Tracker, 1 star: "Apparently queer women don’t get periods with the added bonus of dozens of daily notifications. - I downloaded this app because it was the top rated period tracker in the App Store. I was pretty surprised the onboarding experience just kept trying to sell me on the app I already downloaded. Little d"
+- Flo Cycle & Period Tracker, 1 star: "👎🏾 - Did not sign up for subscriptions"
+- Flo Cycle & Period Tracker, 1 star: "Cannot be used to analyze anything; just harvests your data - In my opinion this app exploits women, collects thorough data about you cycle, your symptoms, your sex life, SCANS your skin, and in return offers you nothing. There is something predatory about making money off of period and sex educatio"
+- Flo Cycle & Period Tracker, 1 star: "Trash App - It shouldn’t take four separate screens to decline premium. I paid for a year a premium before, it was NOT WORTH IT. Deleted my account, for the better anyways since they have multiple privacy breaches."
+- Flo Cycle & Period Tracker, 1 star: "I am exhausted - I have used this app since middle school (i am now 19) and it is entirely synched up. that is the only reason I haven’t deleted it. I am literally bombarded by constant ads where i have to click multiple things before i can even x out of the micro transactions just to see if my peri"
