@@ -1,522 +1,346 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "rows": [
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 17.45,
+   "likes": 395,
+   "text": "For anyone wondering what's the app name it's Astra Ai"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Learn English with TANGLED \u2014 Rapunzel's Birthday Wish",
+   "url": "https://youtu.be/oZXiFpqxTuw",
+   "signals": [
+    "wish_build"
+   ],
+   "score": 12.48,
+   "likes": 188,
+   "text": "I started learning english 3 years ago from zero and now I've got to the point where I confidently communicate with natives while expressing myself in a way I'd like. I stopped practicing english  almost a year ago. I just came here as this is the greatest and most helpful channel that I had back when I was still learning. I just wanted to stop by to inform how grateful I am for all the lessons I "
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 8.71,
+   "likes": 11,
+   "text": "What is the name of this app?"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
    "signals": [
     "would_pay"
    ],
    "score": 8.38,
    "likes": 5,
-   "text": "First game is so good. I will happily buy that game."
+   "text": "I was stationed in Spain when I was in the military. I really like motorcycles so I would buy motorcycles magazines and read them with the help of my Spanish / English dictionary. Once, after I had been doing this for a while and was getting a handle on it, I was having a real tough time reading. The words were spelled funny and the verbs weren't conjugating properly. I finally figured out that I "
   },
   {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
    "signals": [
-    "would_pay"
+    "result_report"
    ],
-   "score": 6.3,
+   "score": 7.67,
+   "likes": 60,
+   "text": "In School I couldn't really follow my French and English teacher. What I did was reading as a refresher \"The Eagle has landed\" in German, a book I had read several times before. Then I bought the same book in English and French and read them both consecutively and several times. Within a year my grades in both languages had gone up. Although it didn't work for Latin. That was in the early 80's and"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 7.36,
+   "likes": 6,
+   "text": "Tell me name of this app please didi"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 5.97,
+   "likes": 3,
+   "text": "What is the name of this app  I really need  Not only me everyone needs it"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 5.97,
+   "likes": 3,
+   "text": "Name of the app / website"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
+   "signals": [
+    "result_report"
+   ],
+   "score": 5.84,
+   "likes": 17,
+   "text": "German experiment doesn't work as well if you're a native speaker \ud83d\ude14"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "What's the name of this app"
+  },
+  {
+   "cat": "education & study",
+   "video": "This app literally forced me to be productive. \ud83d\udc80 #focus #motivation #regain-app",
+   "url": "https://youtu.be/Fk_LtK6NlSQ",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "Okay, but shouldn't you mention the name of the app you made this video on?"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Everyone is Bad at Languages Until They Learn THIS",
+   "url": "https://youtu.be/doBxlUxVZxY",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "Also watch things with subtitels. It's how I learned english, before i got it as a subject at school. One day the subtitels didn't work at the tv station and I realized i didn't need them anymore. Later I even disagreed with the subtitels...and I would be very critical about poor literal translations missing the joke or true cultural meaning entirely. At school my teacher stopped asking me why I k"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "\ud83d\ude33\ud83d\ude48\ud83e\udee3 Do you get embarrassed easily? | Improve your listening with Real Easy English",
+   "url": "https://youtu.be/60DxmhYEyHI",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "I try always to avoid embarrassing situations but sometimes doesn't work for example recently I met a friend I wanted to shake his hand but he didn't realize me and was talking with another person  so Iwalked away land went back like someone moves everywhere  I was cringe and mortified but I didn't blush I used these new vocabulary"
+  },
+  {
+   "cat": "education & study",
+   "video": "How to use one of the most underrated revision tools you already own \ud83d\udcda\ud83e\udde0\u270d\ud83c\udffc",
+   "url": "https://youtu.be/ImiKbRenTFo",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Hi , does anyone know what the background music is pls"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "The name of this app is  Astra AI"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Can u pls Tell is Name of the app, i honestly rlly need it cuz i get a lil Bad grades"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Tell the name of the app plsssss"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Plz tell name of this app or website"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the name of the app bro"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What app is 5his please tell me"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Bro what is the name of the app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is this app plz tell"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What's the name of this app , pls"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the name of this app \u2764 please"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Whats the name of this app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Literally after three failed exams, I found this app\ud83e\udd79\ud83e\udd79#astraai #studentlife #examprep",
+   "url": "https://youtu.be/mtpY1DC6IM4",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Its a scam bc it wants money nonstop"
+  },
+  {
+   "cat": "education & study",
+   "video": "The ONLY STUDY APP you need #studywithme #studymotivation",
+   "url": "https://youtu.be/Wsxc8swk38A",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Useless app I have purchased the premium version it has glitches no matter how much I lock \ud83d\udd10 it but still after one of three times distracting app can still open coz iam so addicted to youtube i waste my time so I invested in this app so I could be productive at first I was really happy that i can't open distracting app no matter what but after one day  after 2 attempts it opened \ud83d\ude2d waste of money."
+  },
+  {
+   "cat": "languages & translation",
+   "video": "Learn English with Home Alone \u2014 Kevin Defends His House",
+   "url": "https://youtu.be/YMjRwF8FPSg",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.99,
+   "likes": 9,
+   "text": "There was a course with Friends series that covers season 1-3 or something. The link is broken, where can i find that full course?"
+  },
+  {
+   "cat": "languages & translation",
+   "video": "\ud83e\uded6\ud83e\uddcb\ud83e\udd5bHow do you take your tea? | Improve your listening with Real Easy English",
+   "url": "https://youtu.be/KLf25wR7bNQ",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.63,
    "likes": 2,
-   "text": "I would pay zero dollars for that fishing game."
+   "text": "Where can i get worksheets? Could you send me? Bedankt"
   },
   {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 6.3,
-   "likes": 2,
-   "text": "As an Indiana fan I would buy in an instant"
-  },
-  {
-   "cat": "senior & elderly care",
-   "video": "Clearing Out a Garage Full of Memories & Tools and dealing with dementia",
-   "url": "https://youtu.be/e6zWE9uIku4",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "Omg dude!  I\u2019m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I\u2019ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I\u2019ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It\u2019s so hard cause even I dont 100% want to get rid of thi"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Why I stopped 3D printing and started injection moulding products",
-   "url": "https://youtu.be/J00qybe5lpM",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get \"rapid prototypes\" that anyone today could make for way under $1000.    The issue with injection mo"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)",
-   "url": "https://youtu.be/meBi616y1mg",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "Just a year ago I was doing similar stuff manually in blender with Gaussian splats. I\u2019m very impressed with your work and am glad we can have agents help/automate the process. Hope the hardware gets more affordable, or maybe we get another leap forward in vision models like the jump from photogrammetry to splats"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Can I Afford the Most Expensive English Jolteon Card? \u2014 Every Jolteon Ever Printed | Ep 18 \"Agility\"",
-   "url": "https://youtu.be/WOowuBXi7WQ",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 4.23,
-   "likes": 1,
-   "text": "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "How We're Saving Tons Of Silicone For Our Small Molds",
-   "url": "https://youtu.be/GJqCg3Anc_I",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.91,
-   "likes": 4,
-   "text": "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned \ud83d\udc4d"
-  },
-  {
-   "cat": "senior & elderly care",
-   "video": "Sister - SNL",
-   "url": "https://youtu.be/-X9dxL17t1k",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.91,
-   "likes": 4,
-   "text": "I really related to this. My mom had dementia for about 5 years and passed a few years ago.  I'm single, worked full time, and had a house. I arranged Mom's meds, Dr visits, finances, and in home care, and was the point of contact for emergencies and everything.  I visited mom several times a week. One sister who was married, lived closer to mom, had $, and didn't work, told me I should quit my jo"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Why I stopped 3D printing and started injection moulding products",
-   "url": "https://youtu.be/J00qybe5lpM",
-   "signals": [
-    "result_report"
-   ],
-   "score": 3.15,
-   "likes": 2,
-   "text": "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
-   "url": "https://youtu.be/VrorM6jxecs",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 3.0,
-   "likes": 0,
-   "text": "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?",
-   "url": "https://youtu.be/G-YB9PJCx1w",
-   "signals": [
-    "would_pay"
-   ],
-   "score": 3.0,
-   "likes": 0,
-   "text": "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
-   "url": "https://youtu.be/9OCjtX42iVs",
-   "signals": [
-    "ask_for_tool"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "The problem is that when I upload the previously generated image to GPT-2 to generate the text, it completely changes the facial features that were originally created. Is there any way to prevent this from happening?"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "Here in Europe it\u2019s still a nightmare to buy 30th,  everytime some store gets a delivery of 3 boosters some scalpers grab it and list it on marketplaces for 100% markup."
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
-   "signals": [
-    "ask_for_tool"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "Does anyone know if there\u2019s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Opening 30th until I get an RGB MEW or I HAVE TO BUY ONE",
-   "url": "https://youtu.be/FYZ3CAklkMc",
-   "signals": [
-    "ask_for_tool"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "Is there any way for you to share the list of every card your binder has"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)",
-   "url": "https://youtu.be/meBi616y1mg",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "This is absolutely nuts. I just fed it a .PLY mesh of a broken part and a half-assed drawing that someone else made showing what was missing, then connected it to GPT and about 10 minutes later I had a print-ready model of the broken part. Absolutely incredible. Completely insane. This would have been a few hours worth of work if I'd had to do it by hand."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)",
-   "url": "https://youtu.be/meBi616y1mg",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "I used to work extensively with scanners and CAD and using GOM and a load of other tools because they only ever seem to do one thing well. This tool would have literally changed my life if it had been available back then... it's perfect. Every thing I struggled with doing it manually as best I could, you've thought of and made a fix for. Genuinely incredible work, industry disrupting"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Don\u2019t Go to Your First Card Show Until You Watch This",
-   "url": "https://youtu.be/wNkA7pXo16A",
-   "signals": [
-    "ask_for_tool"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "what app is good and free to use for pricing information? i use ebay and its not very helpful."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "The Ultimate Beginner\u2019s Guide to Hermes Agent",
-   "url": "https://youtu.be/XNcKUSL1CTE",
-   "signals": [
-    "manual_pain"
-   ],
-   "score": 2.5,
-   "likes": 0,
-   "text": "I've been thinking about getting a 3000 myself. Fully offline, zero hallucinations, no subscriptions, and an unlimited context window. Only downside is that I have to generate all the tokens manually. \ud83d\ude02"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "BEAUTIFUL PULL! \ud83e\udd2f FINALLY PULLED ONE! 2026 Topps Update Series Baseball Jumbo Hobby Box! #shorts",
-   "url": "https://youtu.be/Su0WaxbUrNU",
-   "signals": [
-    "wish_build"
-   ],
-   "score": 2.0,
-   "likes": 0,
-   "text": "That is an insane card. The sad part is probably the worst car you could\u2019ve got out of all those. But still, what a fabulous pull I wish it would\u2019ve been a better player."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards",
-   "url": "https://youtu.be/kJnlZ1p8Lds",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "bro dont resubmit at $80, $80 barely worth it $160(or more) DEFINITELY not worth it"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "\u201cHow am i supposed to steal from children then scam their fathers!?\u201d"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Pokemon Scalpers Are Pissed.",
-   "url": "https://youtu.be/c4qDqHsqTXc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "\"I cant scam children how dare the corporation!\" \ud83d\ude2d\ud83d\ude2d"
-  },
-  {
-   "cat": "senior & elderly care",
-   "video": "Sister",
-   "url": "https://youtu.be/ODF1I9kQoRc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "This reminds me of the afternoon I spent tracking down the under $10 a month insurance policies that my dad had. One was from 1949 and was a college insurance policy for death and dismemberment. It took an afternoon of phone calls to track down what company was holding the policy."
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "wooohoooo more ai scam game demos on steam \u2026. basically 90% of steam is full of this ai trashgames nowadays \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\udd95"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Why is the punchhole still in tacked when he took it off the hanger, scam post, thats not the packed pulled off the rack"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I Can\u2019t Believe I Pulled THIS From a 2026 Topps Flagship Football Value Pack!",
-   "url": "https://youtu.be/mMLruVS-bjg",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Even tho you can see thru the packaging it\u2019s not worth it there almost all ruined in shipping at least for me"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Building before & after a 3D printer: Bambu Lab P2S Combo. #bambulabpartner #makerworld",
-   "url": "https://youtu.be/NIud_Jr-vl0",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Don\u2019t not cross cut on a table saw like that without a sled. Not being an internet power tool nazi either. It\u2019s just not worth it."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Can You MAKE Money Opening Sports Cards in 2026?",
-   "url": "https://youtu.be/DQMKdKZtkhA",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Flagship is such a waste of money"
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "Alignment Is a Tool, Not a Trap",
-   "url": "https://youtu.be/IGdB2xunPNg",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Alignment is based on your personal morality and since human have an incredibly wide view of morality it is no wonder that for 50+ years we have been fighting about alignment. It is an attempt to take the human experience and boil it down to two letters that define your existence. People are very complex, so it doesn't work. Too many people think you act a certain way because your alignment is \"x\""
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "The Ultimate Beginner\u2019s Guide to Hermes Agent",
-   "url": "https://youtu.be/XNcKUSL1CTE",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "i was really looking forward to building this with your instructions, but i got stuck at the vps stage.  Your correction instructions didn't work.  It seems as though the site changed it's links.  I couldn't locate the get vps link so I had to canscel the service"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "LAST PACK MAGIC IS REAL!",
-   "url": "https://youtu.be/AZHCdNN-Lnc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "Im so mad he wasnt excited until he saw the price it sells for \ud83d\ude02 i literally know that ripping packs is an absolute waste of money but i enjoy it wayyyy more than grind shopping a card shop or show for singles \ud83d\ude05"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "LAST PACK MAGIC IS REAL!",
-   "url": "https://youtu.be/AZHCdNN-Lnc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "I got kinda cooked on my 1st ever Hobby box this past weekend. I did pull the SSP AJ Dybantsa Rookie card tho. It\u2019s about $200, from what I can tell, so I at least got some of it back. That, along with my guaranteed relic, which was Wemby, I made about $300 back, even tho I\u2019m not selling them."
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "LAST PACK MAGIC IS REAL!",
-   "url": "https://youtu.be/AZHCdNN-Lnc",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "This makes me wanna quit at life. Having zero fun at everything until the big dopamine dump. If cocaine doesn't work anymore just stop"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "Designing a POK\u00c9MON from my BULK CARDS!! \ud83d\udc40\ud83c\udfa8 #artchallenge",
-   "url": "https://youtu.be/GDX0f4j8KIs",
-   "signals": [
-    "result_report"
-   ],
-   "score": 1.5,
-   "likes": 0,
-   "text": "A type can be based on Hey scam.Yeah, it's going to have yeah, sharp teeth.If anything it's going to"
-  },
-  {
-   "cat": "health & fitness",
-   "video": "\u0c05\u0c2e\u0c4d\u0c2e Tablet \u0c35\u0c47\u0c38\u0c41\u0c15\u0c41\u0c02\u0c26\u0c4b \u0c32\u0c47\u0c26\u0c4b \u0c07\u0c32\u0c3e \u0c24\u0c46\u0c32\u0c41\u0c38\u0c41\u0c15\u0c4b\u0c02\u0c21\u0c3f #IsmartShiva #TabletTime #MedicineReminder",
-   "url": "https://youtu.be/M9yfslHFCzM",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.51,
-   "likes": 1,
-   "text": "Where can I get app link ?"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I love these mlp cards #mlp",
-   "url": "https://youtu.be/qx3S-DaTQWI",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.51,
-   "likes": 1,
-   "text": "WHERE CAN I FIND THESE CARDS!!!"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "languages & translation",
+   "video": "Learn English with TANGLED \u2014 Rapunzel's Birthday Wish",
+   "url": "https://youtu.be/oZXiFpqxTuw",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I buy one of those? Asking for a friend"
+   "text": "Where can I find a speaking club?"
   },
   {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I buy this my friend wants to know he said he's planning on getting a dog"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can I get one? (Asking for a friend)"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can i buy it i need it... for a school project...\ud83d\ude0f"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Um where can I get this my do needs it"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Yea where can i get these its kinda more usefull than washing dogs"
-  },
-  {
-   "cat": "health & fitness",
-   "video": "\u0c05\u0c2e\u0c4d\u0c2e Tablet \u0c35\u0c47\u0c38\u0c41\u0c15\u0c41\u0c02\u0c26\u0c4b \u0c32\u0c47\u0c26\u0c4b \u0c07\u0c32\u0c3e \u0c24\u0c46\u0c32\u0c41\u0c38\u0c41\u0c15\u0c4b\u0c02\u0c21\u0c3f #IsmartShiva #TabletTime #MedicineReminder",
-   "url": "https://youtu.be/M9yfslHFCzM",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Can you share the link of table time"
-  },
-  {
-   "cat": "gaming & tabletop",
-   "video": "This Game Was Built Only With AI in 11 Weeks",
-   "url": "https://youtu.be/6a5VLKPlJRo",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can I get into project zero to try out everyone\u2019s games"
-  },
-  {
-   "cat": "hobbies & collecting",
-   "video": "I love these mlp cards #mlp",
-   "url": "https://youtu.be/qx3S-DaTQWI",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "so whats it called and where can i buy??? my money will have no mercy"
+   "text": "I want this one only!!! Where can I get this?"
   }
  ]
 }
