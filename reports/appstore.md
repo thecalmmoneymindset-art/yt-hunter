@@ -1,49 +1,49 @@
-# App Store review report — 2026-12-29
-Keyword groups today: cars & transport, events & community | countries: gb, us
+# App Store review report — 2026-12-30
+Keyword groups today: money & budgeting, small business & freelance | countries: gb, us
 Fetch errors: none
 
-## cars & transport
+## money & budgeting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Zutobi: Permit & Driving Prep](https://apps.apple.com/us/app/zutobi-permit-driving-prep/id1394069110?uo=4) (us) | 239940 | 4.72654 | Free | 39 | 18 |
-| [ParkNYC Powered by Flowbird](https://apps.apple.com/us/app/parknyc-powered-by-flowbird/id1135073877?uo=4) (us) | 268393 | 4.76482 | Free | 25 | 2 |
-| [Driving Theory Test 4 in 1 Kit](https://apps.apple.com/gb/app/driving-theory-test-4-in-1-kit/id829581836?uo=4) (gb) | 407123 | 4.81968 | £5.99 | 1 | 0 |
-| [YourParkingSpace - Parking App](https://apps.apple.com/gb/app/yourparkingspace-parking-app/id1107618222?uo=4) (gb) | 63466 | 4.66503 | Free | 42 | 10 |
-| [Driving Theory Test Kit | RAC](https://apps.apple.com/gb/app/driving-theory-test-kit-rac/id1442848883?uo=4) (gb) | 101990 | 4.72773 | Free | 7 | 4 |
-| [ParkWhiz - #1 Parking App](https://apps.apple.com/us/app/parkwhiz-1-parking-app/id595743376?uo=4) (us) | 187762 | 4.80631 | Free | 48 | 10 |
-| [CARFAX Car Care](https://apps.apple.com/us/app/carfax-car-care/id552472249?uo=4) (us) | 130133 | 4.84116 | Free | 20 | 3 |
-| [Driving Theory Test Kit 4 in 1](https://apps.apple.com/gb/app/driving-theory-test-kit-4-in-1/id1078352542?uo=4) (gb) | 41668 | 4.8004 | Free | 1 | 0 |
+| [Rocket Money - Bills & Budgets](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4) (us) | 420398 | 4.46874 | Free | 37 | 14 |
+| [Microsoft Excel](https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4) (us) | 1511418 | 4.7465 | Free | 27 | 9 |
+| [Microsoft Excel](https://apps.apple.com/gb/app/microsoft-excel/id586683407?uo=4) (gb) | 288919 | 4.65641 | Free | 0 | 0 |
+| [Expensify - Travel & Expense](https://apps.apple.com/us/app/expensify-travel-expense/id471713959?uo=4) (us) | 159247 | 4.63138 | Free | 47 | 11 |
+| [Plum: Smart Saving & Investing](https://apps.apple.com/gb/app/plum-smart-saving-investing/id1456139507?uo=4) (gb) | 71016 | 4.67438 | Free | 44 | 17 |
+| [EveryDollar: Budget Management](https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4) (us) | 84389 | 4.73146 | Free | 16 | 4 |
+| [MoneySavingExpert](https://apps.apple.com/gb/app/moneysavingexpert/id1590502794?uo=4) (gb) | 160103 | 4.85248 | Free | 18 | 3 |
+| [Monarch: Budget & Track Money](https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4) (us) | 124957 | 4.88988 | Free | 15 | 7 |
 
-Repeated complaint phrases: cancel the subscription (3); cancel my subscription (3); let you cancel (3); flash and quit (3)
+Repeated complaint phrases: interest earning pockets (3); used to love (3)
 
-- Zutobi: Permit & Driving Prep, 1 star: "Won’t cancel subscription - The course was fine but beware you’re on an automatic pay and they will keep billing you no matter what you do. I had to go to the bank and cancel my credit card. Scam alert!"
-- ParkWhiz - #1 Parking App, 1 star: "Reservation not honored. - I had a reservation for this morning at the iPark garage on 15 E 83rd St NYC. When I arrived, the attendant refused to even look at my confirmed & prepaid reservation. He said the garage was full and ParkWhiz has no knowledge of the parking availability when it booked my r"
-- ParkWhiz - #1 Parking App, 1 star: "Do not use in Chicago! - This app ended up being useless in Chicago. We were unable to locate an actual lot that matched the address, descriptions and pictures of the first place we booked. The picture shows street parking that is all reserved parking; the description made no sense regarding locatio"
-- ParkNYC Powered by Flowbird, 1 star: "Scammers - They try to take a $25 minimum balance."
-- ParkNYC Powered by Flowbird, 1 star: "Rip off - Used to be able to renew the timer before it runs out. So not only can you not put in less than 30 dollars, you also can’t proactively add more time. Seems like they want us to be fined."
-- Zutobi: Permit & Driving Prep, 2 star: "Broken video - This seems like a great app if only the video actually worked like intended, but it doesn’t. The videos won’t load and they freeze constantly. I think this is a great app for learning but they just need to fix how buggy some features are."
+- Plum: Smart Saving & Investing, 1 star: "Was a good app - This used to be a great app but they have recently changed it- it’s now very confusing to set up pockets to save money and seems to have become more expensive to use. I’ve been using it for several years but I am now looking to move to a different savings app."
+- Plum: Smart Saving & Investing, 1 star: "Must pay for interest on savings - Had a savings pot closed with talk of great things coming to then find out the great things are requiring to pay for the top tier subscription to get interest on savings. Absolute joke. Emptied my accounts and using a far superior service now in trading 212"
+- Plum: Smart Saving & Investing, 1 star: "Leaving after nearly 6 years - I’ve been with Plum for nearly 6 years and I’ve regularly recommended it to others. This week they’re removing the ability to have separate interest-bearing pots and a technical issue during this switch nearly caused chaos with my existing funds and investments. Comms "
+- Microsoft Excel, 1 star: "Difficult to get MS Office products to work reliably across my several Apple devices. - Despite paying for MS Office 360 subscription I cannot get the software to reliably load and function across my several Apple devices."
+- Microsoft Excel, 1 star: "Updates always suck! - Microsoft, I am giving you a one star because I am so tired of your updates sucking all the time. The latest is that every time I reopen a file, I need to set the zoom again because, for some reason, the zoom is set and it doesn't save when I adjust it."
+- Microsoft Excel, 1 star: "Freezing - All of a sudden when I open excel the screen freezes Any helping unfreezing without removing app"
 
-## events & community
+## small business & freelance
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Sam's Club Shopping & Delivery](https://apps.apple.com/us/app/sams-club-shopping-delivery/id382497397?uo=4) (us) | 5763138 | 4.89055 | Free | 23 | 3 |
-| [BJs Wholesale Club](https://apps.apple.com/us/app/bjs-wholesale-club/id1287596508?uo=4) (us) | 1153553 | 4.84239 | Free | 16 | 1 |
-| [Eventbrite](https://apps.apple.com/us/app/eventbrite/id487922291?uo=4) (us) | 1864910 | 4.89597 | Free | 21 | 6 |
-| [Eventbrite](https://apps.apple.com/gb/app/eventbrite/id487922291?uo=4) (gb) | 361242 | 4.82268 | Free | 26 | 6 |
-| [Co-op Membership: Shop & Save](https://apps.apple.com/gb/app/co-op-membership-shop-save/id1473611046?uo=4) (gb) | 123821 | 4.77104 | Free | 15 | 3 |
-| [The Knot: Wedding Planner App](https://apps.apple.com/us/app/the-knot-wedding-planner-app/id457941553?uo=4) (us) | 225843 | 4.8539 | Free | 28 | 2 |
-| [AAA Auto Club](https://apps.apple.com/us/app/aaa-auto-club/id1094393125?uo=4) (us) | 97648 | 4.8293 | Free | 0 | 0 |
-| [Zola - Wedding Planner](https://apps.apple.com/us/app/zola-wedding-planner/id852691916?uo=4) (us) | 100044 | 4.91273 | Free | 29 | 8 |
+| [Fetch: Earn Rewards Every Day](https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649?uo=4) (us) | 7980325 | 4.85046 | Free | 20 | 8 |
+| [Ibotta: Save & Earn Cash Back](https://apps.apple.com/us/app/ibotta-save-earn-cash-back/id559887125?uo=4) (us) | 1989066 | 4.79928 | Free | 0 | 0 |
+| [Receipt Hog: Shopping Rewards](https://apps.apple.com/us/app/receipt-hog-shopping-rewards/id525373618?uo=4) (us) | 282805 | 4.75063 | Free | 25 | 7 |
+| [Scanner App: Genius Scan](https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876?uo=4) (us) | 1388202 | 4.89876 | Free | 4 | 1 |
+| [TopCashback: Cashback Deals](https://apps.apple.com/gb/app/topcashback-cashback-deals/id408175694?uo=4) (gb) | 158809 | 4.7946 | Free | 27 | 7 |
+| [Adobe Scan: PDF & OCR Scanner](https://apps.apple.com/gb/app/adobe-scan-pdf-ocr-scanner/id1199564834?uo=4) (gb) | 198357 | 4.8307 | Free | 7 | 3 |
+| [Pogo: Earn Cash & Rewards](https://apps.apple.com/us/app/pogo-earn-cash-rewards/id1509325230?uo=4) (us) | 149345 | 4.84717 | Free | 31 | 11 |
+| [Invoice Simple: Invoice Maker](https://apps.apple.com/us/app/invoice-simple-invoice-maker/id694831622?uo=4) (us) | 122864 | 4.86773 | Free | 38 | 12 |
 
-Repeated complaint phrases: none yet
+Repeated complaint phrases: raising the price (3); invoices per month (3)
 
-- Sam's Club Shopping & Delivery, 1 star: "Order not delivered - My order was not delivered. I watched all day tracking it. The driver went everywhere but here. Then when I tried to check on it, they SAY it was attempted at 8:55 AM. NO-IT WAS NOT ATTEMPTED. I was here all day waiting. NOW  it tells me they canceled my order. Ever since they "
-- Sam's Club Shopping & Delivery, 3 star: "Inventory system has bugs - I know they have 54 of the item I need in the store but the website says they’re out of stock. The folks in the store can’t help me."
-- Sam's Club Shopping & Delivery, 1 star: "Out of stock - About half the items I wish to order are either out of stock or unavailable for shipping . Pick up at club isn’t an option for me since nearest club is a 5 hour round trip . Sam’s has really gone down hill these last few years ."
-- Eventbrite, 1 star: "cannot block events - this is a handy app for local events, or finding events in specific areas, but you cannot block certain events or hosts. i live in an area filled with Mormons and i’m tired of seeing all the Mormon events clogging up my feed, but i can’t block them, and there is no mute functio"
-- Eventbrite, 1 star: "Scammy - Ordered tickets and for whatever reason they just made up a fake email to send them too as soon as I payed and customer service is hidden behind AI so good luck getting anything out of that and the person that comes through will just tell you the same thing the bot did and in my case is tha"
-- Eventbrite, 1 star: "Stupid App - This stupid app will not accept my phone number as a valid phone number. Therefore, I cannot collect my tickets."
+- Pogo: Earn Cash & Rewards, 1 star: "SCAM!!! - This app is an absolute scam, the ad said you can earn by watching YouTube and listening to music like normal but you can’t. It is selling your data to potentially dangerous people. Dont download this fraud app"
+- Pogo: Earn Cash & Rewards, 1 star: "Not worth it, won’t get your points - Did surveys, spent a lot of time doing video interviews to get 5,000 plus points, did everything that was required, and didn’t get points. Contacted help desk and they said there was an error and wouldn’t issue the points. Not worth keeping the app."
+- Pogo: Earn Cash & Rewards, 1 star: "Privacy concerns - This used to be a good app i had multiple people join after showing them how it work recently they’ve decided to require way to much private information they will be acquired through a third party that will retain this info for who knows how long that’s truly concerning when your "
+- Pogo: Earn Cash & Rewards, 1 star: "The surveys are gone - I’ve had this app for a few years now and it was easy to se and cash out. Three days ago there was a bug fix and since then there are no surveys. I thought it was just my account however it’s not. I have Senior friends like me that had the same thing happen."
+- Pogo: Earn Cash & Rewards, 1 star: "Sketchy App, that wants ur ID card and scans ur face. - Major Red Flags - Unable to Redeem My Money This app raised red flags for me almost immediately. To redeem rewards or receive any payout, Pogo requires users to complete several intrusive verification steps. They want you to scan your face, sca"
+- Invoice Simple: Invoice Maker, 1 star: "Too expensive - First of all, let me say the app is works great and I love using it for my invoices, but they keep raising the price. I was just sending out an invoice right now and I'm already on the $6.99 a month plan which only allows me 3 invoices per month which is pretty bad. But now when I ju"
