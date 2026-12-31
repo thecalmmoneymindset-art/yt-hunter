@@ -1,49 +1,41 @@
-# App Store review report — 2026-12-30
-Keyword groups today: money & budgeting, small business & freelance | countries: gb, us
+# App Store review report — 2026-12-31
+Keyword groups today: property & home, family & parenting | countries: gb, us
 Fetch errors: none
 
-## money & budgeting
+## property & home
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Rocket Money - Bills & Budgets](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4) (us) | 420398 | 4.46874 | Free | 37 | 14 |
-| [Microsoft Excel](https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4) (us) | 1511418 | 4.7465 | Free | 27 | 9 |
-| [Microsoft Excel](https://apps.apple.com/gb/app/microsoft-excel/id586683407?uo=4) (gb) | 288919 | 4.65641 | Free | 0 | 0 |
-| [Expensify - Travel & Expense](https://apps.apple.com/us/app/expensify-travel-expense/id471713959?uo=4) (us) | 159247 | 4.63138 | Free | 47 | 11 |
-| [Plum: Smart Saving & Investing](https://apps.apple.com/gb/app/plum-smart-saving-investing/id1456139507?uo=4) (gb) | 71016 | 4.67438 | Free | 44 | 17 |
-| [EveryDollar: Budget Management](https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4) (us) | 84389 | 4.73146 | Free | 16 | 4 |
-| [MoneySavingExpert](https://apps.apple.com/gb/app/moneysavingexpert/id1590502794?uo=4) (gb) | 160103 | 4.85248 | Free | 18 | 3 |
-| [Monarch: Budget & Track Money](https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4) (us) | 124957 | 4.88988 | Free | 15 | 7 |
+| [Zillow Real Estate & Rentals](https://apps.apple.com/us/app/zillow-real-estate-rentals/id310738695?uo=4) (us) | 7246645 | 4.80004 | Free | 0 | 0 |
+| [Apartment List: Rental Finder](https://apps.apple.com/us/app/apartment-list-rental-finder/id659694038?uo=4) (us) | 514262 | 4.69073 | Free | 0 | 0 |
+| [Redfin: Buy, Sell & Rent Homes](https://apps.apple.com/us/app/redfin-buy-sell-rent-homes/id327962480?uo=4) (us) | 1667430 | 4.79775 | Free | 25 | 4 |
+| [Realtor.com Real Estate & Rent](https://apps.apple.com/us/app/realtor-com-real-estate-rent/id336698281?uo=4) (us) | 1099549 | 4.78969 | Free | 0 | 0 |
+| [Trulia Real Estate & Rentals](https://apps.apple.com/us/app/trulia-real-estate-rentals/id288487321?uo=4) (us) | 1416486 | 4.8163 | Free | 0 | 0 |
+| [Rent. Apartments and Homes](https://apps.apple.com/us/app/rent-apartments-and-homes/id388038507?uo=4) (us) | 224951 | 4.73859 | Free | 0 | 0 |
+| [Houzz - Home Design & Remodel](https://apps.apple.com/us/app/houzz-home-design-remodel/id399563465?uo=4) (us) | 325646 | 4.84298 | Free | 0 | 0 |
+| [Thumbtack: Home Service Pros](https://apps.apple.com/us/app/thumbtack-home-service-pros/id852703300?uo=4) (us) | 490096 | 4.89046 | Free | 0 | 0 |
 
-Repeated complaint phrases: interest earning pockets (3); used to love (3)
+Repeated complaint phrases: none yet
 
-- Plum: Smart Saving & Investing, 1 star: "Was a good app - This used to be a great app but they have recently changed it- it’s now very confusing to set up pockets to save money and seems to have become more expensive to use. I’ve been using it for several years but I am now looking to move to a different savings app."
-- Plum: Smart Saving & Investing, 1 star: "Must pay for interest on savings - Had a savings pot closed with talk of great things coming to then find out the great things are requiring to pay for the top tier subscription to get interest on savings. Absolute joke. Emptied my accounts and using a far superior service now in trading 212"
-- Plum: Smart Saving & Investing, 1 star: "Leaving after nearly 6 years - I’ve been with Plum for nearly 6 years and I’ve regularly recommended it to others. This week they’re removing the ability to have separate interest-bearing pots and a technical issue during this switch nearly caused chaos with my existing funds and investments. Comms "
-- Microsoft Excel, 1 star: "Difficult to get MS Office products to work reliably across my several Apple devices. - Despite paying for MS Office 360 subscription I cannot get the software to reliably load and function across my several Apple devices."
-- Microsoft Excel, 1 star: "Updates always suck! - Microsoft, I am giving you a one star because I am so tired of your updates sucking all the time. The latest is that every time I reopen a file, I need to set the zoom again because, for some reason, the zoom is set and it doesn't save when I adjust it."
-- Microsoft Excel, 1 star: "Freezing - All of a sudden when I open excel the screen freezes Any helping unfreezing without removing app"
+- Redfin: Buy, Sell & Rent Homes, 3 star: "Lame AI Swap - I used to love looking at houses on Redfin; the app is where I found my current home. However, they took away keyword search on mobile and force you to use their AI chatbot. The chatbot doesn’t allow you to search for keywords and doesn’t display search results correctly."
+- Redfin: Buy, Sell & Rent Homes, 2 star: "App crashed every time I open - App is not usable anymore on Iphone 18pro max. I tried to update the latest version of the app. Uninstall and reinstall the app but it doesn’t work. The issue should be addressed ASAP!"
+- Redfin: Buy, Sell & Rent Homes, 1 star: "BEWARE - Redfin ALLOWS SCAMMERS ON ITS SITE!!! - Former real estate agent here, to give this review. Redfin was created by folks who were tech-savvy “Bros” !!!  So ask yourself, WHY can’t Redfin put guardrails on its site to protect consumers from these SCAMMERS who fraudulently post a “rental listi"
+- Redfin: Buy, Sell & Rent Homes, 1 star: "Scam - Scam"
 
-## small business & freelance
+## family & parenting
 Read the table as: many ratings = proven demand; a low average = unhappy customers = room for a better, cheaper or simpler product.
 
 | App | Ratings | Avg | Price | Low-star reviews read | Complaints found |
 | --- | ---: | ---: | --- | ---: | ---: |
-| [Fetch: Earn Rewards Every Day](https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649?uo=4) (us) | 7980325 | 4.85046 | Free | 20 | 8 |
-| [Ibotta: Save & Earn Cash Back](https://apps.apple.com/us/app/ibotta-save-earn-cash-back/id559887125?uo=4) (us) | 1989066 | 4.79928 | Free | 0 | 0 |
-| [Receipt Hog: Shopping Rewards](https://apps.apple.com/us/app/receipt-hog-shopping-rewards/id525373618?uo=4) (us) | 282805 | 4.75063 | Free | 25 | 7 |
-| [Scanner App: Genius Scan](https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876?uo=4) (us) | 1388202 | 4.89876 | Free | 4 | 1 |
-| [TopCashback: Cashback Deals](https://apps.apple.com/gb/app/topcashback-cashback-deals/id408175694?uo=4) (gb) | 158809 | 4.7946 | Free | 27 | 7 |
-| [Adobe Scan: PDF & OCR Scanner](https://apps.apple.com/gb/app/adobe-scan-pdf-ocr-scanner/id1199564834?uo=4) (gb) | 198357 | 4.8307 | Free | 7 | 3 |
-| [Pogo: Earn Cash & Rewards](https://apps.apple.com/us/app/pogo-earn-cash-rewards/id1509325230?uo=4) (us) | 149345 | 4.84717 | Free | 31 | 11 |
-| [Invoice Simple: Invoice Maker](https://apps.apple.com/us/app/invoice-simple-invoice-maker/id694831622?uo=4) (us) | 122864 | 4.86773 | Free | 38 | 12 |
+| [Flo Cycle & Period Tracker](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065?uo=4) (us) | 2061416 | 4.73797 | Free | 0 | 0 |
+| [Cozi Family Organizer](https://apps.apple.com/us/app/cozi-family-organizer/id407108860?uo=4) (us) | 406456 | 4.807 | Free | 0 | 0 |
+| [Saturn Calendar](https://apps.apple.com/us/app/saturn-calendar/id1454483188?uo=4) (us) | 68832 | 4.68964 | Free | 0 | 0 |
+| [Baby Tracker - Newborn Log](https://apps.apple.com/us/app/baby-tracker-newborn-log/id779656557?uo=4) (us) | 230961 | 4.7996 | Free | 0 | 0 |
+| [Pregnancy Tracker App - WTE](https://apps.apple.com/us/app/pregnancy-tracker-app-wte/id289560144?uo=4) (us) | 382490 | 4.8708 | Free | 0 | 0 |
+| [BabyCenter Pregnancy Tracker](https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579?uo=4) (us) | 300492 | 4.89222 | Free | 0 | 0 |
+| [TimeTree: Shared Calendar](https://apps.apple.com/us/app/timetree-shared-calendar/id952578473?uo=4) (us) | 95015 | 4.85074 | Free | 0 | 0 |
+| [Babylist Baby Registry](https://apps.apple.com/us/app/babylist-baby-registry/id718582092?uo=4) (us) | 146961 | 4.92368 | Free | 0 | 0 |
 
-Repeated complaint phrases: raising the price (3); invoices per month (3)
+Repeated complaint phrases: none yet
 
-- Pogo: Earn Cash & Rewards, 1 star: "SCAM!!! - This app is an absolute scam, the ad said you can earn by watching YouTube and listening to music like normal but you can’t. It is selling your data to potentially dangerous people. Dont download this fraud app"
-- Pogo: Earn Cash & Rewards, 1 star: "Not worth it, won’t get your points - Did surveys, spent a lot of time doing video interviews to get 5,000 plus points, did everything that was required, and didn’t get points. Contacted help desk and they said there was an error and wouldn’t issue the points. Not worth keeping the app."
-- Pogo: Earn Cash & Rewards, 1 star: "Privacy concerns - This used to be a good app i had multiple people join after showing them how it work recently they’ve decided to require way to much private information they will be acquired through a third party that will retain this info for who knows how long that’s truly concerning when your "
-- Pogo: Earn Cash & Rewards, 1 star: "The surveys are gone - I’ve had this app for a few years now and it was easy to se and cash out. Three days ago there was a bug fix and since then there are no surveys. I thought it was just my account however it’s not. I have Senior friends like me that had the same thing happen."
-- Pogo: Earn Cash & Rewards, 1 star: "Sketchy App, that wants ur ID card and scans ur face. - Major Red Flags - Unable to Redeem My Money This app raised red flags for me almost immediately. To redeem rewards or receive any payout, Pogo requires users to complete several intrusive verification steps. They want you to scan your face, sca"
-- Invoice Simple: Invoice Maker, 1 star: "Too expensive - First of all, let me say the app is works great and I love using it for my invoices, but they keep raising the price. I was just sending out an invoice right now and I'm already on the $6.99 a month plan which only allows me 3 invoices per month which is pretty bad. But now when I ju"
