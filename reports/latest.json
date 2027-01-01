@@ -1,137 +1,819 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "rows": [
   {
-   "cat": "senior & elderly care",
-   "video": "Clearing Out a Garage Full of Memories & Tools and dealing with dementia",
-   "url": "https://youtu.be/e6zWE9uIku4",
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 17.46,
+   "likes": 396,
+   "text": "For anyone wondering what's the app name it's Astra Ai"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 10.8,
+   "likes": 492,
+   "text": "every single one of these games are indeed a scam. every single loose pack you got or bought was either weighed or scanned for hits."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani",
+   "url": "https://youtu.be/Vq4w8JAWjtE",
+   "signals": [
+    "result_report"
+   ],
+   "score": 9.25,
+   "likes": 174,
+   "text": "why everytime I hear vaibhab Srinsty I hear scam"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 8.71,
+   "likes": 11,
+   "text": "What is the name of this app?"
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 8.38,
+   "likes": 5,
+   "text": "First game is so good. I will happily buy that game."
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 7.36,
+   "likes": 6,
+   "text": "Tell me name of this app please didi"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 5.97,
+   "likes": 3,
+   "text": "What is the name of this app  I really need  Not only me everyone needs it"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 5.97,
+   "likes": 3,
+   "text": "Name of the app / website"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 5.46,
+   "likes": 13,
+   "text": "I don't support gambling on silly games, because we're already gambling with packs. It makes it way too easy to scam the customers."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why I stopped 3D printing and started injection moulding products",
+   "url": "https://youtu.be/J00qybe5lpM",
    "signals": [
     "manual_pain"
    ],
    "score": 4.23,
    "likes": 1,
-   "text": "Omg dude!  I\u2019m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I\u2019ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I\u2019ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It\u2019s so hard cause even I dont 100% want to get rid of thi"
+   "text": "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get \"rapid prototypes\" that anyone today could make for way under $1000.    The issue with injection mo"
   },
   {
-   "cat": "senior & elderly care",
-   "video": "Sister - SNL",
-   "url": "https://youtu.be/-X9dxL17t1k",
+   "cat": "hobbies & collecting",
+   "video": "Can I Afford the Most Expensive English Jolteon Card? \u2014 Every Jolteon Ever Printed | Ep 18 \"Agility\"",
+   "url": "https://youtu.be/WOowuBXi7WQ",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything."
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 4.23,
+   "likes": 1,
+   "text": "What's the name of this app"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "How We're Saving Tons Of Silicone For Our Small Molds",
+   "url": "https://youtu.be/GJqCg3Anc_I",
    "signals": [
     "result_report"
    ],
    "score": 3.91,
    "likes": 4,
-   "text": "I really related to this. My mom had dementia for about 5 years and passed a few years ago.  I'm single, worked full time, and had a house. I arranged Mom's meds, Dr visits, finances, and in home care, and was the point of contact for emergencies and everything.  I visited mom several times a week. One sister who was married, lived closer to mom, had $, and didn't work, told me I should quit my jo"
+   "text": "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned \ud83d\udc4d"
   },
   {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "hobbies & collecting",
+   "video": "How To Animate a Short Film with Blender + Higgsfield (Breakdown)",
+   "url": "https://youtu.be/reFzEtCG_m8",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "higgsfield having their own animation studio that tells them what works and what does not work is next level smart move. well done!"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.58,
+   "likes": 3,
+   "text": "Claw machine \"oh sorry that's a bumper, no win\" lmao what a scam"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why I stopped 3D printing and started injection moulding products",
+   "url": "https://youtu.be/J00qybe5lpM",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Give Me 17 Minutes and I\u2019ll Change How You Collect Pok\u00e9mon Cards",
+   "url": "https://youtu.be/axjkh8Pjcn8",
+   "signals": [
+    "result_report"
+   ],
+   "score": 3.15,
+   "likes": 2,
+   "text": "I just buy cards that I think look cool and NO slabs. Those things are scam cubes."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three \u2013 Alba #shorts",
+   "url": "https://youtu.be/VrorM6jxecs",
    "signals": [
     "would_pay"
    ],
    "score": 3.0,
    "likes": 0,
-   "text": "I would buy this for myself"
+   "text": "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!"
   },
   {
-   "cat": "senior & elderly care",
-   "video": "Sister",
-   "url": "https://youtu.be/ODF1I9kQoRc",
+   "cat": "hobbies & collecting",
+   "video": "Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?",
+   "url": "https://youtu.be/G-YB9PJCx1w",
+   "signals": [
+    "would_pay"
+   ],
+   "score": 3.0,
+   "likes": 0,
+   "text": "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "This Is Exactly How I'd Restart My Pok\u00e9mon Collection In 2027!",
+   "url": "https://youtu.be/-xWOsjNVz_g",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Unless your coordinating buy outs just stick to buying good pokemon with good art if you want to invest . The real gains are people manipulating and taking cards like LC from 400-1000$ to 18k-45k. The throwing darts at the board until one sticks doesnt work well for investment"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Nah that claw machine was an actual scam, you won and the guy didn\u2019t give you anything smh"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "So glad this videos gotten so much traction. More people know these are an absolute scam"
+  },
+  {
+   "cat": "education & study",
+   "video": "Claude Certified Developer Foundations (CCDV-F) Certification Course",
+   "url": "https://youtu.be/C_1QKZAcJjk",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "for any one who is a beginner, or new to development, this video is genuinely not worth it, i watched 45 minutes of it, couldnt understand anything, this guy is teaching everything like we already know all of this stuff and just need a quick revision, its better to just look at the topics from here or anywhere else for that matter and do your own research and learn about it all, for example one of"
+  },
+  {
+   "cat": "education & study",
+   "video": "Claude Certified Developer Foundations (CCDV-F) Certification Course",
+   "url": "https://youtu.be/C_1QKZAcJjk",
+   "signals": [
+    "result_report"
+   ],
+   "score": 2.54,
+   "likes": 1,
+   "text": "Man, this is a waste of time. Either the whole content is not structured correctly or they want to promote their course for 34$. I went through the whole video and felt like a complete idiot. I would suggest invest time in the Documentation directly if you want to appear for the certification."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Run 400B+ AI Models on a 4GB Laptop (AirLLM)",
+   "url": "https://youtu.be/tqpar1iyxiU",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "I already have this basically on my laptop. I told it to do a certain amount of layers at a time, and it takes forever to answer a question, but it\u2019s pretty smart"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Opening 30th until I get an RGB MEW or I HAVE TO BUY ONE",
+   "url": "https://youtu.be/FYZ3CAklkMc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Is there any way for you to share the list of every card your binder has"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Here in Europe it\u2019s still a nightmare to buy 30th,  everytime some store gets a delivery of 3 boosters some scalpers grab it and list it on marketplaces for 100% markup."
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Does anyone know if there\u2019s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why MythBusters Never Did a Home Alone Christmas Special",
+   "url": "https://youtu.be/lcpAXx3qJ5k",
+   "signals": [
+    "manual_pain"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "I\u2019ve been a huge fan of Frank Howarth\u2019s woodworking since he started his channel.  But I quit watching a few years ago when he went all-in on doing everything with his new CNC woodworking machine.  I used to watch him because it inspired me to get into the craft myself.  But as soon as he pivoted to something I will never be able to afford myself, it became a downer to watch him do things I could "
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Don\u2019t Go to Your First Card Show Until You Watch This",
+   "url": "https://youtu.be/wNkA7pXo16A",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "what app is good and free to use for pricing information? i use ebay and its not very helpful."
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "The name of this app is  Astra AI"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "actually, can you tell what app is this, you are showing this short but not mentioning the app, then why are you making this short?"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Can u pls Tell is Name of the app, i honestly rlly need it cuz i get a lil Bad grades"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Tell the name of the app plsssss"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "But she didn't tell what's the app name"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the name of the app bro"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What app is 5his please tell me"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What's the name of this app , pls"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is this app plz tell"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Plz tell name of this app or website"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "But what is the app name ?"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Bro what is the name of the app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Whats the name of this app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the name of this app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is name of this app??"
+  },
+  {
+   "cat": "education & study",
+   "video": "Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams",
+   "url": "https://youtu.be/m877QS66emc",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "What is the name of the app"
+  },
+  {
+   "cat": "education & study",
+   "video": "Claude Certified Developer Foundations (CCDV-F) Certification Course",
+   "url": "https://youtu.be/C_1QKZAcJjk",
+   "signals": [
+    "ask_for_tool"
+   ],
+   "score": 2.5,
+   "likes": 0,
+   "text": "Hey, is there any way to get a  api free ?"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Why I stopped 3D printing and started injection moulding products",
+   "url": "https://youtu.be/J00qybe5lpM",
+   "signals": [
+    "wish_build"
+   ],
+   "score": 2.0,
+   "likes": 0,
+   "text": "I wish there was more plastic in the world"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Run 400B+ AI Models on a 4GB Laptop (AirLLM)",
+   "url": "https://youtu.be/tqpar1iyxiU",
+   "signals": [
+    "wish_build"
+   ],
+   "score": 2.0,
+   "likes": 0,
+   "text": "Someone please make a board with 20 old Xeons"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "BEAUTIFUL PULL! \ud83e\udd2f FINALLY PULLED ONE! 2026 Topps Update Series Baseball Jumbo Hobby Box! #shorts",
+   "url": "https://youtu.be/Su0WaxbUrNU",
+   "signals": [
+    "wish_build"
+   ],
+   "score": 2.0,
+   "likes": 0,
+   "text": "That is an insane card. The sad part is probably the worst car you could\u2019ve got out of all those. But still, what a fabulous pull I wish it would\u2019ve been a better player."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "This Is Exactly How I'd Restart My Pok\u00e9mon Collection In 2027!",
+   "url": "https://youtu.be/-xWOsjNVz_g",
    "signals": [
     "result_report"
    ],
    "score": 1.5,
    "likes": 0,
-   "text": "This reminds me of the afternoon I spent tracking down the under $10 a month insurance policies that my dad had. One was from 1949 and was a college insurance policy for death and dismemberment. It took an afternoon of phone calls to track down what company was holding the policy."
+   "text": "Quit after the 30th anniversary shitshow .. Just not worth it anymore \ud83d\ude02"
   },
   {
-   "cat": "health & fitness",
-   "video": "\u0c05\u0c2e\u0c4d\u0c2e Tablet \u0c35\u0c47\u0c38\u0c41\u0c15\u0c41\u0c02\u0c26\u0c4b \u0c32\u0c47\u0c26\u0c4b \u0c07\u0c32\u0c3e \u0c24\u0c46\u0c32\u0c41\u0c38\u0c41\u0c15\u0c4b\u0c02\u0c21\u0c3f #IsmartShiva #TabletTime #MedicineReminder",
-   "url": "https://youtu.be/M9yfslHFCzM",
+   "cat": "hobbies & collecting",
+   "video": "Can You MAKE Money Opening Sports Cards in 2026?",
+   "url": "https://youtu.be/DQMKdKZtkhA",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Flagship is such a waste of money"
+  },
+  {
+   "cat": "education & study",
+   "video": "Literally after three failed exams, I found this app\ud83e\udd79\ud83e\udd79#astraai #studentlife #examprep",
+   "url": "https://youtu.be/mtpY1DC6IM4",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Its a scam bc it wants money nonstop"
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "Alignment Is a Tool, Not a Trap",
+   "url": "https://youtu.be/IGdB2xunPNg",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Alignment is based on your personal morality and since human have an incredibly wide view of morality it is no wonder that for 50+ years we have been fighting about alignment. It is an attempt to take the human experience and boil it down to two letters that define your existence. People are very complex, so it doesn't work. Too many people think you act a certain way because your alignment is \"x\""
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "\"I cant scam children how dare the corporation!\" \ud83d\ude2d\ud83d\ude2d"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Pokemon Scalpers Are Pissed.",
+   "url": "https://youtu.be/c4qDqHsqTXc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "\u201cHow am i supposed to steal from children then scam their fathers!?\u201d"
+  },
+  {
+   "cat": "education & study",
+   "video": "The ONLY STUDY APP you need #studywithme #studymotivation",
+   "url": "https://youtu.be/Wsxc8swk38A",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Useless app I have purchased the premium version it has glitches no matter how much I lock \ud83d\udd10 it but still after one of three times distracting app can still open coz iam so addicted to youtube i waste my time so I invested in this app so I could be productive at first I was really happy that i can't open distracting app no matter what but after one day  after 2 attempts it opened \ud83d\ude2d waste of money."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "PSA Grade Reveal Vs. Digital Grading Co. #pokemoncards",
+   "url": "https://youtu.be/kJnlZ1p8Lds",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "bro dont resubmit at $80, $80 barely worth it $160(or more) DEFINITELY not worth it"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "LAST PACK MAGIC IS REAL!",
+   "url": "https://youtu.be/AZHCdNN-Lnc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Im so mad he wasnt excited until he saw the price it sells for \ud83d\ude02 i literally know that ripping packs is an absolute waste of money but i enjoy it wayyyy more than grind shopping a card shop or show for singles \ud83d\ude05"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "LAST PACK MAGIC IS REAL!",
+   "url": "https://youtu.be/AZHCdNN-Lnc",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "I got kinda cooked on my 1st ever Hobby box this past weekend. I did pull the SSP AJ Dybantsa Rookie card tho. It\u2019s about $200, from what I can tell, so I at least got some of it back. That, along with my guaranteed relic, which was Wemby, I made about $300 back, even tho I\u2019m not selling them."
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "Building before & after a 3D printer: Bambu Lab P2S Combo. #bambulabpartner #makerworld",
+   "url": "https://youtu.be/NIud_Jr-vl0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Don\u2019t not cross cut on a table saw like that without a sled. Not being an internet power tool nazi either. It\u2019s just not worth it."
+  },
+  {
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "wooohoooo more ai scam game demos on steam \u2026. basically 90% of steam is full of this ai trashgames nowadays \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\udd95"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "How to Start 3D Printing",
+   "url": "https://youtu.be/1OnMQNXozE8",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Question, can you reuse the materials? I've seen some advertisements where people will take and they'll shred like a pop bottle and put it in the printer. Does that actually work? Because I'm curious, I thought about buying one of these but if I'm going to be stuck having to send 50 bucks to somebody. I can't even lay claim to it. They hold accountable for what I'm paying for. Why should I do it i"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Tried Every Sketchy Game at a Pok\u00e9mon Card Show",
+   "url": "https://youtu.be/SfMw_FcBbq0",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Claw machine felt like a scam. Got so excited when I thought u won"
+  },
+  {
+   "cat": "hobbies & collecting",
+   "video": "I Spent $2,000 on 30th Classic Collection Packs",
+   "url": "https://youtu.be/m88gU8BiyV8",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "That's crazy I spent less than $300 for that many packs\ud83d\ude05. You got juiced \ud83d\ude02"
+  },
+  {
+   "cat": "education & study",
+   "video": "Claude Certified Developer Foundations (CCDV-F) Certification Course",
+   "url": "https://youtu.be/C_1QKZAcJjk",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "such a scam 34$ for only one year of access. renting a course\ud83e\udd23\ud83e\udd23"
+  },
+  {
+   "cat": "education & study",
+   "video": "Claude Certified Developer Foundations (CCDV-F) Certification Course",
+   "url": "https://youtu.be/C_1QKZAcJjk",
+   "signals": [
+    "result_report"
+   ],
+   "score": 1.5,
+   "likes": 0,
+   "text": "Not worth it. The return on time invested is very low. I didn't like the experience at all. There's too much back-and-forth between undoing and redoing things, and the constant scrolling makes the whole process unnecessarily time-consuming. The topic is made unnecessarily complicated."
+  },
+  {
+   "cat": "education & study",
+   "video": "KEA FDA SDA Exam \ud83d\udd25 120+ \u0c85\u0c82\u0c95 \u0caa\u0ca1\u0cc6\u0caf\u0cc1\u0cb5\u0cc1\u0ca6\u0cc1 \u0cb9\u0cc7\u0c97\u0cc6? | AI Tools + MASTER PROMPT | \u0cb8\u0c82\u0caa\u0cc2\u0cb0\u0ccd\u0ca3 \u0ca4\u0c82\u0ca4\u0ccd\u0cb0",
+   "url": "https://youtu.be/OrJoQrKOAMU",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.63,
+   "likes": 2,
+   "text": "Where can I get question papers"
+  },
+  {
+   "cat": "education & study",
+   "video": "your sign to actually use your tablet in 2027 \u2728 | Penly 2",
+   "url": "https://youtu.be/ET5xsfcS310",
    "signals": [
     "link_ask"
    ],
    "score": 0.51,
    "likes": 1,
-   "text": "Where can I get app link ?"
+   "text": "Where can I find those tips for my S Pen?"
   },
   {
-   "cat": "health & fitness",
-   "video": "\u0c05\u0c2e\u0c4d\u0c2e Tablet \u0c35\u0c47\u0c38\u0c41\u0c15\u0c41\u0c02\u0c26\u0c4b \u0c32\u0c47\u0c26\u0c4b \u0c07\u0c32\u0c3e \u0c24\u0c46\u0c32\u0c41\u0c38\u0c41\u0c15\u0c4b\u0c02\u0c21\u0c3f #IsmartShiva #TabletTime #MedicineReminder",
-   "url": "https://youtu.be/M9yfslHFCzM",
+   "cat": "hobbies & collecting",
+   "video": "I love these mlp cards #mlp",
+   "url": "https://youtu.be/qx3S-DaTQWI",
+   "signals": [
+    "link_ask"
+   ],
+   "score": 0.51,
+   "likes": 1,
+   "text": "WHERE CAN I FIND THESE CARDS!!!"
+  },
+  {
+   "cat": "education & study",
+   "video": "your sign to actually use your tablet in 2027 \u2728 | Penly 2",
+   "url": "https://youtu.be/ET5xsfcS310",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Can you share the link of table time"
+   "text": "Where can I find this keyboard?"
   },
   {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "gaming & tabletop",
+   "video": "This Game Was Built Only With AI in 11 Weeks",
+   "url": "https://youtu.be/6a5VLKPlJRo",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Yea where can i get these its kinda more usefull than washing dogs"
+   "text": "Where can I get into project zero to try out everyone\u2019s games"
   },
   {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "hobbies & collecting",
+   "video": "I Spent $2,000 on 30th Classic Collection Packs",
+   "url": "https://youtu.be/m88gU8BiyV8",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I buy one of those? Asking for a friend"
+   "text": "Where can I buy one of these boxes?"
   },
   {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
+   "cat": "hobbies & collecting",
+   "video": "Lasering onto painted parts?? #xtool #f2ultrauv",
+   "url": "https://youtu.be/8trakW_F1gc",
    "signals": [
     "link_ask"
    ],
    "score": 0.3,
    "likes": 0,
-   "text": "Where can I buy this my friend wants to know he said he's planning on getting a dog"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can i buy it i need it... for a school project...\ud83d\ude0f"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Where can I get one? (Asking for a friend)"
-  },
-  {
-   "cat": "pets",
-   "video": "Automatic dog paw washer cup",
-   "url": "https://youtu.be/Tv8VbPnTCd8",
-   "signals": [
-    "link_ask"
-   ],
-   "score": 0.3,
-   "likes": 0,
-   "text": "Um where can I get this my do needs it"
+   "text": "Where can I get the files for your really, really big 3D printed zaku and rx-78"
   }
  ]
 }

@@ -1,49 +1,79 @@
-# YouTube demand report — 2026-12-31
-Videos scanned: 28 | signal comments (all types): 12 | window: last 120 days
-Categories scanned today: food & hospitality, cooking & meal planning, health & fitness, senior & elderly care, parenting & family, weddings & events, pets
+# YouTube demand report — 2027-01-01
+Videos scanned: 83 | signal comments (all types): 74 | window: last 120 days
+Categories scanned today: hobbies & collecting, gaming & tabletop, sports & clubs, outdoors & camping, cycling & running, cars & motoring, education & study
 API errors: none
 
 ## Recurring phrases in signal comments (candidate problems)
-- where can buy (3)
-- ve been trying (2)
-- asking for friend (2)
+- waste of money (3)
+- where can find (3)
+- what's the app (2)
+- what's the name (2)
 
 ## Signals per category (top 6 each; a category with 0 means nothing found, not nothing exists)
-### food & hospitality — 0 signal comments across 0 videos
-### cooking & meal planning — 0 signal comments across 0 videos
-### health & fitness — 0 signal comments across 0 videos
-### senior & elderly care — 1 signal comments across 1 videos
-- [manual_pain] score 4.23, 1 likes — "Omg dude!  I’m crying!  Your channel really hit me today.  Thank you so much for validating the overwhelm.  I’ve been trying to go through this kinda stuff, (14 pounds of JUST HEX WRENCHES for example). I’ve been trying to downsize and do it with respect and responsibility but everyone in the family criticizes and questions, zero support.  It’s so hard cause even I dont 100% want to get rid of thi" — _Clearing Out a Garage Full of Memories & Tools and dealing with dementia_ (https://youtu.be/e6zWE9uIku4)
-### parenting & family — 0 signal comments across 0 videos
-### weddings & events — 0 signal comments across 0 videos
-### pets — 1 signal comments across 1 videos
-- [would_pay] score 3.0, 0 likes — "I would buy this for myself" — _Automatic dog paw washer cup_ (https://youtu.be/Tv8VbPnTCd8)
+### hobbies & collecting — 12 signal comments across 10 videos
+- [manual_pain] score 4.23, 1 likes — "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get "rapid prototypes" that anyone today could make for way under $1000.    The issue with injection mo" — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
+- [manual_pain] score 4.23, 1 likes — "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything." — _Can I Afford the Most Expensive English Jolteon Card? — Every Jolteon Ever Printed | Ep 18 "Agility"_ (https://youtu.be/WOowuBXi7WQ)
+- [would_pay] score 3.0, 0 likes — "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!" — _Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three – Alba #shorts_ (https://youtu.be/VrorM6jxecs)
+- [would_pay] score 3.0, 0 likes — "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about." — _Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?_ (https://youtu.be/G-YB9PJCx1w)
+- [manual_pain] score 2.5, 0 likes — "I already have this basically on my laptop. I told it to do a certain amount of layers at a time, and it takes forever to answer a question, but it’s pretty smart" — _Run 400B+ AI Models on a 4GB Laptop (AirLLM)_ (https://youtu.be/tqpar1iyxiU)
+- [ask_for_tool] score 2.5, 0 likes — "Is there any way for you to share the list of every card your binder has" — _Opening 30th until I get an RGB MEW or I HAVE TO BUY ONE_ (https://youtu.be/FYZ3CAklkMc)
+### gaming & tabletop — 2 signal comments across 1 videos
+- [would_pay] score 8.38, 5 likes — "First game is so good. I will happily buy that game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+- [ask_for_tool] score 2.5, 0 likes — "Does anyone know if there’s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
+### sports & clubs — 0 signal comments across 0 videos
+### outdoors & camping — 0 signal comments across 0 videos
+### cycling & running — 0 signal comments across 0 videos
+### cars & motoring — 0 signal comments across 0 videos
+### education & study — 23 signal comments across 2 videos
+- [ask_for_tool] score 17.46, 396 likes — "For anyone wondering what's the app name it's Astra Ai" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 8.71, 11 likes — "What is the name of this app?" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 7.36, 6 likes — "Tell me name of this app please didi" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 5.97, 3 likes — "What is the name of this app  I really need  Not only me everyone needs it" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 5.97, 3 likes — "Name of the app / website" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+- [ask_for_tool] score 4.23, 1 likes — "What's the name of this app" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
 ### trending — 0 signal comments across 0 videos
 
 ## Same ask on 2+ different videos (strongest evidence of a real recurring need)
 - none yet
 
 ## Money-method verdicts (what viewers say happened when they tried it; anecdotes, not proof)
-- 4 likes — "I really related to this. My mom had dementia for about 5 years and passed a few years ago.  I'm single, worked full time, and had a house. I arranged Mom's meds, Dr visits, finances, and in home care, and was the point of contact for emergencies and everything.  I visited mom several times a week. One sister who was married, lived closer to mom, had $, and didn't work, told me I should quit my jo" — _Sister - SNL_ (https://youtu.be/-X9dxL17t1k)
-- 0 likes — "This reminds me of the afternoon I spent tracking down the under $10 a month insurance policies that my dad had. One was from 1949 and was a college insurance policy for death and dismemberment. It took an afternoon of phone calls to track down what company was holding the policy." — _Sister_ (https://youtu.be/ODF1I9kQoRc)
+- 492 likes — "every single one of these games are indeed a scam. every single loose pack you got or bought was either weighed or scanned for hits." — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
+- 174 likes — "why everytime I hear vaibhab Srinsty I hear scam" — _Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani_ (https://youtu.be/Vq4w8JAWjtE)
+- 13 likes — "I don't support gambling on silly games, because we're already gambling with packs. It makes it way too easy to scam the customers." — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
+- 4 likes — "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned 👍" — _How We're Saving Tons Of Silicone For Our Small Molds_ (https://youtu.be/GJqCg3Anc_I)
+- 3 likes — "higgsfield having their own animation studio that tells them what works and what does not work is next level smart move. well done!" — _How To Animate a Short Film with Blender + Higgsfield (Breakdown)_ (https://youtu.be/reFzEtCG_m8)
+- 3 likes — "Claw machine "oh sorry that's a bumper, no win" lmao what a scam" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
+- 2 likes — "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it." — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
+- 2 likes — "I just buy cards that I think look cool and NO slabs. Those things are scam cubes." — _Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards_ (https://youtu.be/axjkh8Pjcn8)
+- 1 likes — "Unless your coordinating buy outs just stick to buying good pokemon with good art if you want to invest . The real gains are people manipulating and taking cards like LC from 400-1000$ to 18k-45k. The throwing darts at the board until one sticks doesnt work well for investment" — _This Is Exactly How I'd Restart My Pokémon Collection In 2027!_ (https://youtu.be/-xWOsjNVz_g)
+- 1 likes — "Nah that claw machine was an actual scam, you won and the guy didn’t give you anything smh" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
+- 1 likes — "So glad this videos gotten so much traction. More people know these are an absolute scam" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
+- 1 likes — "for any one who is a beginner, or new to development, this video is genuinely not worth it, i watched 45 minutes of it, couldnt understand anything, this guy is teaching everything like we already know all of this stuff and just need a quick revision, its better to just look at the topics from here or anywhere else for that matter and do your own research and learn about it all, for example one of" — _Claude Certified Developer Foundations (CCDV-F) Certification Course_ (https://youtu.be/C_1QKZAcJjk)
 
 ## Videos with most signal comments
-- 7 signals — Automatic dog paw washer cup (Retrolix1, 2673336 views) https://youtu.be/Tv8VbPnTCd8
-  - description: This automatic electric dog paw washer uses soft silicone bristles and rotating motion to scrub clean muddy paws on demand, moving away from standard manual towel drying that leaves muddy paw prints all over floors and furniture. Inserting a muddy paw into the motorized cylindrical device engages the internal rotating silicone bristles to cleanse dirt effortlessly.  Dog owners, pet care enthusiasts, active pet parents, and clever gadget lovers value this device for its motorized cleaning mechani
-- 2 signals — అమ్మ Tablet వేసుకుందో లేదో ఇలా తెలుసుకోండి #IsmartShiva #TabletTime #MedicineReminder (iSmart Shiva, 1079241 views) https://youtu.be/M9yfslHFCzM
-  - description: Tablet Time is a medicine reminder platform built on Emergent without coding. It sends reminders to parents' phones with a photo of each tablet, and if a dose is missed it alerts the family. It also sends refill reminders before tablets run out and reminders before doctor appointments. Blood group, medicine allergies, reports and prescriptions are kept in one place, and the whole family shares one dashboard.  #IsmartShiva #TabletTime #Emergent #MedicineReminder #Ad #PillReminder #ElderCare #Pare
-- 1 signals — Sister (Saturday Night Live, 899129 views) https://youtu.be/ODF1I9kQoRc
-- 1 signals — Clearing Out a Garage Full of Memories & Tools and dealing with dementia (The Millennial Inheritance with Nick Fox, 26611 views) https://youtu.be/e6zWE9uIku4
-  - description: Suggested Description: Going through a loved one’s workshop or garage isn't just physical work—it’s an emotional journey, especially while navigating dementia. Sending so much love and support to Lois.  What was the hardest room or category of items for you to sort through during an estate clear-out?  #EstatePlanning #GarageCleanout #DementiaCare #CaregiverSupport #MillennialInheritance #Shorts
-- 1 signals — Sister - SNL (Saturday Night Live, 12043818 views) https://youtu.be/-X9dxL17t1k
-  - description: A testimonial for a form of elder care.  Saturday Night Live. Stream now on Peacock: https://pck.tv/3n1IyzK  Subscribe to SNL: https://goo.gl/tUsXwM Stream Current Full Episodes: http://www.nbc.com/saturday-night-live  WATCH PAST SNL SEASONS Google Play - http://bit.ly/SNLGooglePlay iTunes - http://bit.ly/SNLiTunes  SNL ON SOCIAL SNL Instagram: http://instagram.com/nbcsnl SNL Facebook: https://www.facebook.com/snl SNL Twitter: https://twitter.com/nbcsnl SNL TikTok: https://www.tiktok.com/@nbcsnl
-- 0 signals — Gym Owner ki tension khatam (Zorquit, 12915 views) https://youtu.be/qvPYp41u1Ng
-- 0 signals — Principal Blocks Mom’s Car at School Drop-Off ( OFF TOPIC SHOW , 8589 views) https://youtu.be/g9nLUiVNL24
-- 0 signals — $90 for groceries for a family of 4 #m #ad #mealplanningmadeeasy #grocerylist #mealprepideas (Ireland, 4854 views) https://youtu.be/RSbj9sKdTZQ
-- 0 signals — 💍🤯Create Your Wedding Invite With AI!Build an Interactive Digital Wedding Website in Minutes!#shorts (TGH TECH , 44673 views) https://youtu.be/gvm1c2bxpxM
-- 0 signals — The Training App I Wish Existed, So I Built It (CantCallitFitness, 587 views) https://youtu.be/YsfQb-Vocj4
-- 0 signals — The wedding planner called to ask what color I'm wearing as my sister's maid of honor. I'm not in (KimiTalks, 53658 views) https://youtu.be/BUU5ITfCyrA
-- 0 signals — How I make $2,000/week baking just 3 days 🍪 Link in bio for my home bakery guides! #bakeryowner (Cait's Cookies, 95177 views) https://youtu.be/feLxdEWJu8g
-- 0 signals — This Dementia Tool Helps When You’re Not There (Dementia Careblazers, 7463 views) https://youtu.be/7uCuLEGl9cY
-- 0 signals — How she built a profitable cake business from home 🍰💰#smallbusiness #businessideas (Nikko Montanez, 454378 views) https://youtu.be/AVriMDhSNus
-- 0 signals — Restaurant Automation banakar client ko ₹10,000–₹12,000 ka setup quote kar sakte ho!  #aiautomation (Pradyut Pal, 3113 views) https://youtu.be/v30S79viSx8
+- 26 signals — Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams (Vandana Asnani, 9694186 views) https://youtu.be/m877QS66emc
+- 6 signals — I Tried Every Sketchy Game at a Pokémon Card Show (willquaza, 1859724 views) https://youtu.be/SfMw_FcBbq0
+  - description: Whenever you go to Pokémon conventions or card shows, you’ll sometimes come across booths offering weird games that are completely based on luck… basically gambling. Now, I’m not a fan of gambling at events where kids are present, but I thought it would be interesting to show you what these games look like, how they work, and most importantly, why you probably shouldn’t play them!  Follow me below for daily pokemon content!  Instagram: https://www.instagram.com/willquaza/ Tiktok: https://www.tik
+- 5 signals — Claude Certified Developer Foundations (CCDV-F) Certification Course (freeCodeCamp.org, 515221 views) https://youtu.be/C_1QKZAcJjk
+  - description: Prepare to pass the Claude Certified Developer - Foundations (CCDV-F) exam. This exam is Anthropic's official hands-on certification for engineers who build, integrate, and ship production-grade applications using Claude APIs, agents, and workflows.  Course page: https://www.exampro.co/ccdv-f  Developed by @ExamProChannel   ❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp  Chapters 00:00:0
+- 4 signals — This Game Was Built Only With AI in 11 Weeks (Stefan 3D AI, 401132 views) https://youtu.be/6a5VLKPlJRo
+  - description: My subscribers started making their own games with AI, and some of them are crazy good.   🔹 Try TripoAI and get 500 free credits: https://studio.tripo3d.ai/home?via=stefan&invite_code=GY5YYQ  I reached out to most of the developers and asked how they built their games and what it cost them. There's a cozy fishing game Claude built through Blender MCP, a pixel-art diorama RPG where every single asset is code, a 1920s fishing and smuggling game one developer has been making with Claude for 11 week
+- 3 signals — Why I stopped 3D printing and started injection moulding products (Buildy Bryce, 2131541 views) https://youtu.be/J00qybe5lpM
+  - description: @PCBWayCom
+- 3 signals — Pokemon Scalpers Are Pissed. (Just NickO, 9932017 views) https://youtu.be/c4qDqHsqTXc
+- 2 signals — This Is Exactly How I'd Restart My Pokémon Collection In 2027! (Phillips Collectibles, 208227 views) https://youtu.be/-xWOsjNVz_g
+  - description: How I'd Restart My Pokémon Collection in 2027! (Buy What Everyone's Ignoring)  Collectr is the sponsor of today's video. Collectr is a next-generation collectible portfolio manager. It allows you to track and value all your raw, graded and sealed cards in your hand.  You can download Collectr and try the app today: 🔗 IOS: https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248 🔗 Google Play:  https://play.google.com/store/apps/details?id=com.collectrinc.collectr&hl=en_AU 🔗Website: 
+- 2 signals — Run 400B+ AI Models on a 4GB Laptop (AirLLM) (Cloud Codes, 556632 views) https://youtu.be/tqpar1iyxiU
+  - description: Frontier open-weight models like DeepSeek-R1, Kimi-K3, and Llama 405B normally demand around 1,400 GB of memory to run. Building an enterprise server rig with that much VRAM costs more than most people make in a year—which is why these massive models have always been locked behind pay-per-token cloud APIs and monthly subscription tiers.  AirLLM completely changes the game.   Instead of forcing the entire neural network into your GPU's VRAM all at once, AirLLM streams and executes the model layer
+- 2 signals — your sign to actually use your tablet in 2027 ✨ | Penly 2 (HappyDownloads, 51683 views) https://youtu.be/ET5xsfcS310
+  - description: your sign to actually use your tablet in 2027 ✨ I’m taking notes in Penly 2 on my Samsung tablet 💕 It’s free to download on Google Play: https://play.google.com/store/apps/details?id=com.penly.penly2  #digitalnotes #samsungtablet #studynotes #penlyapp #notetaking
+- 2 signals — LAST PACK MAGIC IS REAL! (ODeezy Sports Cards, 412692 views) https://youtu.be/AZHCdNN-Lnc
+- 2 signals — I Spent $2,000 on 30th Classic Collection Packs (Mystic Rips, 716016 views) https://youtu.be/m88gU8BiyV8
+  - description: 🚀 Use code LAUNCH25 for a 25% bonus on your first cap purchase (18+): https://www.mysticrips.com/   🎁 Everything pulled today will be listed for 50% market on our Whatnot account! Get $25 for signing up: https://whatnot.com/invite/mysticrips We will announce in our Discord when cards go live: https://discord.gg/mysticrips  LINKS 💰 Sell your Pokémon Card collection: https://mysticsellscards.com 🚀 Grow your Pokémon collection (18+): https://www.mysticrips.com/ 💸 Sign Up for Whatnot and get $25 in 
+- 1 signals — Can You MAKE Money Opening Sports Cards in 2026? (Wayne Collection, 179643 views) https://youtu.be/DQMKdKZtkhA
+  - description: Whatnot = Free $15 on me on your first purchase on Whatnot (can be used anywhere on the app) https://whatnot.com/invite/waynecollection  https://shopwaynecollection.com  Whatnot - Sell on Whatnot and get $150 cash match for your first 7 days: https://www.whatnot.com/invite/seller/waynecollection  WayneFam = YouTube Channel Membership – Join, it’s only a $1 https://www.youtube.com/channel/UC3cnBYHOE82T2wxguAsPe9w/join  PSA $25 off for New PSA Customers!  Use Code Wayne25 at Shipping & Billing Scr
+- 1 signals — Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three – Alba #shorts (myoozguitars, 1671955 views) https://youtu.be/VrorM6jxecs
+  - description: From individual pieces of wood to a finished instrument.  The making of Myooz Guitar, Model Three – Alba, featuring an intricate puzzle pattern inspired by a traditional Transylvanian rug handwoven by my grandmother.  A journey through design, woodworking, precision craftsmanship and the art of guitar making.  Subscribe for more behind-the-scenes guitar making and craftsmanship.  Discover more at https://myoozguitars.com  #MyoozGuitars #GuitarMaking #HandmadeGuitar #GuitarBuilder #Luthier #Woodw
+- 1 signals — Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards (Collector's Corner TCG, 132279 views) https://youtu.be/axjkh8Pjcn8
+  - description: 🥇 Check out my FAVORITE way to build, sort, and track my TCG collection with the Collectr app today! Use the link https://link-to.app/amMGkitMif to let them know I sent you!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  🎥 Pokémon Classics Fundamentals: https://youtu.be/QyY_HZnmCvM?si=o71RsVQpJpSv8jqx 🎥 How to Protect & Store: https://youtu.be/LGwcc9okpCk?si=-fRt_UIS8tSKFPw- 🎥 Pack Expected Value: https://theexpectedvalue.com/pokemon/  👇 My favorite things (affiliate li
+- 1 signals — Literally after three failed exams, I found this app🥹🥹#astraai #studentlife #examprep (Study tips with komal, 182212 views) https://youtu.be/mtpY1DC6IM4
