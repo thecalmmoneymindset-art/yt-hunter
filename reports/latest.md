@@ -1,79 +1,104 @@
-# YouTube demand report — 2027-01-01
-Videos scanned: 83 | signal comments (all types): 74 | window: last 120 days
-Categories scanned today: hobbies & collecting, gaming & tabletop, sports & clubs, outdoors & camping, cycling & running, cars & motoring, education & study
+# YouTube demand report — 2027-01-02
+Videos scanned: 110 | signal comments (all types): 34 | window: last 120 days
+Categories scanned today: students & campus, languages & translation, jobs & careers, personal finance & admin, investing & crypto, freelancers & admin, creators & sellers
 API errors: none
 
 ## Recurring phrases in signal comments (candidate problems)
+- waste of time (3)
 - waste of money (3)
-- where can find (3)
-- what's the app (2)
-- what's the name (2)
+- want to buy (2)
+- money am fitness (2)
+- am fitness king (2)
+- king of boy (2)
+- boy and play (2)
+- play cricket also (2)
+- cricket also want (2)
+- money problem order (2)
+- order that time (2)
+- help me please (2)
+- me please lik (2)
+- first when watch (2)
+- watch that think (2)
 
 ## Signals per category (top 6 each; a category with 0 means nothing found, not nothing exists)
-### hobbies & collecting — 12 signal comments across 10 videos
-- [manual_pain] score 4.23, 1 likes — "I have over 25 years experience with injection molding.  Compared to 3D prints it is typically going to be stronger, more durable, better fit and finish, and will hold dimensions better.    That said i never thought that 3D printing would even be real.  Back in the day we had to pay thousands to get "rapid prototypes" that anyone today could make for way under $1000.    The issue with injection mo" — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
-- [manual_pain] score 4.23, 1 likes — "You are well on the road to 100k Sir. Your editing must take forever. Well done and good luck with everything." — _Can I Afford the Most Expensive English Jolteon Card? — Every Jolteon Ever Printed | Ep 18 "Agility"_ (https://youtu.be/WOowuBXi7WQ)
-- [would_pay] score 3.0, 0 likes — "This particular guitar is the most beautiful guitar I have ever seen! I love the Southwestern motif and the colors! Possibly build another one, but instead of white on the outside, use a turquoise color!  I don't/can't play the guitar, but if I had the money I would buy one to display as an art piece!" — _Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three – Alba #shorts_ (https://youtu.be/VrorM6jxecs)
-- [would_pay] score 3.0, 0 likes — "Nice to see another video from you Troy! I also have way too many cards but I am working on selling them as well. I wish I lived near Burbank sportscards but I am glad that I don't because then I would buy way too much haha. I think going through your cards in general is good because you probably have a few really good cards in there that you totally forgot about." — _Can I Turn My Worthless Old Cards Into a Dream Card in 24 Hours?_ (https://youtu.be/G-YB9PJCx1w)
-- [manual_pain] score 2.5, 0 likes — "I already have this basically on my laptop. I told it to do a certain amount of layers at a time, and it takes forever to answer a question, but it’s pretty smart" — _Run 400B+ AI Models on a 4GB Laptop (AirLLM)_ (https://youtu.be/tqpar1iyxiU)
-- [ask_for_tool] score 2.5, 0 likes — "Is there any way for you to share the list of every card your binder has" — _Opening 30th until I get an RGB MEW or I HAVE TO BUY ONE_ (https://youtu.be/FYZ3CAklkMc)
-### gaming & tabletop — 2 signal comments across 1 videos
-- [would_pay] score 8.38, 5 likes — "First game is so good. I will happily buy that game." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
-- [ask_for_tool] score 2.5, 0 likes — "Does anyone know if there’s a godot port or pack for all the shaders, etc in luminati? Looks insane but the website is basically just a level maker - would love to be able to do this in a full game engine. You could create some very interesting games this way.." — _This Game Was Built Only With AI in 11 Weeks_ (https://youtu.be/6a5VLKPlJRo)
-### sports & clubs — 0 signal comments across 0 videos
-### outdoors & camping — 0 signal comments across 0 videos
-### cycling & running — 0 signal comments across 0 videos
-### cars & motoring — 0 signal comments across 0 videos
-### education & study — 23 signal comments across 2 videos
-- [ask_for_tool] score 17.46, 396 likes — "For anyone wondering what's the app name it's Astra Ai" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
-- [ask_for_tool] score 8.71, 11 likes — "What is the name of this app?" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
-- [ask_for_tool] score 7.36, 6 likes — "Tell me name of this app please didi" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
-- [ask_for_tool] score 5.97, 3 likes — "What is the name of this app  I really need  Not only me everyone needs it" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
-- [ask_for_tool] score 5.97, 3 likes — "Name of the app / website" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
-- [ask_for_tool] score 4.23, 1 likes — "What's the name of this app" — _Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams_ (https://youtu.be/m877QS66emc)
+### students & campus — 0 signal comments across 0 videos
+### languages & translation — 0 signal comments across 0 videos
+### jobs & careers — 0 signal comments across 0 videos
+### personal finance & admin — 13 signal comments across 6 videos
+- [would_pay] score 16.69, 95 likes — "I would have the Bevel app if it was available on Android. Think the biggest mistake they're making is ignoring the Android market completely. I'd pay their premium price, but I'm not buying an iPhone just to have Bevel." — _This Free App Turns the Fitbit Air Into a Whoop #FitbitAir #Whoop #Bevel #FitnessTracker #TechFinds_ (https://youtu.be/Ox8OpDutwNQ)
+- [would_pay] score 14.49, 45 likes — "9999 for a noise product is very expensive. 4999 is the max i will pay" — _I Wore Both for 2 Weeks - Noise REP vs Fitbit Air_ (https://youtu.be/eAfufDq6Sas)
+- [manual_pain] score 7.99, 8 likes — "I had a CRIQA for a month and I ended up returning it, I use an Applewatch ultra 2 for my trainings and really wanted to start using garmin or being inside the garmin ecosystem with the CIRQA, hwever for training , even though it is true it gives you a lot of data , it is not able to pick one single training automatically. I run, swim, do hyrox and strength training, and I had to start every singl" — _WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!_ (https://youtu.be/uS6BrQrBiGo)
+- [would_pay] score 6.3, 2 likes — "With support for more browsers on mac i would pay but i use helium 😭" — _I spent 1,000 hours building the ultimate screen time app (no subscriptions)_ (https://youtu.be/bSDwsZujZCk)
+- [would_pay] score 5.08, 1 likes — "I really REALLY want to love my Fitbit air as I think the premium AI coach is awesome but I have had mine for 4 months now and it does everything great, except my HRV which I get a flat 300ms most nights and so it thinks my range is 270-310 and when it does drop down to an equally unlikely 150 It tanks my readiness score.  I have tried resets clearing data, repairing it and have just got it back f" — _WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!_ (https://youtu.be/uS6BrQrBiGo)
+- [manual_pain] score 4.23, 1 likes — "Garmin also missed NAPs for me, I have to manually start the nap to get it tracked on my Garmin" — _Fitbit Air Review | Fitness Tracker | The Good & Bad_ (https://youtu.be/Xa_TLtuHB8Y)
+### investing & crypto — 0 signal comments across 0 videos
+### freelancers & admin — 0 signal comments across 0 videos
+### creators & sellers — 6 signal comments across 5 videos
+- [manual_pain] score 4.23, 1 likes — "When creating a listing I always set it up to renew manually, so if it doesn’t sell, I won’t keep it and have a store full of products that don’t sell cause it will affect my conversion rate. Of course if I see that the product had favorites and views, I see what I can improve. For example I once had a journal with this issue. What I did was offering more colors, and other things and it worked! I " — _ChatGPT Just Changed Everything for Etsy POD Sellers (HUGE Update)_ (https://youtu.be/Y9nbNH3QFBU)
+- [ask_for_tool] score 4.23, 1 likes — "What tool do you need to use so that you dont need to ship and make the frame but only put in the design" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+- [would_pay] score 3.0, 0 likes — "I am very confused muje Samaj nhi aa rha kaun sa lu kyuki mai esa laptop chata hu jiska processor shi ho 16 gb and 512 ssd de because mI video editing and graphic designing Krna hai or jiska battery backup bhi shi hai jsime kamse kam 4 thred ya isse jyada  rahe..or budget 50000 hai ..sir if u r free pls suggest me.. Which one I will buy..." — _Best Laptop In Amazon, Flipkart BBD, & GREAT INDIAN FESTIVAL SALE 2026_ (https://youtu.be/XK-HRm0VHCI)
+- [ask_for_tool] score 2.5, 0 likes — "Hey Chris, very informative video like always.  Is there a way to get the Amazon Claude skills? I tried doing the AI brand Audi to get the skill but your calendar is fully booked. Thank you in advance" — _Amazon Just Gave Claude Access to Seller Central_ (https://youtu.be/c5oYYQ7nn6o)
+- [manual_pain] score 2.5, 0 likes — "23:42 can I use my own psd mockup in listing view? this basic free mockup I used  for years always worked but I manually place the graphics in there it takes time. was hoping I can just load up design files and do multiple mockup images together." — _Easiest Way to Start A.I. Print on Demand in 2026_ (https://youtu.be/-dOMKhDYo3c)
+- [ask_for_tool] score 2.5, 0 likes — "Is there any way to fix your posture without using a vortalex posture corrector? Your posture has improved SO MUCH lately 😭 Just look at ur vids from 2-3 weeks ago.. huge difference" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
 ### trending — 0 signal comments across 0 videos
 
 ## Same ask on 2+ different videos (strongest evidence of a real recurring need)
-- none yet
+- want to buy (2 videos)
+- money am fitness (2 videos)
+- am fitness king (2 videos)
+- king of boy (2 videos)
+- boy and play (2 videos)
+- play cricket also (2 videos)
+- cricket also want (2 videos)
+- money problem order (2 videos)
+- order that time (2 videos)
+- help me please (2 videos)
+- me please lik (2 videos)
+- first when watch (2 videos)
+- watch that think (2 videos)
+- think will buy (2 videos)
 
 ## Money-method verdicts (what viewers say happened when they tried it; anecdotes, not proof)
-- 492 likes — "every single one of these games are indeed a scam. every single loose pack you got or bought was either weighed or scanned for hits." — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
-- 174 likes — "why everytime I hear vaibhab Srinsty I hear scam" — _Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani_ (https://youtu.be/Vq4w8JAWjtE)
-- 13 likes — "I don't support gambling on silly games, because we're already gambling with packs. It makes it way too easy to scam the customers." — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
-- 4 likes — "Tin cured silicone it's a must. I've tried platinum and it does not work with resin parts, even after extra cleaning/curing and multiple coats of spray paint. It offgasses something that prevents the silicone from fully curing. It's a bummer but lesson learned 👍" — _How We're Saving Tons Of Silicone For Our Small Molds_ (https://youtu.be/GJqCg3Anc_I)
-- 3 likes — "higgsfield having their own animation studio that tells them what works and what does not work is next level smart move. well done!" — _How To Animate a Short Film with Blender + Higgsfield (Breakdown)_ (https://youtu.be/reFzEtCG_m8)
-- 3 likes — "Claw machine "oh sorry that's a bumper, no win" lmao what a scam" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
-- 2 likes — "3D printing is cheaper, in some way faster, and way more intuitive. You also have more use areas too. Injection mold makes sense for stronger parts and tools, but the cost is often not worth it." — _Why I stopped 3D printing and started injection moulding products_ (https://youtu.be/J00qybe5lpM)
-- 2 likes — "I just buy cards that I think look cool and NO slabs. Those things are scam cubes." — _Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards_ (https://youtu.be/axjkh8Pjcn8)
-- 1 likes — "Unless your coordinating buy outs just stick to buying good pokemon with good art if you want to invest . The real gains are people manipulating and taking cards like LC from 400-1000$ to 18k-45k. The throwing darts at the board until one sticks doesnt work well for investment" — _This Is Exactly How I'd Restart My Pokémon Collection In 2027!_ (https://youtu.be/-xWOsjNVz_g)
-- 1 likes — "Nah that claw machine was an actual scam, you won and the guy didn’t give you anything smh" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
-- 1 likes — "So glad this videos gotten so much traction. More people know these are an absolute scam" — _I Tried Every Sketchy Game at a Pokémon Card Show_ (https://youtu.be/SfMw_FcBbq0)
-- 1 likes — "for any one who is a beginner, or new to development, this video is genuinely not worth it, i watched 45 minutes of it, couldnt understand anything, this guy is teaching everything like we already know all of this stuff and just need a quick revision, its better to just look at the topics from here or anywhere else for that matter and do your own research and learn about it all, for example one of" — _Claude Certified Developer Foundations (CCDV-F) Certification Course_ (https://youtu.be/C_1QKZAcJjk)
+- 23 likes — "I don't know how can I use it  other things didn't work out" — _The EASIEST Ways to Make Money With AI in 2027_ (https://youtu.be/8XAN_LmliG0)
+- 15 likes — "I tried doesn't works, everyone knows this method, none will buy, it's waste of time." — _I’m Begging You to Sell PDFs Made With Claude 💵_ (https://youtu.be/mC3yQa4wYsU)
+- 5 likes — "Hume 2.0 is a scam. It says it’s subscription free but it’s not. You still have to get subscription to avail more services and it hardly have workout options in it. Disappointing" — _I Tested EVERY Fitness Tracker (Don't Make This Mistake)_ (https://youtu.be/rF2uk3JKSQs)
+- 1 likes — "Dear sir, Don,t purchase this product, sleep data and recovery data not generation after 4 days use, waste of money" — _I Wore Both for 2 Weeks - Noise REP vs Fitbit Air_ (https://youtu.be/eAfufDq6Sas)
+- 1 likes — "I owned a whoop for 3 years, I eventually gave up on the lack of reliability and the inability to pick up short sleeps after a 5hour training ride. Whoops response was log the sleep which is total rubbish, waste of money." — _I Tested EVERY Fitness Tracker (Don't Make This Mistake)_ (https://youtu.be/rF2uk3JKSQs)
+- 1 likes — "I've watched so many of these YouTube videos where I am told that AI is going to do some marvelous thing and it always ends up being a waste of time. But not this one! WOW! I was shocked at the results I got. I learned so much and even got validation on things I wasn't sure I was doing right. Thank you soooo much for telling us about this new way of researching our listings. I know it gets said wa" — _ChatGPT Just Changed Everything for Etsy POD Sellers (HUGE Update)_ (https://youtu.be/Y9nbNH3QFBU)
+- 1 likes — "I really love this app and really love the new update. However I still can't get websites to be blocked on Samsung browser.  No idea why it doesn't work" — _I spent 1,000 hours building the ultimate screen time app (no subscriptions)_ (https://youtu.be/bSDwsZujZCk)
+- 0 likes — "I’m a beginner, but I haven’t a clue what’s happening! It’s all meaningless. A total waste of time." — _Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2027_ (https://youtu.be/WdZjoMi6W7Y)
+- 0 likes — "Delivery agent zyada karta hai scam, customer kam karta hai" — _E-COMMERCE KA YE DARK SIDE KOI NAHI BATATA! 💀 #ecommerce #amazonseller #glunindia #return_ (https://youtu.be/u-Zx4iOSrvI)
+- 0 likes — "Ye customer scam kar rhe😢" — _E-COMMERCE KA YE DARK SIDE KOI NAHI BATATA! 💀 #ecommerce #amazonseller #glunindia #return_ (https://youtu.be/u-Zx4iOSrvI)
+- 0 likes — "Ecommerce wale khud scam krte h .... wrong or Missing items bhej kr prepaid order me...." — _E-COMMERCE KA YE DARK SIDE KOI NAHI BATATA! 💀 #ecommerce #amazonseller #glunindia #return_ (https://youtu.be/u-Zx4iOSrvI)
+- 0 likes — "Since you asked, I think they are a waste of money if you have even the most basic sports watch and probably even if you don't. Good overview though!" — _WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?!_ (https://youtu.be/uS6BrQrBiGo)
 
 ## Videos with most signal comments
-- 26 signals — Found the best study hacks for good grades #astraai #studytips #studytools #fyp #shorts #exams (Vandana Asnani, 9694186 views) https://youtu.be/m877QS66emc
-- 6 signals — I Tried Every Sketchy Game at a Pokémon Card Show (willquaza, 1859724 views) https://youtu.be/SfMw_FcBbq0
-  - description: Whenever you go to Pokémon conventions or card shows, you’ll sometimes come across booths offering weird games that are completely based on luck… basically gambling. Now, I’m not a fan of gambling at events where kids are present, but I thought it would be interesting to show you what these games look like, how they work, and most importantly, why you probably shouldn’t play them!  Follow me below for daily pokemon content!  Instagram: https://www.instagram.com/willquaza/ Tiktok: https://www.tik
-- 5 signals — Claude Certified Developer Foundations (CCDV-F) Certification Course (freeCodeCamp.org, 515221 views) https://youtu.be/C_1QKZAcJjk
-  - description: Prepare to pass the Claude Certified Developer - Foundations (CCDV-F) exam. This exam is Anthropic's official hands-on certification for engineers who build, integrate, and ship production-grade applications using Claude APIs, agents, and workflows.  Course page: https://www.exampro.co/ccdv-f  Developed by @ExamProChannel   ❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp  Chapters 00:00:0
-- 4 signals — This Game Was Built Only With AI in 11 Weeks (Stefan 3D AI, 401132 views) https://youtu.be/6a5VLKPlJRo
-  - description: My subscribers started making their own games with AI, and some of them are crazy good.   🔹 Try TripoAI and get 500 free credits: https://studio.tripo3d.ai/home?via=stefan&invite_code=GY5YYQ  I reached out to most of the developers and asked how they built their games and what it cost them. There's a cozy fishing game Claude built through Blender MCP, a pixel-art diorama RPG where every single asset is code, a 1920s fishing and smuggling game one developer has been making with Claude for 11 week
-- 3 signals — Why I stopped 3D printing and started injection moulding products (Buildy Bryce, 2131541 views) https://youtu.be/J00qybe5lpM
-  - description: @PCBWayCom
-- 3 signals — Pokemon Scalpers Are Pissed. (Just NickO, 9932017 views) https://youtu.be/c4qDqHsqTXc
-- 2 signals — This Is Exactly How I'd Restart My Pokémon Collection In 2027! (Phillips Collectibles, 208227 views) https://youtu.be/-xWOsjNVz_g
-  - description: How I'd Restart My Pokémon Collection in 2027! (Buy What Everyone's Ignoring)  Collectr is the sponsor of today's video. Collectr is a next-generation collectible portfolio manager. It allows you to track and value all your raw, graded and sealed cards in your hand.  You can download Collectr and try the app today: 🔗 IOS: https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248 🔗 Google Play:  https://play.google.com/store/apps/details?id=com.collectrinc.collectr&hl=en_AU 🔗Website: 
-- 2 signals — Run 400B+ AI Models on a 4GB Laptop (AirLLM) (Cloud Codes, 556632 views) https://youtu.be/tqpar1iyxiU
-  - description: Frontier open-weight models like DeepSeek-R1, Kimi-K3, and Llama 405B normally demand around 1,400 GB of memory to run. Building an enterprise server rig with that much VRAM costs more than most people make in a year—which is why these massive models have always been locked behind pay-per-token cloud APIs and monthly subscription tiers.  AirLLM completely changes the game.   Instead of forcing the entire neural network into your GPU's VRAM all at once, AirLLM streams and executes the model layer
-- 2 signals — your sign to actually use your tablet in 2027 ✨ | Penly 2 (HappyDownloads, 51683 views) https://youtu.be/ET5xsfcS310
-  - description: your sign to actually use your tablet in 2027 ✨ I’m taking notes in Penly 2 on my Samsung tablet 💕 It’s free to download on Google Play: https://play.google.com/store/apps/details?id=com.penly.penly2  #digitalnotes #samsungtablet #studynotes #penlyapp #notetaking
-- 2 signals — LAST PACK MAGIC IS REAL! (ODeezy Sports Cards, 412692 views) https://youtu.be/AZHCdNN-Lnc
-- 2 signals — I Spent $2,000 on 30th Classic Collection Packs (Mystic Rips, 716016 views) https://youtu.be/m88gU8BiyV8
-  - description: 🚀 Use code LAUNCH25 for a 25% bonus on your first cap purchase (18+): https://www.mysticrips.com/   🎁 Everything pulled today will be listed for 50% market on our Whatnot account! Get $25 for signing up: https://whatnot.com/invite/mysticrips We will announce in our Discord when cards go live: https://discord.gg/mysticrips  LINKS 💰 Sell your Pokémon Card collection: https://mysticsellscards.com 🚀 Grow your Pokémon collection (18+): https://www.mysticrips.com/ 💸 Sign Up for Whatnot and get $25 in 
-- 1 signals — Can You MAKE Money Opening Sports Cards in 2026? (Wayne Collection, 179643 views) https://youtu.be/DQMKdKZtkhA
-  - description: Whatnot = Free $15 on me on your first purchase on Whatnot (can be used anywhere on the app) https://whatnot.com/invite/waynecollection  https://shopwaynecollection.com  Whatnot - Sell on Whatnot and get $150 cash match for your first 7 days: https://www.whatnot.com/invite/seller/waynecollection  WayneFam = YouTube Channel Membership – Join, it’s only a $1 https://www.youtube.com/channel/UC3cnBYHOE82T2wxguAsPe9w/join  PSA $25 off for New PSA Customers!  Use Code Wayne25 at Shipping & Billing Scr
-- 1 signals — Building a Handmade Electric Guitar in 3 Minutes | Myooz Model Three – Alba #shorts (myoozguitars, 1671955 views) https://youtu.be/VrorM6jxecs
-  - description: From individual pieces of wood to a finished instrument.  The making of Myooz Guitar, Model Three – Alba, featuring an intricate puzzle pattern inspired by a traditional Transylvanian rug handwoven by my grandmother.  A journey through design, woodworking, precision craftsmanship and the art of guitar making.  Subscribe for more behind-the-scenes guitar making and craftsmanship.  Discover more at https://myoozguitars.com  #MyoozGuitars #GuitarMaking #HandmadeGuitar #GuitarBuilder #Luthier #Woodw
-- 1 signals — Give Me 17 Minutes and I’ll Change How You Collect Pokémon Cards (Collector's Corner TCG, 132279 views) https://youtu.be/axjkh8Pjcn8
-  - description: 🥇 Check out my FAVORITE way to build, sort, and track my TCG collection with the Collectr app today! Use the link https://link-to.app/amMGkitMif to let them know I sent you!  📲 How I Track My Collection (Collectr): https://link-to.app/amMGkitMif  🎥 Pokémon Classics Fundamentals: https://youtu.be/QyY_HZnmCvM?si=o71RsVQpJpSv8jqx 🎥 How to Protect & Store: https://youtu.be/LGwcc9okpCk?si=-fRt_UIS8tSKFPw- 🎥 Pack Expected Value: https://theexpectedvalue.com/pokemon/  👇 My favorite things (affiliate li
-- 1 signals — Literally after three failed exams, I found this app🥹🥹#astraai #studentlife #examprep (Study tips with komal, 182212 views) https://youtu.be/mtpY1DC6IM4
+- 7 signals — I spent 1,000 hours building the ultimate screen time app (no subscriptions) (Reysu, 266271 views) https://youtu.be/bSDwsZujZCk
+  - description: iOS (free): https://apps.apple.com/us/app/habits-first/id6791076258 Android (free): https://play.google.com/store/apps/details?id=com.habitsfirst.app Mac (45% off for Black Friday, last day): https://habitsfirst.com/desktop/  Thought I'd make an update on the app and how it's doing. Would love feedback to know how I can make it better. The desktop version is out which was really a herculean effort making sure it works on all the browsers and syncs to your phone. Anyway thanks guys  Check out the
+- 4 signals — WHOOP vs FitBit Air vs Garmin Cirqa vs Amazfit Helio: Which one do YOU Get?! (Chase the Summit, 442751 views) https://youtu.be/uS6BrQrBiGo
+  - description: Whoop Band 5.0 (discount included) https://join.whoop.com/chasethesummit/  Garmin CIRQA TrackBetter (USA): https://click.chasethesummit.com/cirqa Amazon: https://geni.us/qugBBvh  Google Fitbit Air Amazon: https://geni.us/e8saA  Amazfit Helio Strap Amazon: https://geni.us/BJLl3 Website: https://click.chasethesummit.com/heliostrap  UltraHuman Ring Pro (Discount Code: CHASE10) https://www.ultrahuman.com/ChaseTheSummit/  Oura Ring Gen 5 Oura Website: https://ouraring.sjv.io/KjZGVy Amazon: https://ge
+- 3 signals — E-COMMERCE KA YE DARK SIDE KOI NAHI BATATA! 💀 #ecommerce #amazonseller #glunindia #return (GLUN INDIA, 337059 views) https://youtu.be/u-Zx4iOSrvI
+  - description: E-commerce mein orders aana toh achha lagta hai, lekin jab returns kholte hain toh kabhi-kabhi saara profit loss mein badal jata hai. 😔📦  Pichhle kuch dino se festival season ki wajah se warehouse mein orders ka pressure tha aur returns collect hote ja rahe the. Aaj jab unhe kholkar dekha, toh kisi ne dress ka pant nikaal kar sirf top return kar diya, kisi ne bath brush use karke wapas bhej diya, aur kisi ne tool kit se zaroori tool nikaal kar baaki kit return kar di.  Hum har product dispatch k
+- 3 signals — I Wore Both for 2 Weeks - Noise REP vs Fitbit Air (Technolobe, 421912 views) https://youtu.be/eAfufDq6Sas
+  - description: I have been wearing the Noise REP for the past couple of weeks. This is my review of Noise REP. I will also be comparing the Noise REP to the Google Fitbit Air in this video.   Check out Noise REP - https://www.gonoise.com/products/rep-fitness-tracker  For business inquires - harsh@technolobe.com   Thanks for watching our video. If you liked what you saw then, please hit that subscribe button and press that bell icon to never miss an upload from us. Also, do share our videos with your friends an
+- 3 signals — The EASIEST Ways to Make Money With AI in 2027 (Mark Tilbury, 1563747 views) https://youtu.be/8XAN_LmliG0
+  - description: Get an EXTRA 30% OFF Higgsfield with code TILBURY (limited to 5,000 people): https://higgsfield.ai/ab/dlutfm  *This extra 30% discount stacks on top of any existing Higgsfield promotions. Only available to the first 5,000 people who use the link and redeem the code.  Get the FREE cheat sheet here: https://cheatsheet.marktilbury.com/ai-business-ideas ________________________________________________  TIME STAMPS:  00:00 Intro 00:32 AI Method One 04:22 AI Method Two 08:03 AI Method Three 12:19 AI M
+- 2 signals — I Tested EVERY Fitness Tracker (Don't Make This Mistake) (Mike Hanna, 457785 views) https://youtu.be/rF2uk3JKSQs
+  - description: Go to https://surfshark.com/mikehanna or use code MIKEHANNA at checkout to get 4 extra months of Surfshark VPN!  In this video, I wore 6 fitness trackers at the same time for a month to find out which one is actually the most accurate, and which one is actually worth it. We'll be comparing the $99 Google Fitbit Air, the $99 Amazfit Helio Strap, the $199 Polar Loop, the $199 Garmin Cirqa, the $249 Hume Band 2.0, and the Whoop 5.0 starting at $199/year, covering design and comfort, a heart rate ac
+- 2 signals — ChatGPT Just Changed Everything for Etsy POD Sellers (HUGE Update) (Arriell Johnson, 8683 views) https://youtu.be/Y9nbNH3QFBU
+  - description: 👉 Check out Playground AI: https://playgroundai.com/?pgr=arrielljohnson and use code ARRIELL30 for 30% off your first month of Playground Pro  👉 Here's Playground AI’s YouTube Channel: https://www.youtube.com/@playgroundai  👉 Here's How to Connect Sandbox Video: https://youtu.be/rlfHk7x0CO4?si=UJwtAKJMtg-cqrEC  👉 Here's the link to the Listing Analyzer & Trend Report: https://www.arrielljohnson.com/  ChatGPT just got hands. Literally. It can now see inside your actual Etsy shop, find what’s brok
+- 1 signals — Fitbit Air Review | Fitness Tracker | The Good & Bad (Geekyranjit, 365923 views) https://youtu.be/Xa_TLtuHB8Y
+  - description: Google Fitbit Air review with it's Pros & Cons how is the fitness tracking, sleep tracking, auto fitness tracking features and some of the unique features like Insulin Resistance and Blood Pressure trends found with google health and what good and what's missing find out in this in-depth review.  Google Fitbit Air via Amazon India https://link.amazon/B00AZ5ego  My Pixel Watch 5 review https://youtu.be/hNK_khFPYac  0:00 Intro 0:52 Box & Overview 3:35 Google Health App 4:52 Steps Tracking 6:35 Sle
+- 1 signals — Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2027 (AI Master, 360054 views) https://youtu.be/WdZjoMi6W7Y
+  - description: 🧠 Gemini, Claude, and GPT side-by-side in one subscription → https://aimaster.me/yt/claudecode2 🤝 Exclusive brand partnership — https://aimaster.me/collab  Claude Code has been completely overhauled — it's now a user-friendly desktop app for Mac and Windows that works without a terminal or complex installations. Working with it is like hiring two specialists: a thoughtful architect (the Opus 5.5 model) who plans the logic flawlessly, and a fast programmer (Sonnet 5) who quickly and cheaply write
+- 1 signals — Amazon Just Gave Claude Access to Seller Central (Chris Rawlings, 21954 views) https://youtu.be/c5oYYQ7nn6o
+  - description: Sophie seller-side MCP access: https://mcp.sophiesociety.com   I was at Amazon Accelerate in Seattle when Amazon announced its vision: giving sellers access to Seller Central’s capabilities without having to log in. I knew this was coming at some point it is inevitable.   In this video, I break down what Amazon's new MCP Plugin means for your business, how the Claude integration works, and where it falls short.  We Cover: • How Amazon MCP connects Seller Central to Claude • What it can help with
+- 1 signals — Google FitBit Air - FINALLY in India ! #Shorts (TechBar, 460065 views) https://youtu.be/85s2K7SSoTQ
+  - description: #TechBar #India #Hindi   Amazon Buy Link - https://amzn.to/3KufrR2  Follow TechBar Facebook: https://www.facebook.com/shokeensanchit Twitter: https://twitter.com/ShokeenSanchit Instagram: https://www.instagram.com/techbar_official/ Telegram: https://openinapp.co/techbar-army  CREDITS: Cinematographer:  Vishal Sharma, Praveenkar, Ankit, Lakshya & Jatin Chopra  Editing: Kashish, Praveen, Anil, Harsh, Vansh, Amit & Yash Shokeen Content: Parth Monish Kohli
+- 1 signals — Learn English with Home Alone — Kevin Defends His House (Learn English With TV Series, 389642 views) https://youtu.be/YMjRwF8FPSg
+  - description: 𝗣𝗿𝗮𝗰𝘁𝗶𝗰𝗲 𝘄𝗶𝘁𝗵 𝗧𝗛𝗜𝗦 𝗟𝗘𝗦𝗦𝗢𝗡 𝗛𝗲𝗿𝗲 👉📲 https://bit.ly/4k2TfwA (RealLife English App) Try SPEAKING exercises such as PRONUNCIATION or CONVERSATION practice and remember FOREVER all the advanced vocabulary you're learning with this lesson with HOME ALONE!  Every Christmas, millions of families sit down to watch Home Alone — the comedy about an 8-year-old boy who accidentally gets left behind when his family travels to Paris. Now Kevin has the whole house to himself, but two clueless burglars are about 
+- 1 signals — This Free App Turns the Fitbit Air Into a Whoop #FitbitAir #Whoop #Bevel #FitnessTracker #TechFinds (Tekno Talks, 321894 views) https://youtu.be/Ox8OpDutwNQ
+- 1 signals — I’m Begging You to Sell PDFs Made With Claude 💵 (David Kowalski, 466603 views) https://youtu.be/mC3yQa4wYsU
+  - description: 👉 Make Money On Pinterest Faster: https://www.skool.com/pin-lions/ 👉 Learn Claude (New Community): https://tinyurl.com/claudelions  I'm begging you to sell digital products. A PDF you make once can sell a thousand times. No stock, no shipping, nobody waiting for a parcel. And in 2026, Claude can build most of it for you in an afternoon.  In this video I show you why digital products are the best thing you can add to a Pinterest business, how Claude Opus 5.5 builds them from one detailed prompt, 
+- 1 signals — Easiest Way to Start A.I. Print on Demand in 2026 (Alek, 33865 views) https://youtu.be/-dOMKhDYo3c
+  - description: I'm going to walk you through how I'm starting and running a print-on-demand brand in 2026 using the most AI workflows I possibly can. This is the most automated approach I have found to print on demand. It allows you to spend the most amount of time building out truly quality designs and products, in the least amount of time managing things that don't drive sales to the business. I hope it's helpful and I hope you enjoy!  👉 Free Launch Checklist + Merch Maker AI: https://www.skool.com/merch-zer
